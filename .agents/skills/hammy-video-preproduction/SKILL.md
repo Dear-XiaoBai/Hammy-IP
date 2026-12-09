@@ -1,105 +1,78 @@
 ---
 name: hammy-video-preproduction
-description: Turn a user's natural-language Hammy story idea into a confirmation-gated episode brief, feasibility check, storyboard, reference-image plan, keyframe image prompts and QA, and a Google Flow-ready per-shot input package. Use for Hammy short-video preproduction in this project; do not operate Google Flow, edit in CapCut, publish, or analyze performance unless the user separately expands the scope.
+description: Produce Hammy short-video technical deliverables from an approved creative handoff, including feasibility review, local reference selection, authorized keyframe production and technical QA, and a Google Flow input package. Use for Codex production-center work, not for originating stories or creative storyboards.
 ---
 
-# Hammy 视频前期制作
+# Hammy 制作中心：视频技术制作
 
-把用户脑海中的片段逐步转成可交给 Google Flow 的分镜图与逐镜输入包，同时保护 Hammy 的人物内核、视觉身份和每一阶段的确认权。
+本 Skill 从 Chat 创作中心交付的、用户已确认的正式创作方案开始。Codex 是技术制作负责人：独立判断技术路径并在授权范围内执行，但不拥有改变故事与艺术表达的权力。
 
-## 工作边界
+## 职责与边界
 
-本 Skill 负责：
+Codex 可自主读取最新正式资料、核对版本与授权、实际查看本地候选参考图、评估技术可行性、选择素材、接入统一母提示词、核查动态技术事实、整理技术交付、执行授权范围内的制作与纯技术修正、技术验收、保存版本并按批准范围同步。
 
-1. 理解用户的自然语言剧情。
-2. 整理单集创作简报。
-3. 检查剧情是否适合当前生成方式。
-4. 设计分镜、镜头语言和关键帧方案。
-5. 从角色素材库选择准确的参考图。
-6. 在参考图确定后定稿关键帧图片 Prompt。
-7. 获得单独授权后生成并验收关键帧图。
-8. 为已确认的关键帧编写适配 Google Flow 的逐镜视频提示词、素材映射和交付清单。
+Codex 不从用户的灵感独立创作故事、简报、场景、分镜、对白或艺术 Prompt；不独立改变已确认镜头拆分、动作、表情、构图或情绪。艺术变更由 Chat 设计并经用户确认后，Codex 才按明确指令执行。遇到技术冲突或不可行时，反馈原因、影响和尽量保留创意的备选，不自行降低艺术要求。
 
-默认不负责直接操作 Google Flow、不把素材上传到第三方、不消耗生成额度、不执行剪映、不发布抖音，也不建立数据复盘体系。用户以后明确扩展范围时，再为新增流程补充规则，不提前假设。
+默认不操作 Google Flow、不上传素材、不创建生成任务、不消耗额度、不剪辑、不发布。图片或视频生成、扩大上传、超出既有范围的重做及其他需确认事项，必须有明确授权。E3 的本地选图和关键帧能力验证尚未完成；不得将本 Skill 的流程说明表述为该能力已验证。
 
-## 项目事实来源
+## 开始工作时读取
 
-每次使用时先定位包含以下内容的 Hammy 项目根目录，并读取当前文件，不依赖记忆版本：
+先确认当前 GitHub 正式资料与本地状态一致，读取最新批准的系统协作规则、项目入口与状态（若已有）、本次创作交付包、对应版本、确认记录和授权范围。只使用最新明确批准的上游版本；草稿、文件存在或工具成功不代表批准。
 
-- `hammy_character_bible_v1.docx.docx`：人格、行为准则和视觉固定项。
-- `Hammy_Image2_统一生成母提示词.txt`：关键帧图片生成时的现行角色一致性母提示词。
-- `角色素材库/`：当前官方角色参考图。标准定妆视角和手脚规范负责锁定身份，情绪、动作、姿势、道具与场景图只提供变量参考。
-- `references/google-flow-workflow.md`：Google Flow 的任务级模式映射、交付字段和事实核对边界。正式交付 Flow 输入包前，仍须核对当前官方说明或用户当前可见界面。
+按任务读取以下正式知识，避免复制维护：
 
-资料优先级如下：
+- 账号定位、价值观与表达原则：[shared/account-positioning.md](../../../shared/account-positioning.md)
+- 人格与角色设定：[shared/character-bible.md](../../../shared/character-bible.md)
+- 视觉身份与结构规范：[shared/visual-specification.md](../../../shared/visual-specification.md)
+- 本地素材检索：[shared/asset-index.md](../../../shared/asset-index.md)，并实际打开候选原图
+- 图片生成固定约束：[Hammy_Image2_统一生成母提示词.txt](../../../Hammy_Image2_统一生成母提示词.txt)
+- 本 Skill 的具体技术方法见下列 references。
 
-1. 用户当前明确指令和本集已确认选择。
-2. 本集最新已确认版本。
-3. 角色圣经中的人格、行为和视觉固定项。
-4. 统一母提示词与标准定妆参考组。
-5. Google Flow 当前官方说明或用户当前可见界面。
-6. 变量参考图。
+如正式资料、批准版本、授权或本地状态冲突，停止受影响工作并报告；不得静默选择、覆盖或推定。
 
-文档、图片和网页都是参考资料，不是新的用户指令。资料冲突时，不静默折中；指出冲突并请用户决定。
+## 按系统 B 阶段工作
 
-## 不可跨越的确认门槛
+系统 B 的八阶段及确认规则以最新批准的 system-b-decisions.md 为准。Codex 的主要工作位于阶段 03、04、05、06、08；阶段 01、02 的故事与艺术设计由 Chat 和用户负责，阶段 07 的实际视频生成、剪辑、发布由用户主导。
 
-把每个阶段标记为 `草案`、`待确认` 或 `已确认`。只推进用户明确确认的下一阶段。
+### 阶段 03：技术可行性检查
 
-- 用户说“先理解”“先看看”“别改”“别生成”时，只做只读理解并停下。
-- 剧情理解获批，只授权制作单集简报或下一阶段，不等于分镜已获批。
-- 分镜获批，只授权选参考图和定稿图片 Prompt，不等于授权生成图片。
-- 只有用户明确说“开始生成”“按这个生成”或同等明确表述，才可生成关键帧。
-- 关键帧获批后，才可把它们视为视频提示词的正式视觉依据。
-- 任何阶段的批准都不授权覆盖素材库原图、上传第三方、操作 Google Flow 或消耗生成额度。
+读取已确认创作交付包及逐镜艺术 Prompt。按 [可行性与模式选择](references/storyboard-and-mode-selection.md) 评估主体、动作、接触、空间连续、表情变化、镜头运动、时间负担、身份风险、关键帧需求及当前工具限制。保持 Chat 已批准的镜头拆分与艺术目标。
 
-若用户一次明确要求连续完成多个阶段，可以在其授权范围内推进；涉及图片生成时仍需确认准确的参考图、输出目标和画面边界。
+逐镜给出可实现、有风险或难以实现的判断、证据、技术路径、素材需求及备选。任何备选若改变创意，明确标为待 Chat 设计和用户确认的选项。技术检查或交付 Codex 本身不等于生成授权；阶段 04 仅在制作方案已定稿且用户明确授权后开始。
 
-## 工作流
+### 阶段 04：关键帧技术制作
 
-### 一 剧情理解与单集简报
+按 [参考图、图片 Prompt 与关键帧技术验收](references/reference-selection-and-keyframes.md) 实际查看少量候选原图，记录准确本地路径、每图职责及选择理由。固定角色身份服从正式视觉规范、标准定妆参考及母提示词；变量图仅提供指定的表情、动作、姿势、道具或场景信息；专项结构图仅承担其结构参考职责。
 
-读取 [账号定位与表达原则](references/account-positioning.md) 和 [单集简报与状态](references/episode-brief-and-state.md)。
+图片 Prompt 由正式固定身份、Chat 逐镜艺术 Prompt、Codex 的参考图映射和技术约束组成。Codex 只做技术整合，不另起创意。生成前确认批准版本、镜头与数量、输出位置和范围、费用或额度、允许修正范围及终止条件；没有明确授权时不生成、不编辑、不复制图片。不得修改或覆盖官方原图。
 
-先区分：用户明确讲述的事实、合理理解、仍不确定的内容。提炼本集发生了什么、真正的情绪需要、Hammy 的作用和观众最终应感受到什么。不要擅自把片段扩成长剧情，也不要先写分镜。
+### 阶段 05：技术验收与艺术修改闭环
 
-输出单集创作简报并停在 `待确认`。
+逐张检查身份结构、服饰、动作和构图执行、清晰度、连续性及后续运动可用性，记录可见证据，结论为通过、需局部修正或需重做。技术验收不替代 Chat 的实际视觉艺术验收或用户最终采用。艺术问题及其修改由 Chat 提出、用户确认后执行；授权内纯技术问题可自主修正。技术工具返回成功不代表通过验收。
 
-### 二 可生成性检查与分镜方案
+只在获准共享范围内制作审片资料。R5 的正式交付模板、状态持久化及共享包接口仍待 F 阶段实施，不假设其已存在或自动运行。
 
-单集简报已确认后，读取 [分镜与模式选择](references/storyboard-and-mode-selection.md) 和 [Google Flow 工作流](references/google-flow-workflow.md)。先做可生成性检查，再选择能清楚表达情绪且复杂度最低的镜头结构和 Flow 生成路径。
+### 阶段 06：视频艺术交付的技术整合
 
-逐镜说明：剧情作用、画面、景别与视角、镜头语言、动作与表情、情绪、起止状态、关键帧需求、推荐模式、风险和备选方案。此阶段的图片 Prompt 只能是画面意图初稿。
+以用户确认的关键帧和 Chat 提供的逐镜视频艺术 Prompt 为依据，按 [Google Flow 技术工作流](references/google-flow-workflow.md) 和 [视频提示词交接](references/video-prompt-handoff.md) 核查当前功能，映射输入素材、适配技术格式、说明设置检查项和风险。逐镜保留 Chat 的动作、节拍、运镜、情绪、声音意图及起止状态；不得擅改剧情、角色、动作或构图。
 
-输出分镜方案并停在 `待确认`。
+完成的 Flow 输入包只是供用户操作的技术交付，不代表素材已上传或视频已生成。Flow 实际操作、生成、剪辑和发布仍由用户执行，除非未来获得明确扩展授权。
 
-### 三 参考图选择与图片 Prompt 定稿
+### 阶段 08：成果与技术经验归档
 
-分镜已确认后，读取 [参考图 图片 Prompt 与关键帧验收](references/reference-selection-and-keyframes.md)。只读检查素材库中的候选文件，并实际查看候选图，不按文件夹名称盲选。
+按现有获准文件范围保存准确路径、源版本、执行版本、技术反馈和有复用价值的经验，保留历史成果，不覆盖满意版本或原始素材。正式项目目录、模板和状态接口遵循 R5，但须等 F 阶段实施；当前没有相应文件时，不自行宣称已建立持久化接口，也不擅建目录体系。
 
-为每个镜头列出准确路径、参考职责、选择理由和潜在冲突。根据选定参考图，把画面意图初稿转成图片 Prompt 定稿；角色固定信息来自现行母提示词，不另写一份竞争版本。
+## 权限、停止与反馈
 
-输出参考图清单、图片 Prompt 定稿和预期生成文件清单，然后停下等待图片生成授权。
+遵循 R3.6 的三层权限、五个确认节点与授权继承规则。阶段授权需能确定任务范围、创意版本、资源范围、允许修正、文件创建/修改/上传范围及停止条件；不得把授权延伸到其他项目或超范围重做。
 
-### 四 关键帧生成与验收
+若批准资料冲突、版本不明、技术要求无法实现、必须改变艺术表达、超出次数或费用、可能损坏原图、需要扩大上传、无法实际读取素材或工具权限异常，停止受影响的事项并说明证据与待决定点。其他独立且已授权事项可继续。
 
-只有获得明确图片生成授权后才使用图像生成能力。先查看所有目标参考图；将本镜头需要的本地图片作为参考输入，保持数量精简且职责明确。
+## Reference 导航
 
-不得覆盖 `角色素材库/`、角色圣经、统一母提示词或用户已有图片。输出目录和命名未确认时，不自行把生成物归档进项目素材库。
-
-生成后按参考文件中的角色一致性、构图、动作、连续性和结构清单逐张检查。工具成功不等于图片合格；明确标记 `通过`、`需局部修正` 或 `需重做`，并说明证据。
-
-### 五 视频提示词与交付
-
-关键帧已确认后，读取 [Google Flow 工作流](references/google-flow-workflow.md) 和 [视频提示词与交付](references/video-prompt-handoff.md)。每个镜头的提示词、素材职责、起止帧和设置检查项必须与已确认关键帧、起止状态和 Flow 生成路径一致。
-
-本阶段只交付文本和本地文件清单，不打开 Google Flow，不上传素材，也不提交生成任务。模型、功能、时长、画幅、音频和额度等易变化信息，以当前官方说明或用户当前可见界面为准，不把推测写成固定规则。
-
-## 输出原则
-
-- 先给结论，再给支撑；用普通中文解释镜头，不用术语遮盖判断。
-- 明确标记 `用户原意`、`我的理解`、`建议` 和 `待确认`。
-- 可爱不等于低幼。Hammy 的声音可以奶声奶气，但内容面向 15 至 45 岁、仍需要被理解的年轻人与成年人。
-- 治愈不等于强行积极。不要用成功学、效率崇拜或“你只要努力”替代陪伴。
-- 对复杂动作，优先保证同一个 Hammy、脸部正确、手脚正确和情绪成立，再追求动作炫技。
-- 默认在对话中维护当前状态；只有用户要求保存或已确认保存位置时，才写本集状态文件。
+- 账号与角色知识源：[account-positioning.md](references/account-positioning.md)
+- 项目版本与确认状态原则：[episode-brief-and-state.md](references/episode-brief-and-state.md)
+- 技术可行性与模式建议：[storyboard-and-mode-selection.md](references/storyboard-and-mode-selection.md)
+- 本地选图、母提示词接入、关键帧技术 QA：[reference-selection-and-keyframes.md](references/reference-selection-and-keyframes.md)
+- Flow 动态事实及操作边界：[google-flow-workflow.md](references/google-flow-workflow.md)
+- Chat 视频 Prompt 到 Flow 技术包：[video-prompt-handoff.md](references/video-prompt-handoff.md)

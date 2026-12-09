@@ -1,7 +1,7 @@
 interface:
-  display_name: "Hammy 视频前期制作"
-  short_description: "将自然语言剧情转为可确认的 Hammy 分镜与 Google Flow 输入包"
-  default_prompt: "使用 $hammy-video-preproduction 理解我的 Hammy 视频构思，并从单集创作简报开始逐阶段让我确认。"
+  display_name: "Hammy 制作中心 · 视频技术制作"
+  short_description: "从已确认创作方案开展技术评估、关键帧制作与 Flow 输入整合"
+  default_prompt: "使用 $hammy-video-preproduction 处理已由用户确认并授权的 Hammy 制作交付包，从技术可行性检查或当前获准阶段开始。"
 
 policy:
   allow_implicit_invocation: true
