@@ -3,53 +3,54 @@
 /数据追踪.png
 
 # 未来生成图片、视频、音频及视觉生产源文件默认只保留在本地
-*.png
-*.jpg
-*.jpeg
-*.webp
-*.gif
-*.bmp
-*.tif
-*.tiff
-*.heic
-*.avif
-*.svg
-*.psd
-*.ai
-*.mp4
-*.m4v
-*.mov
-*.avi
-*.mkv
-*.webm
-*.wmv
-*.mpeg
-*.mpg
-*.wav
-*.mp3
-*.m4a
-*.aac
-*.flac
-*.ogg
-*.opus
-*.aiff
+# 扩展名显式匹配大小写，兼容 core.ignoreCase=true/false
+*.[pP][nN][gG]
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[wW][eE][bB][pP]
+*.[gG][iI][fF]
+*.[bB][mM][pP]
+*.[tT][iI][fF]
+*.[tT][iI][fF][fF]
+*.[hH][eE][iI][cC]
+*.[aA][vV][iI][fF]
+*.[sS][vV][gG]
+*.[pP][sS][dD]
+*.[aA][iI]
+*.[mM][pP]4
+*.[mM]4[vV]
+*.[mM][oO][vV]
+*.[aA][vV][iI]
+*.[mM][kK][vV]
+*.[wW][eE][bB][mM]
+*.[wW][mM][vV]
+*.[mM][pP][eE][gG]
+*.[mM][pP][gG]
+*.[wW][aA][vV]
+*.[mM][pP]3
+*.[mM]4[aA]
+*.[aA][aA][cC]
+*.[fF][lL][aA][cC]
+*.[oO][gG][gG]
+*.[oO][pP][uU][sS]
+*.[aA][iI][fF][fF]
 
 # 剪映、CapCut 及常见剪辑/音频工程与缓存
 /剪映工程/
 /剪映项目/
 /CapCut/
 CapCut Drafts/
-*.capcut
-*.prproj
-*.drp
-*.fcpxml
-*.aep
-*.aup3
-*.als
-*.blend
-*.cfa
-*.pek
-*.cache
+*.[cC][aA][pP][cC][uU][tT]
+*.[pP][rR][pP][rR][oO][jJ]
+*.[dD][rR][pP]
+*.[fF][cC][pP][xX][mM][lL]
+*.[aA][eE][pP]
+*.[aA][uU][pP]3
+*.[aA][lL][sS]
+*.[bB][lL][eE][nN][dD]
+*.[cC][fF][aA]
+*.[pP][eE][kK]
+*.[cC][aA][cC][hH][eE]
 
 # Hammy 创作进度表和其他命名为进度表的 Excel 文件
 *Hammy*进度表*.xls*
@@ -101,6 +102,7 @@ service-account*.json
 *.kubeconfig
 
 # F3：仅为明确获准的审片预览提供限定文件名例外；不是上传授权
+# Git 在 core.ignoreCase=true 时也会匹配大小写变体；必须按协作协议第5.4节精确核验实际暂存路径。
 # 其他生产图片、原始素材、视频、音频及工程文件继续使用上面的默认忽略规则
 !/review-packs/*/contact-sheet.jpg
 !/review-packs/*/contact-sheet.jpeg
