@@ -99,3 +99,12 @@ service-account*.json
 *.tfstate
 *.tfstate.*
 *.kubeconfig
+
+# F3：仅为明确获准的审片预览提供限定文件名例外；不是上传授权
+# 其他生产图片、原始素材、视频、音频及工程文件继续使用上面的默认忽略规则
+!/review-packs/*/contact-sheet.jpg
+!/review-packs/*/contact-sheet.jpeg
+!/review-packs/*/contact-sheet.png
+!/review-packs/*/shot-[0-9][0-9][0-9]/shot-[0-9][0-9][0-9]_*_v[0-9][0-9][0-9].jpg
+!/review-packs/*/shot-[0-9][0-9][0-9]/shot-[0-9][0-9][0-9]_*_v[0-9][0-9][0-9].jpeg
+!/review-packs/*/shot-[0-9][0-9][0-9]/shot-[0-9][0-9][0-9]_*_v[0-9][0-9][0-9].png
