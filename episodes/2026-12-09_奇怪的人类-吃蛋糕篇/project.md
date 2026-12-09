@@ -2,8 +2,8 @@
 
 - 项目编号：2026-12-09_奇怪的人类-吃蛋糕篇
 - 文件路径：episodes/2026-12-09_奇怪的人类-吃蛋糕篇/project.md
-- 最近更新时间：2026-12-09 16:12 UTC+08:00
-- 更新方：Chat创作中心
+- 最近更新时间：2026-12-09 16:21 UTC+08:00
+- 更新方：Codex制作中心
 - 依据：上游Git快照：867b845efe181b100e6e3e545bd8c18c38b34d94。docs/system-b-decisions.md v1.0.21；docs/collaboration-protocol.md v1.2.1；shared/account-positioning.md v1.0；shared/character-bible.md v1.1；shared/visual-specification.md v1.0；shared/asset-index.md v1.1；shared/character-references/README.md；Hammy_Image2_统一生成母提示词.txt（blob 32bc2a34f0ac993a71459d4bb998f42fe82d9f59）。
 
 ## 项目身份
@@ -16,7 +16,7 @@
 ## 正式资料入口
 - 共享状态：[state.md](state.md)
 - 故事、分镜、逐镜图片艺术Prompt：[创作交付包v001](creative/creative-package_v001.md)
-- 技术方案、技术反馈：尚未建立。
+- 技术方案、技术反馈：[技术反馈包v001](production/technical-feedback_v001.md)（阶段03已完成，待Chat及用户审阅；不含生成授权）。
 - 艺术修改指令：尚未建立。
 - 专项审片入口、镜头索引：尚未建立。
 - 视频艺术包、Flow输入包：尚未建立。
