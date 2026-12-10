@@ -26,6 +26,7 @@ Codex 不从用户的灵感独立创作故事、简报、场景、分镜、对�
 - 账号定位、价值观与表达原则：[shared/account-positioning.md](../../../shared/account-positioning.md)
 - 人格与角色设定：[shared/character-bible.md](../../../shared/character-bible.md)
 - 视觉身份与结构规范：[shared/visual-specification.md](../../../shared/visual-specification.md)
+- 面部局部专项参考：[shared/detail-reference-candidates/v001/README.md](../../../shared/detail-reference-candidates/v001/README.md)；按正式采用状态及A/B/C职责选用，索引不替代实际查看所选图。
 - 本地素材检索：[shared/asset-index.md](../../../shared/asset-index.md)，并实际打开候选原图
 - 图片生成固定约束：[Hammy_Image2_统一生成母提示词.txt](../../../Hammy_Image2_统一生成母提示词.txt)
 - 本 Skill 的具体技术方法见下列 references。
@@ -46,7 +47,7 @@ Codex 不从用户的灵感独立创作故事、简报、场景、分镜、对�
 
 ### 阶段 04：关键帧技术制作
 
-按 [参考图、图片 Prompt 与关键帧技术验收](references/reference-selection-and-keyframes.md) 实际查看少量候选原图，记录准确本地路径、每图职责及选择理由。固定角色身份服从正式视觉规范、标准定妆参考及母提示词；变量图仅提供指定的表情、动作、姿势、道具或场景信息；专项结构图仅承担其结构参考职责。
+按 [参考图、图片 Prompt 与关键帧技术验收](references/reference-selection-and-keyframes.md) 实际查看少量候选原图，记录准确本地路径、每图职责及选择理由。固定角色身份服从正式视觉规范、H01–H08标准定妆参考及母提示词；面部A组补充固定五官结构，B组仅补充头部朝向、透视和视线，C组仅补充对应表情情绪。B/C不能覆盖固定结构；旧概览板仅作索引概览，不替代独立参考图。
 
 图片 Prompt 由正式固定身份、Chat 逐镜艺术 Prompt、Codex 的参考图映射和技术约束组成。Codex 只做技术整合，不另起创意。生成前确认批准版本、制作目标/帧职责、输出位置、文件与共享范围、允许修正及适用停止边界；没有明确授权时不生成、不编辑、不复制图片。不得修改或覆盖官方原图。
 
