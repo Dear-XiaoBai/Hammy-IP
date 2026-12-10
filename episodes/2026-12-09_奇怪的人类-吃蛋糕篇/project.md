@@ -3,22 +3,22 @@
 - 项目编号：2026-12-09_奇怪的人类-吃蛋糕篇
 - 文件路径：episodes/2026-12-09_奇怪的人类-吃蛋糕篇/project.md
 - 最近更新时间：2026-12-10
-- 更新方：Codex（第二轮关键帧阶段交接）
-- 依据：系统决策v1.0.26、协作协议v1.4、创作包v002、技术反馈v003及revision-001 v001；用户指定同步提交3eac8a06fd891e8039aa652eaf07931e8758df83；本批执行结果见technical-feedback_v004.md。
+- 更新方：Codex（A1专项修正交接）
+- 依据：系统决策v1.0.26、协作协议v1.4、创作包v002、revision-001 v001、revision-002 v001及技术反馈v005；本次基准main为dc26230ad43bd9d09d1f4d0bf112ebcef3548268。
 
 ## 项目身份
 - 项目名称：奇怪的人类：吃蛋糕篇（Hammy第一集/G1真实单集测试）；立项日期：2026-12-09。
 - 用户明确立项依据：2026-12-09，G1创作对话：用户选「灵感B」，随后选择「A」纯生活幽默；针对故事探索稿v0.2及三句对白的拟定稿，用户回复「确认」，完成节点①。随后Chat提供艺术分镜审阅稿v0.1（8镜、35秒、逐镜图片艺术Prompt），明确说明「如果整体满意，我们就正式归档创作交付包，交给 Codex 进行技术可行性检查，暂不授权生成」，用户回复「满意」。按这一上下文记录为批准艺术方案及同意立项、文字交付技术检查；不是关键帧制作方案定稿或任何生成授权。
 - 主题、表达目标：好奇地观察人类；纯生活幽默、天真、轻松、俏皮，不说教或升华。
-- 项目目录：episodes/2026-12-09_奇怪的人类-吃蛋糕篇/；关联审片目录 review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/；首轮历史保留。现处阶段05艺术修订循环的第二轮关键帧制作：9个目标中7个（A1/B1/C1/D1/E1/E3/E4）已技术通过，7张限定预览待Chat艺术验收；E4小缺口待Chat与用户视觉确认后才解锁F1/F2。无关键帧被用户最终采用。
+- 项目目录：episodes/2026-12-09_奇怪的人类-吃蛋糕篇/；关联审片目录 review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/；首轮历史保留。现处阶段05艺术验收与修改：用户对第二轮提出A1/C1/D1/E1/E3不通过、B1保留、E4候选及F1/F2锁定。A1专项v003现已技术通过并提交单张限定预览，等待Chat与用户专项视觉验收；A1获基准认可前不修正其他镜头，也不解锁F1/F2。无关键帧被用户最终采用。
 - 编号按YYYY-MM-DD_项目名称，因Windows路径兼容将标题冒号替换为连字符，标题本身保持原样；编号立项后固定。
 
 ## 正式资料入口
 - 共享状态：[state.md](state.md)
 - 当前批准创作：[创作交付包v002](creative/creative-package_v002.md)（15秒、六镜、12艺术控制状态，按批准艺术修改指令制作）；历史：[创作交付包v001](creative/creative-package_v001.md)（8镜35秒，保留，不作为第二轮制作授权）
-- 技术方案、技术反馈：[首轮技术方案v001](production/technical-feedback_v001.md)；[首轮执行反馈v002](production/technical-feedback_v002.md)；[新版v002技术检查v003](production/technical-feedback_v003.md)（已批准）；[第二轮执行技术反馈v004](production/technical-feedback_v004.md)（本批阶段记录，F1/F2受E4视觉确认依赖锁阻塞）。
-- 当前批准艺术修改及第二轮授权：[revision-001_v001.md](revisions/revision-001_v001.md)；9个画面锚点、内置Image 2、3＋2与依赖锁、仅技术通过预览限定共享；不授权视频/Flow。
-- 专项审片入口、镜头索引：[审片入口](../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/project.md)；[shots-index.md](../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/shots-index.md)；[审片包v001](../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/review-package_v001.md)（首轮历史）；[审片包v002](../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/review-package_v002.md)（本轮A1/B1/C1/D1/E1/E3/E4，待Chat艺术验收，E4待基准确认）。
+- 技术方案、技术反馈：[首轮技术方案v001](production/technical-feedback_v001.md)；[首轮执行反馈v002](production/technical-feedback_v002.md)；[新版v002技术检查v003](production/technical-feedback_v003.md)（已批准）；[第二轮执行技术反馈v004](production/technical-feedback_v004.md)（历史）；[A1专项技术反馈v005](production/technical-feedback_v005.md)（现行执行与验收记录）。
+- 当前批准艺术修改及第二轮授权：[revision-001_v001.md](revisions/revision-001_v001.md)（第二轮）；[revision-002_v001.md](revisions/revision-002_v001.md)（A1眼部专项）。当前仅按revision-002 v001完成A1、内置Image 2、3＋2累计及限定预览共享；不授权其他帧、视频/Flow。
+- 专项审片入口、镜头索引：[审片入口](../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/project.md)；[shots-index.md](../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/shots-index.md)；[审片包v001](../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/review-package_v001.md)（首轮历史）；[审片包v003](../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/review-package_v003.md)（A1 v003专项预览待共同验收）；[审片包v002](../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/review-package_v002.md)（历史，按用户艺术意见更新镜头状态）。
 - 视频艺术包、Flow输入包：尚未建立。
 - 归档入口：尚未建立。
 

@@ -3,8 +3,14 @@
 - 项目编号：2026-12-09_奇怪的人类-吃蛋糕篇
 - 文件路径：review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/shots-index.md
 - 最近更新时间：2026-12-10
-- 更新方：Codex（第二轮制作与技术验收阶段交接）；Chat艺术验收与用户采用待补
-- 依据：创作包v002、技术反馈v004、revision-001 v001；用户2026-12-10第二轮授权及限定预览共享。
+- 更新方：Codex（A1专项技术交接）；Chat艺术验收与用户采用待补
+- 依据：创作包v002、technical-feedback_v004/v005、revision-001/002；用户对第二轮预览的艺术反馈及A1专项授权。
+
+## 最新A1专项状态（2026-12-10）
+
+- A1旧v002已被用户列为艺术验收不通过，不再作为身份基准；保留全部历史文件。A1 v003已技术通过，唯一共享预览为shot-001/shot-001_first_v003.jpg，等待Chat与用户专项视觉验收及身份基准决定。
+- A1专项调用累计：历史#1/#2；本批#3因嘴型漂移未通过，#4切换到锁定源图非目标区域的技术策略后通过，#5未使用。
+- C1/D1/E1/E3艺术验收不通过，等待A1认可及后续艺术交接；B1保留；E4仅候选，缺口基准未确认。F1/F2继续依赖锁定。未共享其它新图。
 
 ## 范围和依据
 - 正式项目入口、共享状态：episodes/2026-12-09_奇怪的人类-吃蛋糕篇/project.md、state.md
@@ -73,19 +79,19 @@
 - 用户采用：目前无任何关键帧被用户明确采用；节点③待确认。
 - 原始全分辨率PNG均留本地；GitHub只含六张通过的JPEG预览和必要文字索引。
 
-## 第二轮逐镜状态（v002；当前）
+## 第二轮逐镜状态（v002历史记录；当前艺术状态以最新A1专项记录为准）
 
-执行依据：creative-package_v002.md、technical-feedback_v003.md、revisions/revision-001_v001.md；具体尝试、可见证据、依赖及高清原件规格见episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/technical-feedback_v004.md与本目录review-package_v002.md。以下预览仅代表技术通过，Chat艺术验收及用户最终采用仍待确认。
+执行依据：creative-package_v002.md、technical-feedback_v003.md、revisions/revision-001_v001.md；具体尝试、可见证据、依赖及高清原件规格见episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/technical-feedback_v004.md与本目录review-package_v002.md。以下预览仅代表技术通过，不替代Chat艺术验收或用户最终采用；其后艺术反馈及A1专项状态以本索引最新记录、审片包v003和technical-feedback_v005为准。
 
 | 镜头/状态 | 当前技术状态 | 本地生产原件 | 已共享预览 | 依赖/待办 |
 | --- | --- | --- | --- | --- |
-| 001 / A1 | v002技术通过；眼睛结构与下视、手机分侧修正完成 | `production/keyframes/v002/shot-001_first_v002.png` | `shot-001/shot-001_first_v002.jpg` | Chat艺术验收/用户采用待确认；A2仍由视频承担 |
+| 001 / A1 | v002艺术验收不通过；v003专项修正技术通过，待共同艺术验收，尚非身份基准 | production/keyframes/v003/shot-001_first_v003.png（本地）；v002历史保留 | shot-001/shot-001_first_v003.jpg；v002旧预览保留为历史 | A1获得基准认可前不继续其它帧修正；A2仍由视频承担 |
 | 002 / B1 | 直接复用首轮first，技术核对通过 | `production/keyframes/v002/shot-002_first_v002.png`（原件复制；v001保留） | `shot-002/shot-002_first_v002.jpg` | F1同一顾客/桌位基准；Chat艺术验收/用户采用待确认 |
-| 003 / C1 | v002技术通过；下视疑惑与右爪持叉修正完成 | `production/keyframes/v002/shot-003_first_v002.png` | `shot-003/shot-003_first_v002.jpg` | C2由视频承担；Chat艺术验收/用户采用待确认 |
-| 004 / D1 | v002技术通过；双爪持机、后摄向蛋糕、黑眼结构正确 | `production/keyframes/v002/shot-004_first_v002.png` | `shot-004/shot-004_first_v002.jpg` | E1承接看屏；Chat艺术验收/用户采用待确认 |
-| 005 / E1 | v002技术通过；固定机位起始、完整蛋糕 | `production/keyframes/v002/shot-005_first_v002.png` | `shot-005/shot-005_first_v002.jpg` | E3/E4机位基准；Chat艺术验收/用户采用待确认 |
-| 005 / E3 | v002技术通过；完整蛋糕、手机归原点、右爪持叉 | `production/keyframes/v002/shot-005_ref-01_v002.png` | `shot-005/shot-005_ref-01_v002.jpg` | E1→E3同机位；Chat艺术验收/用户采用待确认 |
-| 005 / E4 | v002技术通过；唯一小缺口可辨 | `production/keyframes/v002/shot-005_last_v002.png` | `shot-005/shot-005_last_v002.jpg` | 缺口待Chat及用户视觉确认；此前不解锁F1 |
+| 003 / C1 | v002技术通过但艺术验收不通过；未修正，等待A1认可 | `production/keyframes/v002/shot-003_first_v002.png` | `shot-003/shot-003_first_v002.jpg` | C2由视频承担；Chat艺术验收/用户采用待确认 |
+| 004 / D1 | v002技术通过但艺术验收不通过；未修正，等待A1认可 | `production/keyframes/v002/shot-004_first_v002.png` | `shot-004/shot-004_first_v002.jpg` | E1承接看屏；Chat艺术验收/用户采用待确认 |
+| 005 / E1 | v002技术通过但艺术验收不通过；未修正，等待A1认可 | `production/keyframes/v002/shot-005_first_v002.png` | `shot-005/shot-005_first_v002.jpg` | E3/E4机位基准；Chat艺术验收/用户采用待确认 |
+| 005 / E3 | v002技术通过但艺术验收不通过；未修正，等待A1认可 | `production/keyframes/v002/shot-005_ref-01_v002.png` | `shot-005/shot-005_ref-01_v002.jpg` | E1→E3同机位；Chat艺术验收/用户采用待确认 |
+| 005 / E4 | v002技术通过；用户仅保留为候选参考，尚未采用/确认缺口基准 | `production/keyframes/v002/shot-005_last_v002.png` | `shot-005/shot-005_last_v002.jpg` | 缺口待Chat及用户视觉确认；此前不解锁F1 |
 | 008 / F1 | 未制作；依赖锁定 | 无 | 无 | E4缺口视觉确认+B1顾客基准通过后再制作 |
 | 008 / F2 | 未制作；依赖锁定 | 无 | 无 | F1技术通过后再制作 |
 
