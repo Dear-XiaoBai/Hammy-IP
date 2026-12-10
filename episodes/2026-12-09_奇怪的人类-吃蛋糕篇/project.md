@@ -10,16 +10,16 @@
 - 项目名称：奇怪的人类：吃蛋糕篇（Hammy第一集/G1真实单集测试）；立项日期：2026-12-09。
 - 用户明确立项依据：2026-12-09，G1创作对话：用户选「灵感B」，随后选择「A」纯生活幽默；针对故事探索稿v0.2及三句对白的拟定稿，用户回复「确认」，完成节点①。随后Chat提供艺术分镜审阅稿v0.1（8镜、35秒、逐镜图片艺术Prompt），明确说明「如果整体满意，我们就正式归档创作交付包，交给 Codex 进行技术可行性检查，暂不授权生成」，用户回复「满意」。按这一上下文记录为批准艺术方案及同意立项、文字交付技术检查；不是关键帧制作方案定稿或任何生成授权。
 - 主题、表达目标：好奇地观察人类；纯生活幽默、天真、轻松、俏皮，不说教或升华。
-- 项目目录：episodes/2026-12-09_奇怪的人类-吃蛋糕篇/；关联审片目录 review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/；首轮历史保留。现处阶段05艺术验收与修改，单集制作主动暂停；A1 v003技术通过但用户不认可，优先建设局部视觉参考。恢复条件及历史见暂停与恢复记录。无关键帧被用户最终采用。
+- 项目目录：episodes/2026-12-09_奇怪的人类-吃蛋糕篇/；关联审片目录 review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/；首轮历史保留。现处阶段05艺术验收与修改；A1 v005已正式采用为A1关键帧及本集连续性参考基准，EP01其他镜头仍暂停。整集节点③尚未完成。恢复条件及历史见暂停与恢复记录。
 - 编号按YYYY-MM-DD_项目名称，因Windows路径兼容将标题冒号替换为连字符，标题本身保持原样；编号立项后固定。
 
 ## 正式资料入口
 - 共享状态：[state.md](state.md)
-- **暂停断点与恢复入口：[pause-and-resume_v001.md](pause-and-resume_v001.md)**；当前最高优先级为官方素材的非生成式局部参考建设，不启动本集制作。
+- **暂停断点与恢复入口：[pause-and-resume_v001.md](pause-and-resume_v001.md)**；断点内容为历史恢复依据，当前A1 v005已采用，其他镜头仍暂停，后续制作需另行获得明确授权。
 - 当前批准创作：[创作交付包v002](creative/creative-package_v002.md)（15秒、六镜、12艺术控制状态，按批准艺术修改指令制作）；历史：[创作交付包v001](creative/creative-package_v001.md)（8镜35秒，保留，不作为第二轮制作授权）
-- 技术方案、技术反馈：[首轮技术方案v001](production/technical-feedback_v001.md)；[首轮执行反馈v002](production/technical-feedback_v002.md)；[新版v002技术检查v003](production/technical-feedback_v003.md)（已批准）；[第二轮执行技术反馈v004](production/technical-feedback_v004.md)（历史）；[A1专项技术反馈v005](production/technical-feedback_v005.md)（现行执行与验收记录）。
+- 技术方案、技术反馈：[首轮技术方案v001](production/technical-feedback_v001.md)；[首轮执行反馈v002](production/technical-feedback_v002.md)；[新版v002技术检查v003](production/technical-feedback_v003.md)（已批准）；[第二轮执行技术反馈v004](production/technical-feedback_v004.md)（历史）；[A1专项技术反馈v005](production/technical-feedback_v005.md)（历史）；[眼睑修正技术反馈v007](production/technical-feedback_v007.md)；[A1最终技术复核v008](production/technical-feedback_v008.md)（v005正式采用依据）。
 - 当前批准艺术修改及第二轮授权：[revision-001_v001.md](revisions/revision-001_v001.md)（第二轮）；[revision-002_v001.md](revisions/revision-002_v001.md)（A1眼部专项）。上述为历史批准及执行依据；当前主动暂停单集生成/编辑，恢复需明确核对授权，累计不重置。
-- 专项审片入口、镜头索引：[审片入口](../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/project.md)；[shots-index.md](../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/shots-index.md)；[审片包v001](../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/review-package_v001.md)（首轮历史）；[审片包v003](../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/review-package_v003.md)（A1 v003专项预览，用户未认可）；[审片包v002](../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/review-package_v002.md)（历史，按用户艺术意见更新镜头状态）。
+- 专项审片入口、镜头索引：[审片入口](../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/project.md)；[shots-index.md](../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/shots-index.md)；[审片包v001](../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/review-package_v001.md)（首轮历史）；[审片包v003](../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/review-package_v003.md)（A1 v003专项预览，用户未认可）；[审片包v004](../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/review-package_v004.md)（v006预览，艺术不通过）；v005获用户艺术验收并记录本地正式采用，未新增预览上传；[审片包v002](../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/review-package_v002.md)（历史，按用户艺术意见更新镜头状态）。
 - 视频艺术包、Flow输入包：尚未建立。
 - 归档入口：尚未建立。
 
