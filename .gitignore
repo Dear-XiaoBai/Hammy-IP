@@ -101,6 +101,58 @@ service-account*.json
 *.tfstate.*
 *.kubeconfig
 
+# 本次用户明确批准的局部视觉候选共享（仅逐文件例外；其他图片仍忽略）
+!/shared/detail-reference-candidates/v001/A_固定结构_参考板.png
+!/shared/detail-reference-candidates/v001/A_固定结构/A01_H02_正面完整面部.png
+!/shared/detail-reference-candidates/v001/A_固定结构/A02_H03_左前3-4完整面部.png
+!/shared/detail-reference-candidates/v001/A_固定结构/A03_H04_右前3-4完整面部.png
+!/shared/detail-reference-candidates/v001/A_固定结构/A04_H05_左侧面完整面部.png
+!/shared/detail-reference-candidates/v001/A_固定结构/A05_H06_右侧面完整面部.png
+!/shared/detail-reference-candidates/v001/A_固定结构/A06_H02_双眼眉位及球面.png
+!/shared/detail-reference-candidates/v001/A_固定结构/A07_H02_左眼原像素细节.png
+!/shared/detail-reference-candidates/v001/A_固定结构/A08_H02_右眼原像素细节.png
+!/shared/detail-reference-candidates/v001/A_固定结构/A09_H02_鼻口门牙连接.png
+!/shared/detail-reference-candidates/v001/A_固定结构/A10_H02_脸颊腮红雀斑色块.png
+!/shared/detail-reference-candidates/v001/B_视角视线/B01_H02_双眼局部.png
+!/shared/detail-reference-candidates/v001/B_视角视线/B01_H02_正面凝视_原始上下文.png
+!/shared/detail-reference-candidates/v001/B_视角视线/B01_H02_正面完整面部.png
+!/shared/detail-reference-candidates/v001/B_视角视线/B02_H03_左转头_双眼局部.png
+!/shared/detail-reference-candidates/v001/B_视角视线/B02_H03_左转头_完整面部.png
+!/shared/detail-reference-candidates/v001/B_视角视线/B02_H03_左转头_原始上下文.png
+!/shared/detail-reference-candidates/v001/B_视角视线/B03_H04_右转头_双眼局部.png
+!/shared/detail-reference-candidates/v001/B_视角视线/B03_H04_右转头_完整面部.png
+!/shared/detail-reference-candidates/v001/B_视角视线/B03_H04_右转头_原始上下文.png
+!/shared/detail-reference-candidates/v001/B_视角视线/B04_H15_仰视思考_双眼局部.png
+!/shared/detail-reference-candidates/v001/B_视角视线/B04_H15_仰视思考_完整面部.png
+!/shared/detail-reference-candidates/v001/B_视角视线/B04_H15_仰视思考_原始上下文.png
+!/shared/detail-reference-candidates/v001/B_视角视线/B05_H22-01_书桌专注_双眼局部.png
+!/shared/detail-reference-candidates/v001/B_视角视线/B05_H22-01_书桌专注_完整面部.png
+!/shared/detail-reference-candidates/v001/B_视角视线/B05_H22-01_书桌专注_原始上下文.png
+!/shared/detail-reference-candidates/v001/B_视角视线/B06_H38-01_看手机_双眼局部.png
+!/shared/detail-reference-candidates/v001/B_视角视线/B06_H38-01_看手机_完整面部.png
+!/shared/detail-reference-candidates/v001/B_视角视线/B06_H38-01_看手机_原始上下文.png
+!/shared/detail-reference-candidates/v001/B_视角与视线_参考板.png
+!/shared/detail-reference-candidates/v001/C_神情表情/C01_H09_开心.png
+!/shared/detail-reference-candidates/v001/C_神情表情/C02_H10_害羞.png
+!/shared/detail-reference-candidates/v001/C_神情表情/C03_H11_委屈难过.png
+!/shared/detail-reference-candidates/v001/C_神情表情/C04_H12-01_惊讶.png
+!/shared/detail-reference-candidates/v001/C_神情表情/C05_H13_生气.png
+!/shared/detail-reference-candidates/v001/C_神情表情/C06_H14_困倦闭眼.png
+!/shared/detail-reference-candidates/v001/C_神情表情/C07_H15_思考.png
+!/shared/detail-reference-candidates/v001/C_神情表情/C08_H16-02_用力坚定候选.png
+!/shared/detail-reference-candidates/v001/C_神情表情/C09_H24-01_含泪委屈.png
+!/shared/detail-reference-candidates/v001/C_神情表情/C10_H24-05_明显哭泣.png
+!/shared/detail-reference-candidates/v001/C_神情表情/C11_H25-01_拒绝摇头.png
+!/shared/detail-reference-candidates/v001/C_神情表情/C12_H27-02_说话静态嘴型.png
+!/shared/detail-reference-candidates/v001/C_神情表情/C13_H28-01_期待.png
+!/shared/detail-reference-candidates/v001/C_神情表情/C14_H29-01_害怕.png
+!/shared/detail-reference-candidates/v001/C_神情表情/C15_H30-01_无奈.png
+!/shared/detail-reference-candidates/v001/C_神情表情/C16_H31-01_伸懒腰困倦.png
+!/shared/detail-reference-candidates/v001/C_神情表情/C17_H36-03_慌张.png
+!/shared/detail-reference-candidates/v001/C_神情表情/C18_H37-01_发懵困惑.png
+!/shared/detail-reference-candidates/v001/C_神情表情/C19_H22-01_专注学习.png
+!/shared/detail-reference-candidates/v001/C_神情表情/C20_H23-02_安静满足候选.png
+!/shared/detail-reference-candidates/v001/C_神情与表情_参考板.png
 # F3：仅为明确获准的审片预览提供限定文件名例外；不是上传授权
 # Git 在 core.ignoreCase=true 时也会匹配大小写变体；必须按协作协议第5.4节精确核验实际暂存路径。
 # 其他生产图片、原始素材、视频、音频及工程文件继续使用上面的默认忽略规则
