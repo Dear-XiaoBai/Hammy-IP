@@ -1,3 +1,11 @@
+## 2026-12-10 恢复制作执行结果（最新现行）
+
+- revision-003 v001执行完成：C1/D1/E1技术通过，E3累计5次仍未通过并停止。Chat与用户待审包v005中的三张预览；E3没有共享图，且未采用任何新关键帧。A1 v005连续性基准不变，节点③仍未完成。
+- C1 v003原件：episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/keyframes/v003/shot-003_first_v003.png；预览shot-003/shot-003_first_v003.jpg。
+- D1 v003原件：episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/keyframes/v003/shot-004_first_v003.png；预览shot-004/shot-004_first_v003.jpg。
+- E1 v003原件：episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/keyframes/v003/shot-005_E1_first_v003.png；预览shot-005/shot-005_E1_first_v003.jpg。
+- E3 attempt-04/attempt-05高清PNG仅本地。第5次改以attempt-04作局部修正底图，眼缘弧带明显减轻但叉尖仍触碰蛋糕奶油；5/5上限已到，不再生成、不共享。详情见technical-feedback_v009.md。
+
 # 《奇怪的人类：吃蛋糕篇》· 镜头与图片索引
 
 - 项目编号：2026-12-09_奇怪的人类-吃蛋糕篇
@@ -109,10 +117,10 @@
 | --- | --- | --- | --- | --- |
 | 001 / A1 | v005正式采用为A1关键帧及本集连续性基准；v006艺术不通过；其它历史保留 | production/keyframes/v005/shot-001_first_v005.png（本地正式采用）；v002–v004、v006历史保留 | v003及v006历史预览；v005未上传 | A1累计7次；其它镜头暂停；节点③未完成 |
 | 002 / B1 | 直接复用首轮first，技术核对通过 | `production/keyframes/v002/shot-002_first_v002.png`（原件复制；v001保留） | `shot-002/shot-002_first_v002.jpg` | F1同一顾客/桌位基准；Chat艺术验收/用户采用待确认 |
-| 003 / C1 | v002技术通过但艺术验收不通过；未修正，等待A1认可 | `production/keyframes/v002/shot-003_first_v002.png` | `shot-003/shot-003_first_v002.jpg` | C2由视频承担；Chat艺术验收/用户采用待确认 |
-| 004 / D1 | v002技术通过但艺术验收不通过；未修正，等待A1认可 | `production/keyframes/v002/shot-004_first_v002.png` | `shot-004/shot-004_first_v002.jpg` | E1承接看屏；Chat艺术验收/用户采用待确认 |
-| 005 / E1 | v002技术通过但艺术验收不通过；未修正，等待A1认可 | `production/keyframes/v002/shot-005_first_v002.png` | `shot-005/shot-005_first_v002.jpg` | E3/E4机位基准；Chat艺术验收/用户采用待确认 |
-| 005 / E3 | v002技术通过但艺术验收不通过；未修正，等待A1认可 | `production/keyframes/v002/shot-005_ref-01_v002.png` | `shot-005/shot-005_ref-01_v002.jpg` | E1→E3同机位；Chat艺术验收/用户采用待确认 |
+| 003 / C1 | v003技术通过，待Chat与用户艺术复验；未采用 | `production/keyframes/v003/shot-003_first_v003.png`（v002保留） | `shot-003/shot-003_first_v003.jpg` | 自然低头看完整蛋糕；C2由视频承担 |
+| 004 / D1 | v003技术通过，待Chat与用户艺术复验；未采用 | `production/keyframes/v003/shot-004_first_v003.png`（v002保留） | `shot-004/shot-004_first_v003.jpg` | 专注看手机；E1承接看屏 |
+| 005 / E1 | v003技术通过，待Chat与用户艺术复验；未采用 | `production/keyframes/v003/shot-005_E1_first_v003.png`（v002保留） | `shot-005/shot-005_E1_first_v003.jpg` | E3依赖已执行但未通过，连续性需待后续确认 |
+| 005 / E3 | v003技术未通过，累计5/5后停止；未采用 | `production/keyframes/v003/shot-005_ref-01_first_v003_attempt-04.png`、`shot-005_ref-01_first_v003_attempt-05.png`（仅本地；v002保留） | 无（失败候选不共享） | 叉尖仍触碰奶油；新授权及连续性复核前不继续 |
 | 005 / E4 | v002技术通过；用户仅保留为候选参考，尚未采用/确认缺口基准 | `production/keyframes/v002/shot-005_last_v002.png` | `shot-005/shot-005_last_v002.jpg` | 缺口待Chat及用户视觉确认；此前不解锁F1 |
 | 008 / F1 | 未制作；依赖锁定 | 无 | 无 | E4缺口视觉确认+B1顾客基准通过后再制作 |
 | 008 / F2 | 未制作；依赖锁定 | 无 | 无 | F1技术通过后再制作 |
