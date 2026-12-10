@@ -5,7 +5,13 @@
 - 更新方：Chat创作中心（暂停断点归档）
 - 依据：用户明确提出当前进度保存及局部视觉参考最高优先级，经讨论后确认开始；断点归档提交 acad2c9eadd36de1cbdb0fc29fe4253c6035d572；系统决策v1.0.26、协议v1.4。
 
-## 2026-12-10 Chat复核局部参考接入（最新现行）
+## 2026-12-10 A1第5次局部参考验证（最新现行）
+- 用户仅批准A1一次Image 2局部视觉参考验证，累计第5次。实际输入A1 v003底图、A06/A08结构参考、B06下视方向参考、C13期待表情参考；均已实际查看。一次6路径参数校验被工具在模型执行前拒绝，没有生成；之后以5路径执行了唯一一次实际Image 2生成。
+- 输出 `production/keyframes/v004/shot-001_first_v004.png` 本地保留（942×1670 PNG，2,088,841字节）。技术反馈：[technical-feedback_v006.md](production/technical-feedback_v006.md)。未技术通过，不生成审片JPEG、不新增上传。
+- 验收：双眼仍有明显上缘弧带与邻近轮廓，双眼皮感未充分消除，故本次不通过；下视方向较v003清楚，期待表情与原嘴型保留。具体证据见v006。未执行修正或第二次生成。
+- A1累计5次，当前轮次上限已到；禁止第6次及跨镜头转移。EP01仍主动暂停；C1/D1/E1/E3不修正，F1/F2不生成，既有镜头依赖锁不变。下一步由Chat创作中心与用户审阅v004及v006并决定后续。
+
+## 2026-12-10 Chat复核局部参考接入（历史记录）
 - Chat已核对Codex提交64a1c28b9a2010fc61c5f7a4ca3eb9f5f146c638的六份变更文件、现行视觉规范v1.1、README/CSV/JSON及Skill/选图reference；48条CSV与JSON逐字段一致，A10/B18/C20及正式采用状态正确，来源、尺寸、裁切、派生路径与2bcce7e版本一致；C19修订正确。接入文字验收通过。未独立访问Codex本地文件，未重新验收48张图片，未进行生成验证。
 - 下一步：Chat提出A1第5次最小验证草案，待用户明确批准方案及执行授权；EP01保持暂停，A1累计4次不重置。仅以A1作为拟验证对象，其他镜头保持原状态；旧授权不恢复。视觉规范v1.1第6.1节的接入待办为批准时点记录，实际实施状态以本节为准。
 - 本次仅更新共享状态，不更改创作、正式规范、素材、Skills或授权；不执行图片制作、上传或Flow。
@@ -37,7 +43,7 @@
 
 ## 当前批准指针及授权
 - [project.md](project.md)
-- [创作包v002](creative/creative-package_v002.md)、[技术反馈v003](production/technical-feedback_v003.md)、[revision-001 v001](revisions/revision-001_v001.md)、[revision-002 v001](revisions/revision-002_v001.md)、[v004](production/technical-feedback_v004.md)、[v005](production/technical-feedback_v005.md)；[最新A1审片包v003](../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/review-package_v003.md)。
+- [创作包v002](creative/creative-package_v002.md)、[技术反馈v003](production/technical-feedback_v003.md)、[revision-001 v001](revisions/revision-001_v001.md)、[revision-002 v001](revisions/revision-002_v001.md)、[v004](production/technical-feedback_v004.md)、[v005](production/technical-feedback_v005.md)、[v006](production/technical-feedback_v006.md)；[最近共享A1审片包v003](../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/review-package_v003.md)。v004验证图仅本地保留，未共享审片包。
 - 节点①②新版曾确认；当前制作暂停，③④⑤均未确认。仅授权本次断点及必要文字入口更新、专项设计及任务草拟；本地素材提取按用户通知和实际任务范围开展。现有72张原图及派生图暂留本地，不扩大共享。未来恢复单集、实测生成、正式资产升格或核心规则修改须用户明确确认。历史授权不自动恢复或延长。
 
 ## 历史状态记录（暂停前Codex交接原文保留；其中“现行”“下一步”仅代表当时，以本文件上文为准）
