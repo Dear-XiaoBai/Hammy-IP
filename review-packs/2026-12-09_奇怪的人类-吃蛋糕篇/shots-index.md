@@ -2,17 +2,17 @@
 
 - 项目编号：2026-12-09_奇怪的人类-吃蛋糕篇
 - 文件路径：review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/shots-index.md
-- 最近更新时间：2026-12-09 16:46 UTC+08:00
-- 更新方：Codex（记录制作及技术验收）；Chat艺术验收与用户采用待补
-- 依据：创作包v001；阶段03技术反馈v001；阶段04执行及验收见episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/technical-feedback_v002.md；用户2026-12-09阶段04授权。当前提交SHA提交后报告。
+- 最近更新时间：2026-12-10
+- 更新方：Codex（第二轮制作与技术验收阶段交接）；Chat艺术验收与用户采用待补
+- 依据：创作包v002、技术反馈v004、revision-001 v001；用户2026-12-10第二轮授权及限定预览共享。
 
 ## 范围和依据
 - 正式项目入口、共享状态：episodes/2026-12-09_奇怪的人类-吃蛋糕篇/project.md、state.md
-- 批准分镜及图片艺术Prompt：episodes/2026-12-09_奇怪的人类-吃蛋糕篇/creative/creative-package_v001.md v001
+- 当前批准分镜及图片艺术Prompt：episodes/2026-12-09_奇怪的人类-吃蛋糕篇/creative/creative-package_v002.md v002；第一轮v001资料保留为历史记录。
 - 审片入口/包：project.md、review-package_v001.md
 - 更新原因：阶段04共执行12次生成；只索引6张通过技术验收并获准共享的预览。失败候选保持本地，不覆盖历史。所有镜头的执行及未解决项见技术反馈v002。
 
-## 逐镜概况
+## 第一轮逐镜概况（历史记录；不覆盖第二轮状态）
 
 ### shot-001 · 准备吃蛋糕
 - 当前镜头状态：有一张技术通过候选，等待Chat艺术验收/用户采用。
@@ -72,3 +72,21 @@
 - Chat艺术验收：待Chat逐图实际读取；本索引不代替艺术判断。
 - 用户采用：目前无任何关键帧被用户明确采用；节点③待确认。
 - 原始全分辨率PNG均留本地；GitHub只含六张通过的JPEG预览和必要文字索引。
+
+## 第二轮逐镜状态（v002；当前）
+
+执行依据：creative-package_v002.md、technical-feedback_v003.md、revisions/revision-001_v001.md；具体尝试、可见证据、依赖及高清原件规格见episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/technical-feedback_v004.md与本目录review-package_v002.md。以下预览仅代表技术通过，Chat艺术验收及用户最终采用仍待确认。
+
+| 镜头/状态 | 当前技术状态 | 本地生产原件 | 已共享预览 | 依赖/待办 |
+| --- | --- | --- | --- | --- |
+| 001 / A1 | v002技术通过；眼睛结构与下视、手机分侧修正完成 | `production/keyframes/v002/shot-001_first_v002.png` | `shot-001/shot-001_first_v002.jpg` | Chat艺术验收/用户采用待确认；A2仍由视频承担 |
+| 002 / B1 | 直接复用首轮first，技术核对通过 | `production/keyframes/v002/shot-002_first_v002.png`（原件复制；v001保留） | `shot-002/shot-002_first_v002.jpg` | F1同一顾客/桌位基准；Chat艺术验收/用户采用待确认 |
+| 003 / C1 | v002技术通过；下视疑惑与右爪持叉修正完成 | `production/keyframes/v002/shot-003_first_v002.png` | `shot-003/shot-003_first_v002.jpg` | C2由视频承担；Chat艺术验收/用户采用待确认 |
+| 004 / D1 | v002技术通过；双爪持机、后摄向蛋糕、黑眼结构正确 | `production/keyframes/v002/shot-004_first_v002.png` | `shot-004/shot-004_first_v002.jpg` | E1承接看屏；Chat艺术验收/用户采用待确认 |
+| 005 / E1 | v002技术通过；固定机位起始、完整蛋糕 | `production/keyframes/v002/shot-005_first_v002.png` | `shot-005/shot-005_first_v002.jpg` | E3/E4机位基准；Chat艺术验收/用户采用待确认 |
+| 005 / E3 | v002技术通过；完整蛋糕、手机归原点、右爪持叉 | `production/keyframes/v002/shot-005_ref-01_v002.png` | `shot-005/shot-005_ref-01_v002.jpg` | E1→E3同机位；Chat艺术验收/用户采用待确认 |
+| 005 / E4 | v002技术通过；唯一小缺口可辨 | `production/keyframes/v002/shot-005_last_v002.png` | `shot-005/shot-005_last_v002.jpg` | 缺口待Chat及用户视觉确认；此前不解锁F1 |
+| 008 / F1 | 未制作；依赖锁定 | 无 | 无 | E4缺口视觉确认+B1顾客基准通过后再制作 |
+| 008 / F2 | 未制作；依赖锁定 | 无 | 无 | F1技术通过后再制作 |
+
+第二轮其余A2/C2/E2状态继续作为动态表演职责，不新增静帧。第二轮尝试记录为Image 2共11次；B1直接复用无生成。节点③未通过，无用户最终采用图。
