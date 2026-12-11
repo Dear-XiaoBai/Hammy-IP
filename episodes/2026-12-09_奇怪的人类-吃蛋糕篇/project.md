@@ -2,9 +2,17 @@
 
 - 项目编号：2026-12-09_奇怪的人类-吃蛋糕篇
 - 文件路径：episodes/2026-12-09_奇怪的人类-吃蛋糕篇/project.md
-- 最近更新时间：2026-12-10
-- 更新方：Codex（revision-003执行交接）
+- 最近更新时间：2026-12-11
+- 更新方：Chat（revision-004批准及交接）
 - 依据：系统决策v1.0.26、协议v1.4、创作包v002、revision-003 v001、technical-feedback_v009；此前暂停断点归档及历史授权均保留。
+
+## 2026-12-11 revision-004 v001 已批准（最新现行）
+
+- 用户对Chat的revision-004修改方案及制作授权明确回复「确认」。正式指令已归档，提交c6a42e3501a4f1d269b6bda79490cf1202dc7422；阶段05待Codex执行。
+- C1 v003（图1）修表情及视线、D1 v003（图2）仅修正看手机的眼球；各历史3/5，实质切换策略后最多再2次。E3仅以attempt-04（图4）为初始底图，保护满意眼睛与表情，仅调整持叉使叉尖离开完整蛋糕，开启新专项最多2次（历史#6/#7），原5次保留；attempt-05不采用。执行范围、精确源路径及验收见revision-004 v001。
+- E1 v003（图3）艺术及技术通过，保留不改，最终采用待明确确认；A1 v005正式采用、B1保留；E4候选不改，F1/F2锁定。按批准前置依赖执行并核对D1/E1连续性，E1及关联前置合格后才执行E3。
+- 仅授权Codex内置Image 2在上述范围内制作、自主技术修正及技术通过整幅预览共享；遵守指令的次数、停止条件、版本保护及上传范围。不得修改核心规范、原图或未授权镜头；不授权视频、Flow、剪辑、发布或额外付费。15秒创作包v002不变，节点③④⑤未完成。
+- 下一步：Codex安全同步最新main并按revision-004 v001执行，提交独立技术反馈及获准预览供Chat与用户复验。旧授权不恢复；未实际生成新图。
 
 ## 项目身份
 ## 2026-12-10 恢复关键帧制作执行交接（最新）
@@ -22,7 +30,7 @@
 
 ## 正式资料入口
 - 共享状态：[state.md](state.md)
-- 现行制作授权：[revision-003 v001](revisions/revision-003_v001.md)（仅C1/D1/E1/E3）。
+- 现行制作授权：[revision-004 v001](revisions/revision-004_v001.md)（仅C1/D1/E3；revision-003为历史）。
 - **暂停断点与恢复入口：[pause-and-resume_v001.md](pause-and-resume_v001.md)**；断点内容为历史恢复依据，当前A1 v005已采用，C1/D1/E1/E3按[revision-003 v001](revisions/revision-003_v001.md)恢复制作，其他镜头仍暂停。
 - 当前批准创作：[创作交付包v002](creative/creative-package_v002.md)（15秒、六镜、12艺术控制状态，按批准艺术修改指令制作）；历史：[创作交付包v001](creative/creative-package_v001.md)（8镜35秒，保留，不作为第二轮制作授权）
 - 技术方案、技术反馈：[首轮技术方案v001](production/technical-feedback_v001.md)；[首轮执行反馈v002](production/technical-feedback_v002.md)；[新版v002技术检查v003](production/technical-feedback_v003.md)（已批准）；[第二轮执行技术反馈v004](production/technical-feedback_v004.md)（历史）；[A1专项技术反馈v005](production/technical-feedback_v005.md)（历史）；[眼睑修正技术反馈v007](production/technical-feedback_v007.md)；[A1最终技术复核v008](production/technical-feedback_v008.md)（A1 v005正式采用依据）；[本轮执行技术反馈v009](production/technical-feedback_v009.md)（C1/D1/E1通过，E3停止）。
