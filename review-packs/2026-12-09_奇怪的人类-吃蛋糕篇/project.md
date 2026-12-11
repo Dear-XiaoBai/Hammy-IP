@@ -1,10 +1,16 @@
 # 《奇怪的人类：吃蛋糕篇》· 专项审片入口
 
+## 2026-12-11 revision-004 执行交接（最新）
+
+- 执行依据：EP01 [revision-004 v001](../../episodes/2026-12-09_奇怪的人类-吃蛋糕篇/revisions/revision-004_v001.md)；实际结果：[technical-feedback_v010.md](../../episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/technical-feedback_v010.md)。
+- 本次审片包：[review-package_v006.md](review-package_v006.md)，仅含技术通过的D1 v004与E3 v004整幅预览；C1达到授权上限仍未通过，无共享图片。
+- 下一步：Chat创作中心与用户实际查看D1/E3预览并艺术复验。D1/E3技术通过不等于艺术通过或采用；C1重开需要新授权。其它镜头、E4、F1/F2状态按EP01 state.md及镜头索引执行。
+
 - 项目编号：2026-12-09_奇怪的人类-吃蛋糕篇
 - 文件路径：review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/project.md
-- 最近更新时间：2026-12-10
-- 更新方：Codex制作中心（A1专项交接）
-- 依据：正式项目v002、technical-feedback_v004/v005、revision-001/002 v001；A1专项基准main提交dc26230ad43bd9d09d1f4d0bf112ebcef3548268。
+- 最近更新时间：2026-12-11
+- 更新方：Codex制作中心（revision-004执行交接）
+- 依据：正式项目v002、revision-004 v001、technical-feedback_v010、review-package v006。
 
 ## 正式项目关联
 - 正式项目入口及共享状态：episodes/2026-12-09_奇怪的人类-吃蛋糕篇/project.md；episodes/2026-12-09_奇怪的人类-吃蛋糕篇/state.md

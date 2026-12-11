@@ -1,3 +1,11 @@
+## 2026-12-11 revision-004 执行结果（最新现行）
+
+- 已按用户批准的revision-004 v001执行，基线为GitHub main `72e316b69b85bf4d01a0f7da532b8ad7d6d4b14f`。完整尝试、SHA、技术证据与限制见[technical-feedback_v010.md](production/technical-feedback_v010.md)。
+- C1历史第4、5次均未通过，累计5/5停止；失败候选留本地，不共享。D1第4次技术通过后停止，累计4/5。E3旧5次记录保留；新独立专项轮第1次即历史#6技术通过后停止，新轮已用1/2。
+- 通过帧及预览：D1 `production/keyframes/v004/shot-004_first_v004.png` 与 `../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/shot-004/shot-004_first_v004.jpg`；E3 `production/keyframes/v004/shot-005_ref-01_first_v004.png` 与 `../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/shot-005/shot-005_ref-01_first_v004.jpg`。审片包：[review-package_v006.md](../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/review-package_v006.md)。
+- E3以图4 attempt-04为唯一底图；叉尖与奶油之间现有可辨空气间隙。图4获认可的眼睛、自然眼白和表情在视觉核对中保持；不声称像素级未变化。E1 v003、A1 v005及历史图均保留未改。
+- D1/E3仅技术通过，待Chat创作中心艺术复验及用户决定；C1没有通过技术验收的候选。未形成最终采用指针、未完成节点③。E4不改、F1/F2继续锁定；除本revision外的镜头及视频/Flow/剪辑保持暂停。官方素材、角色圣经、视觉规范、母提示词及Skills未改。
+
 ## 2026-12-11 revision-004 v001 已批准（最新现行）
 
 - 用户对Chat的revision-004修改方案及制作授权明确回复「确认」。正式指令已归档，提交c6a42e3501a4f1d269b6bda79490cf1202dc7422；阶段05待Codex执行。

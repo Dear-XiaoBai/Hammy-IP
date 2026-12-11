@@ -1,3 +1,16 @@
+## 2026-12-11 revision-004 执行索引（最新）
+
+- 执行记录：[EP01 technical-feedback_v010.md](../../episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/technical-feedback_v010.md)；本次审片包：[review-package_v006.md](review-package_v006.md)。依revision-004 v001执行；预览只包含技术通过图。
+
+| 镜头/状态 | 最新技术状态 | 本地生产原件 | 共享预览 | 依赖/待办 |
+| --- | --- | --- | --- | --- |
+| 003 / C1 | v004尝试#4、#5未通过，累计5/5停止；无可共享图、未采用 | `episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/keyframes/v004/shot-003_first_v004_attempt-04.png`；`episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/keyframes/v004/shot-003_first_v004_attempt-05.png`（本地失败候选；v003历史保留） | 无 | 第4次眼白过量；第5次嘴部仍偏小、悬空。重开须新授权 |
+| 004 / D1 | v004第4次技术通过，累计4/5；待艺术复验、未采用 | `episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/keyframes/v004/shot-004_first_v004.png` | `shot-004/shot-004_first_v004.jpg` | 明确看手机，接E1 v003；真实动态视线未测 |
+| 005 / E1 | v003保持技术/艺术通过，不修改、未设最终采用 | `episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/keyframes/v003/shot-005_E1_first_v003.png` | `shot-005/shot-005_E1_first_v003.jpg`（历史） | E3机位及连续性前置保持 |
+| 005 / E3 ref-01 | 新专项轮第1次（历史#6）技术通过；待艺术复验、未采用 | `episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/keyframes/v004/shot-005_ref-01_first_v004.png` | `shot-005/shot-005_ref-01_first_v004.jpg` | 图4 attempt-04为唯一底图；叉尖已离开奶油。旧5次保留，新轮因通过即停；E4仍不变 |
+| 005 / E4 | 不变 | `production/keyframes/v002/shot-005_last_v002.png` | 历史预览 | 不在本次授权内 |
+| 008 / F1、F2 | 继续锁定，未制作 | 无 | 无 | E4缺口基准等后续决定 |
+
 ## 2026-12-11 revision-004 v001 已批准（最新现行）
 
 - 用户对Chat的revision-004修改方案及制作授权明确回复「确认」。正式指令已归档，提交c6a42e3501a4f1d269b6bda79490cf1202dc7422；阶段05待Codex执行。
