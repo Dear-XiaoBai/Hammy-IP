@@ -1,3 +1,11 @@
+## 2026-12-11 revision-005 执行结果（最新现行）
+
+- 基线main：`b34cd7f4d129b2c4a85fef74a35d6132fd06b779`；安全快进同步后按批准的创作包v003和revision-005 v001执行。
+- C1新专项第1次（历史累计第6次）技术通过即停止。PNG本地：`production/keyframes/v005/shot-003_first_v005_attempt-06.png`；全幅技术通过预览已获准共享至 `review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/shot-003/shot-003_first_v005.jpg`。待Chat与用户艺术验收，不自动采用。
+- F1保留首轮shot-008 first/last各1次历史调用；本轮#3首次、#4/#5针对性修正均未形成清楚可见的唯一蛋糕缺口。累计5次，已到3＋2边界，停止；三张候选仅本地留存，无共享预览。F1未通过，依赖该缺口的后续动态连续性不得视为已锁定；重开须Chat评估并经用户另行批准。
+- A1 v005、B1 v002、D1 v004、E1 v003均未改；不制作E3、E4、F2。本次没有视频/平台操作。节点③仍未完成；当前转 Chat/用户复验C1并评估F1失败原因。
+- 详细调用、可见证据、文件规格和停止边界见 [technical-feedback_v011.md](production/technical-feedback_v011.md)；审片包：[review-package_v007.md](../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/review-package_v007.md)。
+
 ## 2026-12-11 六张必要关键帧方案已批准（现行）
 
 - 用户对Chat明确提出的帧职责调整、B1/D1/E1采用及C1/F1制作授权回复「恩，你继续」。正式批准创作包[ v003 ](creative/creative-package_v003.md)（d0e26a0eebde2d95ba8d1a4902165c1b491e2aaf）及revision-005 v001（137b4b2c2687f08120b002246197d855c58886cf）；六镜、12艺术状态、三句对白及15秒不变。

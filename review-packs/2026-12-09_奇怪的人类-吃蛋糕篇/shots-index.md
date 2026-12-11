@@ -1,3 +1,15 @@
+# 2026-12-11 revision-005 执行索引（最新）
+
+- 执行记录：[EP01 technical-feedback_v011.md](../../episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/technical-feedback_v011.md)；审片包：[review-package_v007.md](review-package_v007.md)。GitHub基线 `b34cd7f4d129b2c4a85fef74a35d6132fd06b779`。
+- 四张已采用图：A1 v005、B1 v002、D1 v004、E1 v003，均未改。只执行获准的C1/F1。C1技术通过待艺术复验；F1累计5次未通过并停止。
+
+| 镜头/状态 | 最新技术状态 | 本地生产原件 | 共享预览 | 依赖/待办 |
+| --- | --- | --- | --- | --- |
+| 003 / C1 | v005本轮#6（新专项第1次）技术通过，待艺术复验/用户采用 | `episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/keyframes/v005/shot-003_first_v005_attempt-06.png` | `shot-003/shot-003_first_v005.jpg` | 闭嘴、轻歪头、向下看蛋糕、低叉；视频承担开口对白与拿手机动作 |
+| 008 / F1 | 历史#1/#2 + 本轮#3/#4/#5，累计5次仍未通过，达到3＋2上限停止 | `episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/keyframes/v002/shot-008_first_v002_attempt-03.png`；`episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/keyframes/v002/shot-008_first_v002_attempt-04.png`；`episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/keyframes/v002/shot-008_first_v002_attempt-05.png`（仅本地） | 无，失败候选不共享 | 三次均未形成清楚的唯一蛋糕实体缺口；依赖缺口的F/E连续性未锁定，重开须新评估及用户授权 |
+
+E3、E4、F2未制作；动态表演职责及四张已采用图不变。F1通过前不将其缺口作为视频连续性基准。节点③未完成。
+
 ## 2026-12-11 六张必要关键帧方案已批准（现行）
 
 - 用户对Chat明确提出的帧职责调整、B1/D1/E1采用及C1/F1制作授权回复「恩，你继续」。正式批准创作包[ v003 ](../../episodes/2026-12-09_奇怪的人类-吃蛋糕篇/creative/creative-package_v003.md)（d0e26a0eebde2d95ba8d1a4902165c1b491e2aaf）及revision-005 v001（137b4b2c2687f08120b002246197d855c58886cf）；六镜、12艺术状态、三句对白及15秒不变。

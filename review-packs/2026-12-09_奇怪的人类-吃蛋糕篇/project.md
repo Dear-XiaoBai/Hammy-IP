@@ -1,5 +1,11 @@
 # 《奇怪的人类：吃蛋糕篇》· 专项审片入口
 
+# 2026-12-11 revision-005 执行交接（最新）
+
+- 执行记录：[technical-feedback_v011.md](../../episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/technical-feedback_v011.md)；审片包：[review-package_v007.md](review-package_v007.md)；镜头索引：[shots-index.md](shots-index.md)。
+- C1 v005 attempt-06已技术通过，预览已共享，待Chat与用户艺术验收。F1累计5次未通过后停止，失败候选未共享；重新制作需另行评估及授权。
+- 其余四张已采用帧不变；E3/E4/F2未制作。节点③未完成。
+
 ## 2026-12-11 revision-004 执行交接（最新）
 
 - 执行依据：EP01 [revision-004 v001](../../episodes/2026-12-09_奇怪的人类-吃蛋糕篇/revisions/revision-004_v001.md)；实际结果：[technical-feedback_v010.md](../../episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/technical-feedback_v010.md)。

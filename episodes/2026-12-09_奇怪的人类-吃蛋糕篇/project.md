@@ -6,6 +6,13 @@
 - 更新方：Chat（revision-005批准及交接）
 - 依据：系统决策v1.0.32、协议v1.5、创作包v003、revision-005 v001、technical-feedback_v010及最新只读评估；历史授权保留但不恢复。
 
+## 2026-12-11 revision-005 执行交接（最新）
+
+- 已按创作包v003及revision-005 v001执行C1、F1两个目标。详细结果见 [state.md](state.md) 与 [technical-feedback_v011.md](production/technical-feedback_v011.md)；审片包：[review-package_v007.md](../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/review-package_v007.md)。
+- C1 v005 attempt-06技术通过，唯一共享预览为审片包v007所列整幅JPEG，待Chat/用户艺术验收。
+- F1历史累计5次后仍未通过，已停止；失败候选仅本地保存，无F1共享预览。恢复F1需Chat重新评估并由用户另行批准。
+- A1 v005、B1 v002、D1 v004、E1 v003保持不变；E3/E4/F2未制作。节点③未完成，阶段06尚未启动。
+
 ## 2026-12-11 六张必要关键帧方案已批准（现行）
 
 - 用户对Chat明确提出的帧职责调整、B1/D1/E1采用及C1/F1制作授权回复「恩，你继续」。正式批准创作包[ v003 ](creative/creative-package_v003.md)（d0e26a0eebde2d95ba8d1a4902165c1b491e2aaf）及revision-005 v001（137b4b2c2687f08120b002246197d855c58886cf）；六镜、12艺术状态、三句对白及15秒不变。
