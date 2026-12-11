@@ -44,7 +44,7 @@
 - 技术方案、技术反馈：[首轮技术方案v001](production/technical-feedback_v001.md)；[首轮执行反馈v002](production/technical-feedback_v002.md)；[新版v002技术检查v003](production/technical-feedback_v003.md)（已批准）；[第二轮执行技术反馈v004](production/technical-feedback_v004.md)（历史）；[A1专项技术反馈v005](production/technical-feedback_v005.md)（历史）；[眼睑修正技术反馈v007](production/technical-feedback_v007.md)；[A1最终技术复核v008](production/technical-feedback_v008.md)（A1 v005正式采用依据）；[本轮执行技术反馈v009](production/technical-feedback_v009.md)（C1/D1/E1通过，E3停止）。
 - 当前批准艺术修改及第二轮授权：[revision-001_v001.md](revisions/revision-001_v001.md)（第二轮）；[revision-002_v001.md](revisions/revision-002_v001.md)（A1眼部专项）。以上内容为授权与执行依据；revision-003所列C1/D1/E1/E3已恢复并执行，状态见technical-feedback_v009；其余镜头仍暂停，累计不重置。
 - 专项审片入口、镜头索引：[审片入口](../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/project.md)；[shots-index.md](../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/shots-index.md)；[审片包v001](../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/review-package_v001.md)（首轮历史）；[审片包v003](../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/review-package_v003.md)（A1 v003专项预览，用户未认可）；[审片包v004](../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/review-package_v004.md)（A1 v006预览，艺术不通过）；A1 v005获用户艺术验收并正式采用；[审片包v005](../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/review-package_v005.md)（本轮C1/D1/E1技术通过预览，待艺术复验；E3未通过未共享）；[审片包v002](../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/review-package_v002.md)（历史，按用户艺术意见更新镜头状态）。
-- 视频艺术包、Flow输入包：尚未建立。
+- 最终通用视频Prompt交付包：尚未建立（阶段06；已采用必要关键帧＋完整逐镜Prompt）；Flow专项适配包仅按需，不是默认交付。
 - 归档入口：尚未建立。
 
 实际阶段及批准指针以state.md及后续镜头索引为准。
