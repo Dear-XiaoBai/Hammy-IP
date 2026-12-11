@@ -1,6 +1,6 @@
 ---
 name: hammy-video-preproduction
-description: Produce Hammy short-video technical deliverables from an approved creative handoff, including feasibility review, local reference selection, authorized keyframe production and technical QA, and a Google Flow input package. Use for Codex production-center work, not for originating stories or creative storyboards.
+description: Produce Hammy short-video technical deliverables from an approved creative handoff, including feasibility review, local reference selection, authorized keyframe production and technical QA, and validation of platform-neutral video prompts and approved keyframe mappings. Use for Codex production-center work, not for originating stories or creative storyboards.
 ---
 
 # Hammy 制作中心：视频技术制作
@@ -9,11 +9,11 @@ description: Produce Hammy short-video technical deliverables from an approved c
 
 ## 职责与边界
 
-Codex 可自主读取最新正式资料、核对版本与授权、实际查看本地候选参考图、评估技术可行性、选择素材、接入统一母提示词、核查动态技术事实、整理技术交付、执行授权范围内的制作与纯技术修正、技术验收、保存版本并按批准范围同步。
+Codex 可自主读取最新正式资料、核对版本与授权、实际查看本地候选参考图、评估技术可行性、选择素材、接入统一母提示词、评估动态实现风险、核对通用视频Prompt与素材映射、按需核查特定平台事实、整理技术交付、执行授权范围内的制作与纯技术修正、技术验收、保存版本并按批准范围同步。
 
 Codex 不从用户的灵感独立创作故事、简报、场景、分镜、对白或艺术 Prompt；不独立改变已确认镜头拆分、动作、表情、构图或情绪。艺术变更由 Chat 设计并经用户确认后，Codex 才按明确指令执行。遇到技术冲突或不可行时，反馈原因、影响和尽量保留创意的备选，不自行降低艺术要求。
 
-默认不操作 Google Flow、不上传素材、不创建生成任务、不消耗额度、不剪辑、不发布。图片或视频生成、扩大上传、超出既有范围的重做及其他需确认事项，必须有明确授权。E3 的本地选图和单张关键帧测试已完成；已实测能力与限制以最新 `docs/system-b-decisions.md` 的 E3 记录为准，不得扩展为未经验证的通用能力。
+常规制作止于已采用必要关键帧＋平台无关的逐镜视频Prompt交付（阶段06）。默认不绑定Flow或其他视频平台，不例行研究平台参数，不实际操作视频平台、上传素材、创建生成任务、消耗视频额度、剪辑或发布。特定平台适配仅在用户明确提出时进行。图片或视频生成、扩大上传、超出既有范围的重做及其他需确认事项，必须有明确授权。E3 的本地选图和单张关键帧测试已完成；已实测能力与限制以最新 `docs/system-b-decisions.md` 的 E3 记录为准，不得扩展为未经验证的通用能力。
 
 ## 开始工作时读取
 
@@ -35,13 +35,13 @@ Codex 不从用户的灵感独立创作故事、简报、场景、分镜、对�
 
 ## 按系统 B 阶段工作
 
-系统 B 的八阶段及确认规则以最新批准的 system-b-decisions.md 为准。Codex 的主要工作位于阶段 03、04、05、06、08；阶段 01、02 的故事与艺术设计由 Chat 和用户负责，阶段 07 的实际视频生成、剪辑、发布由用户主导。
+系统 B 的八阶段及确认规则以最新批准的 system-b-decisions.md 为准。Codex 的常规工作位于阶段 03、04、05、06；08按实际作品及需要协助归档；阶段 01、02 的故事与艺术设计由 Chat 和用户负责，阶段 07 的实际视频生成、剪辑、发布由用户主导。
 
 ### 阶段 03：技术可行性检查
 
 遵循现行协作协议第4.6节：验证期单集最终成品约15秒，是 Chat 将创意转化为故事、场景及表演时的前置设计目标，而不是 Codex 事后压缩长故事的指标。核对批准的成品目标、逐镜剪辑时长及合计、动作密度、自然对白与情绪停顿、镜头衔接及视频实现复杂度；不固定镜头/关键帧/生成片段数量。若不够自然完整或确有延长必要，提出保留艺术意图的备选，由 Chat 重新设计并经用户确认；不得自行加速、删镜、改对白或压缩必要表演。
 
-读取已确认创作交付包及逐镜艺术 Prompt。按 [可行性与模式选择](references/storyboard-and-mode-selection.md) 评估主体、动作、接触、空间连续、表情变化、镜头运动、时间负担、身份风险、关键帧需求及当前工具限制。保持 Chat 已批准的镜头拆分与艺术目标；核对起始、触发、表演过程、结束及衔接的关键状态、对应帧职责与依赖，不为固定数量删减表达。
+读取已确认创作交付包及逐镜艺术 Prompt。按 [可行性与模式选择](references/storyboard-and-mode-selection.md) 评估主体、动作、接触、空间连续、表情变化、镜头运动、时间负担、身份风险、必要关键帧需求与通用动态实现风险（特定视频工具限制仅按需核查）。保持 Chat 已批准的镜头拆分与艺术目标；核对起始、触发、表演过程、结束及衔接的关键状态、对应帧职责与依赖，不为固定数量删减表达。按协议4.7，明确每张首帧、尾帧或辅助图的必要职责；区分图片锁定状态与视频Prompt承担的动态过程，优先复用合格锚点，不把口型、眨眼、转头或中间动作逐一制成静图。不能假定视频模型会修复身份、道具或连续性错误；复杂动作的必要锚点和风险须说明。改变已批准帧职责须Chat设计、用户确认。
 
 逐镜给出可实现、有风险或难以实现的判断、证据、技术路径、素材需求及备选。任何备选若改变创意，明确标为待 Chat 设计和用户确认的选项。技术检查或交付 Codex 本身不等于生成授权；阶段 04 仅在制作方案已定稿且用户明确授权后开始。
 
@@ -49,7 +49,7 @@ Codex 不从用户的灵感独立创作故事、简报、场景、分镜、对�
 
 按 [参考图、图片 Prompt 与关键帧技术验收](references/reference-selection-and-keyframes.md) 实际查看少量候选原图，记录准确本地路径、每图职责及选择理由。固定角色身份服从正式视觉规范、H01–H08标准定妆参考及母提示词；面部A组补充固定五官结构，B组仅补充头部朝向、透视和视线，C组仅补充对应表情情绪。B/C不能覆盖固定结构；旧概览板仅作索引概览，不替代独立参考图。按现行视觉规范v1.3第2.1、3.1、5.1节落实五官拓扑、毛色分区及绒面连续性、动态视线。制作前以对应角度定妆和A01–A05整脸锁定关系，按需补A06–A10局部及B/C变量参考；同场景合格生产图仅作连续性参考。实际查看所选图；不全量堆图。正视可无眼白，转视自然适度露白；不得把自然眼白当成必须消除的缺陷。
 
-图片 Prompt 由正式固定身份、Chat 逐镜艺术 Prompt、Codex 的参考图映射和技术约束组成。Codex 只做技术整合，不另起创意。生成前确认批准版本、制作目标/帧职责、输出位置、文件与共享范围、允许修正及适用停止边界；没有明确授权时不生成、不编辑、不复制图片。不得修改或覆盖官方原图。
+图片是视频的状态锚点，须满足批准的帧职责及视觉规范，不以独立完美单图为额外目标。图片 Prompt 由正式固定身份、Chat 逐镜艺术 Prompt、Codex 的参考图映射和技术约束组成。Codex 只做技术整合，不另起创意。生成前确认批准版本、制作目标/帧职责、输出位置、文件与共享范围、允许修正及适用停止边界；没有明确授权时不生成、不编辑、不复制图片。不得修改或覆盖官方原图。
 
 按现行协作协议第4.5节执行：默认Codex客户端内置Image 2；正常图片制作不核查、估算或报告账户额度和费用，不设整集默认生成上限；实际资源异常、需充值/额外付费或切换工具时停止反馈，不自行充值、调用外部付费API或切换服务。已获制作授权后，针对未实现批准要求的执行偏差自主修正。稳定帧目标首次＋最多2次针对性修正，实质切换技术策略才可再最多2次，累计5次仍未通过强制暂停目标与依赖链；生成/编辑含失败均计次，换版本/Prompt/会话或发现另一问题不重置。通过技术验收即停止无意义抽卡，无有效改进或技术不可行提前停。简记累计尝试、问题、调整、结果；前置技术通过才解锁依赖帧，独立获准任务可继续。改变艺术表达由Chat设计、用户批准；重新开启有限轮次须经Chat评估与用户批准。规则更新不恢复已耗尽的旧授权。
 
@@ -57,13 +57,15 @@ Codex 不从用户的灵感独立创作故事、简报、场景、分镜、对�
 
 逐张检查身份结构、服饰、动作和构图执行、清晰度、连续性及后续运动可用性，记录可见证据，结论为通过、需局部修正或需重做。技术验收不替代 Chat 的实际视觉艺术验收或用户最终采用。改变已批准艺术表达由Chat提出、用户确认；未实现批准表演/表情、身份、结构、道具、构图或连续性的执行偏差在授权内自主修正。技术工具返回成功不代表通过验收。眼部验收须核对实际目标、头向、眼球方向、适度眼白、眼缘及高光，不以高光代替视线；动态视频亦依此核查。 按现行视觉规范v1.3逐张复核完整面部拓扑、鼻口连接、眉眼嘴表情协同及毛色衔接、橙白边界、两侧额头/眼外/脸颊橙毛深浅与纹理；对照同场景合格帧区分自然光影与异常色块，局部修正后重新核对全幅及非目标区域。实质偏差未解决不得标为技术通过；轻微差异按审美及后续制作影响决定，不为完美无目的重做。
 
+验收以批准帧职责和视频输入可用性为准；非本帧职责的瞬时口型、微表情、眨眼或动态过渡不增加静图验收条件。实质身份、拓扑、毛色、结构、必要状态、道具及连续性错误必须解决，不能交给视频模型修复。保留合格图片、三级验收及原3＋2/依赖锁，不因规则更新重置次数、授权或自动改变采用状态。
+
 只在获准共享范围内制作审片资料。审片交付的字段、命名、版本和共享边界，以最新 `docs/collaboration-protocol.md` 及 `docs/templates/review-package.md` 为准。项目状态、持久化或共享接口是否已实施，按最新系统决策和实际文件核对；不得因模板存在就假设这些接口已建立或自动运行。
 
-### 阶段 06：视频艺术交付的技术整合
+### 阶段 06：视频Prompt设计与最终交付
 
-以用户确认的关键帧和 Chat 提供的逐镜视频艺术 Prompt 为依据，按 [Google Flow 技术工作流](references/google-flow-workflow.md) 和 [视频提示词交接](references/video-prompt-handoff.md) 核查当前功能，映射输入素材、适配技术格式、说明设置检查项和风险。逐镜保留 Chat 的动作、节拍、运镜、情绪、声音意图及起止状态；不得擅改剧情、角色、动作或构图。按批准成品目标区分最终剪辑时长、逐镜选段及实际生成片段时长/数量；工具设置以当前可用能力为准，约15秒成品不等于单次生成参数或生成次数/费用。核对自然表达和整体剪辑节奏，不改变4.5图片制作规则。
+按 [视频提示词交接](references/video-prompt-handoff.md) 核对用户采用的必要关键帧、准确路径/版本/职责、Chat编写的完整逐镜通用视频Prompt、起止状态、动作因果、对白、剪辑节拍、连续性及风险。Chat维护最终creative/video-prompts_vNNN.md；Codex提供简洁技术核对和必要反馈，不另建默认技术输入包或重复Prompt。不改变已批准艺术表达。区分约15秒成品目标与外部模型实际生成片段，不将剪辑时长等同单次生成参数。
 
-完成的 Flow 输入包只是供用户操作的技术交付，不代表素材已上传或视频已生成。Flow 实际操作、生成、剪辑和发布仍由用户执行，除非未来获得明确扩展授权。
+常规交付不绑定视频平台，不例行核查模型、模式、参数、界面或额度；仅在用户明确要求适配特定工具时，核查实际功能并提供专项建议，Flow资料见[按需Flow参考](references/google-flow-workflow.md)。通用Prompt及关键帧交付完成不代表实际动态效果已验证。节点④由用户确认最终视频方案及交付，决定是否自行进入外部视频生成。07上传、生成、剪辑和发布由用户执行，AI按需协助；无另行明确授权不得代为操作。
 
 ### 阶段 08：成果与技术经验归档
 
@@ -81,5 +83,5 @@ Codex 不从用户的灵感独立创作故事、简报、场景、分镜、对�
 - 项目版本与确认状态原则：[episode-brief-and-state.md](references/episode-brief-and-state.md)
 - 技术可行性与模式建议：[storyboard-and-mode-selection.md](references/storyboard-and-mode-selection.md)
 - 本地选图、母提示词接入、关键帧技术 QA：[reference-selection-and-keyframes.md](references/reference-selection-and-keyframes.md)
-- Flow 动态事实及操作边界：[google-flow-workflow.md](references/google-flow-workflow.md)
-- Chat 视频 Prompt 到 Flow 技术包：[video-prompt-handoff.md](references/video-prompt-handoff.md)
+- 按需Flow专项适配及操作边界（非默认）：[google-flow-workflow.md](references/google-flow-workflow.md)
+- 通用视频Prompt及关键帧最终交付核对：[video-prompt-handoff.md](references/video-prompt-handoff.md)
