@@ -1,3 +1,17 @@
+## 2026-12-13 五张必要关键帧最终采用索引（最新现行）
+
+- 用户确认取消C1独立制图、复用A1 v005；正式创作包v004批准，节点③完成。旧C1 v006 attempt-07仍艺术不通过、不采用、停止；累计7次及原专项2/2保留，不重做。
+| 镜头 | 正式采用本地原件（相对于 episodes/2026-12-09_奇怪的人类-吃蛋糕篇/） | 职责 | 剪辑时间 |
+| --- | --- | --- | --- |
+| A / 001 | `production/keyframes/v005/shot-001_first_v005.png` | A1首帧 | 0–2.0秒 |
+| B / 002 | `production/keyframes/v002/shot-002_first_v002.png` | B1首帧、顾客连续性 | 2.0–3.3秒 |
+| C / 003 | `production/keyframes/v005/shot-001_first_v005.png` | 复用A1为起始输入；C1/C2均为动态表演 | 3.3–5.5秒 |
+| D / 004 | `production/keyframes/v004/shot-004_first_v004.png` | D1首帧 | 5.5–7.0秒 |
+| E / 005 | `production/keyframes/v003/shot-005_E1_first_v003.png` | E1首帧 | 7.0–11.5秒 |
+| F / 008 | `production/keyframes/v003/shot-008_first_v003_attempt-06.png` | F1首帧及唯一蛋糕缺口基准 | 11.5–15.0秒 |
+
+- 以上为正式采用原件；A1 v005高清仅本地，不误用v006旧预览。五图均不新增、不修改、不上传。F1唯一小缺口基准保持。阶段06视频Prompt初稿待Codex技术核对；动态尚未验证。下文是历史记录。
+
 ## 2026-12-13 revision-006 F1正式采用索引（最新）
 
 - 用户已正式采用F1 v003 attempt-06；技术与计次证据见[technical-feedback_v015.md](../../episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/technical-feedback_v015.md)；审片记录：[review-package_v011.md](review-package_v011.md)。
