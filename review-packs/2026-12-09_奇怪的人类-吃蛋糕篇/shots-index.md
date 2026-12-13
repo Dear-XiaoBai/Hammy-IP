@@ -10,7 +10,7 @@
 | E / 005 | `production/keyframes/v003/shot-005_E1_first_v003.png` | E1首帧 | 7.0–11.5秒 |
 | F / 008 | `production/keyframes/v003/shot-008_first_v003_attempt-06.png` | F1首帧及唯一蛋糕缺口基准 | 11.5–15.0秒 |
 
-- 以上为正式采用原件；A1 v005高清仅本地，不误用v006旧预览。五图均不新增、不修改、不上传。F1唯一小缺口基准保持。阶段06视频Prompt初稿待Codex技术核对；动态尚未验证。下文是历史记录。
+- 以上为正式采用原件；A1 v005高清仅本地，不误用v006旧预览。五图均不新增、不修改、不上传。F1唯一小缺口基准保持。video-prompts_v001已完成Codex只读技术核对，结论及待Chat确认项见[technical-feedback_v017.md](../../episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/technical-feedback_v017.md)；实际动态尚未验证。下文是历史记录。
 
 ## 2026-12-13 revision-006 F1正式采用索引（最新）
 
