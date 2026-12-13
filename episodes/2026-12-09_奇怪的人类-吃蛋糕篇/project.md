@@ -3,8 +3,14 @@
 - 项目编号：2026-12-09_奇怪的人类-吃蛋糕篇
 - 文件路径：episodes/2026-12-09_奇怪的人类-吃蛋糕篇/project.md
 - 最近更新时间：2026-12-13
-- 更新方：Codex（revision-006 F1执行与技术交付）
-- 依据：revision-006 v001、用户2026-12-13指令、technical-feedback_v014；历史计次保留。
+- 更新方：Codex（revision-006 F1正式采用状态归档）
+- 依据：revision-006 v001、用户2026-12-13正式采用确认、technical-feedback_v015；历史计次保留。
+
+## 2026-12-13 revision-006 F1正式采用（最新现行）
+
+- 用户已正式采用F1：`production/keyframes/v003/shot-008_first_v003_attempt-06.png`。技术证据和原始来源见[technical-feedback_v014.md](production/technical-feedback_v014.md)，采用状态见[technical-feedback_v015.md](production/technical-feedback_v015.md)及[审片包v011](../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/review-package_v011.md)。
+- 计次：F1新专项1/2、历史累计第6次，通过即停；不重置历史。A1 v005、B1 v002、D1 v004、E1 v003继续正式采用不变。
+- C1 v006 attempt-07艺术不通过、不采用、停止制作。节点③仍未完成，因为C1尚未解决。当前不进入视频生成或外部平台操作。
 
 ## 2026-12-13 revision-006 艺术复验与F1映射状态（前置条件调整前快照）
 
@@ -12,7 +18,7 @@
 - F1：Chat/用户确认attempt-03/04/05候选范围及共同修正方向，并允许从三张中选底图。当前消息未提供Codex可读取的三张审阅图或本地路径，因此逐张映射待完成；F1新专项仍0/2，未生成或修改。
 - 记录见[technical-feedback_v013.md](production/technical-feedback_v013.md)及[审片状态包v009](../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/review-package_v009.md)。四张已采用关键帧保持不变。
 
-## 2026-12-13 revision-006 F1执行结果（最新现行）
+## 2026-12-13 revision-006 F1执行结果（正式采用前快照）
 
 - 用户取消F1审阅图逐张映射前置，授权从本地attempt-03/04/05中选底图。选attempt-03：蛋糕保持干净完整，未经历attempt-04/05的表层边缘修正，适合建立实体缺口。
 - F1 v003 attempt-06技术通过：细窄闭眼弧及唯一蛋糕实体小缺口均达到本轮技术目标。历史累计#6、新专项1/2；通过即停止。待Chat/用户艺术复验，不自动采用。

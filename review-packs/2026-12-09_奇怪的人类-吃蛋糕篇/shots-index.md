@@ -1,4 +1,14 @@
-## 2026-12-13 revision-006 F1执行索引（最新）
+## 2026-12-13 revision-006 F1正式采用索引（最新）
+
+- 用户已正式采用F1 v003 attempt-06；技术与计次证据见[technical-feedback_v015.md](../../episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/technical-feedback_v015.md)；审片记录：[review-package_v011.md](review-package_v011.md)。
+- 节点③仍未完成：C1艺术不通过、不采用、停止制作。A1 v005、B1 v002、D1 v004、E1 v003保持正式采用。
+
+| 镜头/状态 | 采用状态 | 本地生产原件 | 共享预览 | 计次/待办 |
+| --- | --- | --- | --- | --- |
+| 003 / C1 | v006 attempt-07艺术不通过、不采用、停止 | `episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/keyframes/v006/shot-003_first_v006_attempt-07.png` | 既有v008预览，仅作历史记录 | C1待另行解决；本轮不再制作 |
+| 008 / F1 | v003 attempt-06正式采用 | `episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/keyframes/v003/shot-008_first_v003_attempt-06.png` | `shot-008/shot-008_first_v003_attempt-06.jpg` | 新专项1/2、累计#6，通过即停；缺口基准现已锁定 |
+
+## 2026-12-13 revision-006 F1执行索引（正式采用前快照）
 
 - 执行记录：[technical-feedback_v014.md](../../episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/technical-feedback_v014.md)；本轮审片包：[review-package_v010.md](review-package_v010.md)。
 - C1 v006 attempt-07：技术通过、艺术不通过、不采用并停止，详见审片包v009。F1历史#1–#5保留，本轮一次技术通过（累计#6、新专项1/2）。
@@ -7,7 +17,7 @@
 | 镜头/状态 | 最新技术状态 | 本地生产原件 | 共享预览 | 依赖/待办 |
 | --- | --- | --- | --- | --- |
 | 003 / C1 | v006 attempt-07技术通过、艺术不通过、不采用；已停止 | `episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/keyframes/v006/shot-003_first_v006_attempt-07.png` | 既有预览`shot-003/shot-003_first_v006_attempt-07.jpg`（v008） | 不再修正；如需重开须另行设计和授权 |
-| 008 / F1 | v003 attempt-06技术通过；历史累计#6、新专项1/2 | `episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/keyframes/v003/shot-008_first_v003_attempt-06.png` | `shot-008/shot-008_first_v003_attempt-06.jpg` | 待Chat/用户艺术复验及采用；缺口连续性在采用前未锁定 |
+| 008 / F1 | v003 attempt-06技术通过；历史累计#6、新专项1/2 | `episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/keyframes/v003/shot-008_first_v003_attempt-06.png` | `shot-008/shot-008_first_v003_attempt-06.jpg` | 本表为采用前快照；现已正式采用 |
 
 ## 2026-12-11 revision-006 v001 授权记录（执行前状态快照）
 
