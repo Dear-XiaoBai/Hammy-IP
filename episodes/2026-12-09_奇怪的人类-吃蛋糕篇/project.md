@@ -6,6 +6,12 @@
 - 更新方：Codex（revision-006执行及技术交付）
 - 依据：revision-006 v001及technical-feedback_v012；此前授权与历史计次保留。
 
+## 2026-12-13 revision-006 艺术复验与F1映射状态（最新）
+
+- C1 v006 attempt-07：技术通过但Chat/用户艺术不通过，反馈为神情发呆、迟钝，不符合目标；不采用，revision-006本轮C1停止，不再生成或修正。
+- F1：Chat/用户确认attempt-03/04/05候选范围及共同修正方向，并允许从三张中选底图。当前消息未提供Codex可读取的三张审阅图或本地路径，因此逐张映射待完成；F1新专项仍0/2，未生成或修改。
+- 记录见[technical-feedback_v013.md](production/technical-feedback_v013.md)及[审片状态包v009](../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/review-package_v009.md)。四张已采用关键帧保持不变。
+
 ## 2026-12-11 revision-006 执行结果（最新现行）
 
 - 已按revision-006 v001完成C1唯一获准修改：v006 attempt-07技术通过，待Chat/用户艺术复验；细节与整幅预览见[technical-feedback_v012.md](production/technical-feedback_v012.md)及[审片包v008](../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/review-package_v008.md)。
