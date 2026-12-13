@@ -1,3 +1,14 @@
+## 2026-12-13 revision-006 F1执行索引（最新）
+
+- 执行记录：[technical-feedback_v014.md](../../episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/technical-feedback_v014.md)；本轮审片包：[review-package_v010.md](review-package_v010.md)。
+- C1 v006 attempt-07：技术通过、艺术不通过、不采用并停止，详见审片包v009。F1历史#1–#5保留，本轮一次技术通过（累计#6、新专项1/2）。
+- 用户取消逐张映射前置，选用attempt-03作为干净完整的蛋糕基准；参考职责、局部修改与验收证据见technical-feedback_v014。
+
+| 镜头/状态 | 最新技术状态 | 本地生产原件 | 共享预览 | 依赖/待办 |
+| --- | --- | --- | --- | --- |
+| 003 / C1 | v006 attempt-07技术通过、艺术不通过、不采用；已停止 | `episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/keyframes/v006/shot-003_first_v006_attempt-07.png` | 既有预览`shot-003/shot-003_first_v006_attempt-07.jpg`（v008） | 不再修正；如需重开须另行设计和授权 |
+| 008 / F1 | v003 attempt-06技术通过；历史累计#6、新专项1/2 | `episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/keyframes/v003/shot-008_first_v003_attempt-06.png` | `shot-008/shot-008_first_v003_attempt-06.jpg` | 待Chat/用户艺术复验及采用；缺口连续性在采用前未锁定 |
+
 ## 2026-12-11 revision-006 v001 授权记录（执行前状态快照）
 
 - 用户在续接对话中对Chat明确提出的revision-006修改与制作授权回复「确认」。[正式修改指令](../../episodes/2026-12-09_奇怪的人类-吃蛋糕篇/revisions/revision-006_v001.md) 已提交并读回核验（b37f5af3e561bcb717845e43d43ad5870dd20f1b）。当前阶段05，Codex待执行；并非已完成修改或采用。
@@ -196,7 +207,7 @@ E3、E4、F2未制作；动态表演职责及四张已采用图不变。F1通过
 | 008 / F2 | 未制作；依赖锁定 | 无 | 无 | F1技术通过后再制作 |
 
 第二轮其余A2/C2/E2状态继续作为动态表演职责，不新增静帧。第二轮尝试记录为Image 2共11次；B1直接复用无生成。节点③未通过，无用户最终采用图。
-## 2026-12-11 revision-006 执行索引（最新）
+## 2026-12-11 revision-006 执行索引（历史快照）
 
 - 执行记录：[EP01 technical-feedback_v012.md](../../episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/technical-feedback_v012.md)；本次审片包：[review-package_v008.md](review-package_v008.md)。基线GitHub `main`：`9591d4dd6e527afc42baedfd3909c0b47fa95804`。
 - A1 v005、B1 v002、D1 v004、E1 v003四张采用图未改。只执行revision-006授权的C1单次修改；F1因用户审阅图2与本地候选无法唯一映射而停止，未使用新专项额度。
@@ -207,7 +218,7 @@ E3、E4、F2未制作；动态表演职责及四张已采用图不变。F1通过
 | 008 / F1 | revision-006新专项未启动；历史#1–#5保留 | 本地候选attempt-03、attempt-04、attempt-05（均未改） | 无 | 归档未唯一指定图2来源；Chat提供准确attempt编号/路径或图2后再核对。小缺口连续性未锁定 |
 
 阶段05继续。未制作其他帧、视频、剪辑或外部平台操作。
-## 2026-12-13 revision-006 艺术复验索引（最新）
+## 2026-12-13 revision-006 艺术复验索引（前置条件调整前快照）
 
 - 记录：[technical-feedback_v013.md](../../episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/technical-feedback_v013.md)；[审片状态包v009](review-package_v009.md)。
 - C1 v006 attempt-07：技术通过、艺术不通过，不采用；本轮停止。保留历史原件和v008技术预览记录。
@@ -217,3 +228,13 @@ E3、E4、F2未制作；动态表演职责及四张已采用图不变。F1通过
 | --- | --- | --- | --- |
 | C1 / shot-003 | v006 attempt-07艺术不通过，停止，不采用 | 原件保留：`episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/keyframes/v006/shot-003_first_v006_attempt-07.png`；既有技术预览：`shot-003/shot-003_first_v006_attempt-07.jpg` | 无进一步修改 |
 | F1 / shot-008 | revision-006新专项0/2；未修改 | 本地候选attempt-03/04/05 | 获取三张审阅图后，先逐张映射，再从三者中选底图 |
+## 2026-12-13 revision-006 F1执行索引（历史重复记录）
+
+- 执行记录：[technical-feedback_v014.md](../../episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/technical-feedback_v014.md)；本轮审片包：[review-package_v010.md](review-package_v010.md)。
+- C1 v006 attempt-07：艺术不通过、不采用并停止，详见审片包v009。F1历史#1–#5保留，本轮一次技术通过（累计#6、新专项1/2）。
+- 本次用户取消逐张映射前置，选用attempt-03作为干净完整的蛋糕基准；参考职责、局部修改与验收证据见v014。
+
+| 镜头/状态 | 最新技术状态 | 本地生产原件 | 共享预览 | 依赖/待办 |
+| --- | --- | --- | --- | --- |
+| 003 / C1 | v006 attempt-07技术通过、艺术不通过、不采用；已停止 | `episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/keyframes/v006/shot-003_first_v006_attempt-07.png` | 既有预览`shot-003/shot-003_first_v006_attempt-07.jpg`（v008） | 不再修正；如需重开须另行设计和授权 |
+| 008 / F1 | v003 attempt-06技术通过；历史累计#6、新专项1/2 | `episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/keyframes/v003/shot-008_first_v003_attempt-06.png` | `shot-008/shot-008_first_v003_attempt-06.jpg` | 待Chat/用户艺术复验及采用；缺口连续性在采用前未锁定 |
