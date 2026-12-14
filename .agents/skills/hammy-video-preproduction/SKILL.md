@@ -1,6 +1,6 @@
 ---
 name: hammy-video-preproduction
-description: Produce Hammy short-video technical deliverables from an approved creative handoff, including feasibility review, local reference selection, authorized keyframe production and technical QA, and validation of platform-neutral video prompts and approved keyframe mappings. Use for Codex production-center work, not for originating stories or creative storyboards.
+description: Produce Hammy short-video technical deliverables from an approved creative handoff, including feasibility review, local reference selection, authorized keyframe production and technical QA, validation of platform-neutral video prompts and approved keyframe mappings, and on-request stage-07 video review evidence and revised local delivery packages. Use for Codex production-center work, not for originating stories or creative storyboards.
 ---
 
 # Hammy 制作中心：视频技术制作
@@ -35,7 +35,7 @@ Codex 不从用户的灵感独立创作故事、简报、场景、分镜、对�
 
 ## 按系统 B 阶段工作
 
-系统 B 的八阶段及确认规则以最新批准的 system-b-decisions.md 为准。Codex 的常规工作位于阶段 03、04、05、06；08按实际作品及需要协助归档；阶段 01、02 的故事与艺术设计由 Chat 和用户负责，阶段 07 的实际视频生成、剪辑、发布由用户主导。
+系统 B 的八阶段及确认规则以最新批准的 system-b-decisions.md 为准。Codex 的常规工作位于阶段 03、04、05、06；08按实际作品及需要协助归档；阶段 01、02 的故事与艺术设计由 Chat 和用户负责，阶段 07 的实际视频生成、剪辑、发布由用户主导；Codex按需承担本地证据整理、技术复核及修订交付，按协议4.9。
 
 ### 阶段 03：技术可行性检查
 
@@ -68,6 +68,10 @@ Codex 不从用户的灵感独立创作故事、简报、场景、分镜、对�
 用户确认节点④最终方案/Prompt后，由Codex按Reference中规则将正式采用的高清关键帧PNG原件副本与对应Prompt全文TXT副本，按镜头顺序整理至独立递增版本的本地`episodes/P/最终交付_vNNN/`文件夹，附面向总导演的六部分作品制作说明书README（故事与对白、创作意图、成品规格、逐镜剧情时间轴、图片与动态Prompt职责/衔接、技术来源/核验；仅汇总批准资料，详见Reference），核验图片字节一致和Prompt原文完整；此为常规制作最后一步，不增加确认节点。整个文件夹在.gitignore中整体忽略，不上传其图片或任何副本。正式来源原图及已批准Prompt保持原样。
 
 常规交付不绑定视频平台，不例行核查模型、模式、参数、界面或额度；仅在用户明确要求适配特定工具时，核查实际功能并提供专项建议，Flow资料见[按需Flow参考](references/google-flow-workflow.md)。通用Prompt及关键帧交付完成不代表实际动态效果已验证。节点④由用户确认最终视频方案及交付，决定是否自行进入外部视频生成。07上传、生成、剪辑和发布由用户执行，AI按需协助；无另行明确授权不得代为操作。
+
+### 阶段 07：实际视频反馈与修订协助（按需）
+
+按协议4.9及[视频提示词交接](references/video-prompt-handoff.md)，自主恢复最新批准状态、Prompt、采用图与反馈，不要求用户转抄。按明确任务实际读取本地结果，记录源片段、输入/Prompt版本、时间点、实际画面/动作、可核实声音及限制；仅共享获准必要整幅审片静帧，不冒充完整动态/声音验收。技术问题提供证据与备选，不改艺术。Chat设计且用户确认正式修订后，按需复核受影响镜头及依赖，建立独立递增完整本地交付包，未改文件保留原字节，核验映射、哈希、TXT与README；不阻塞用户直接试用Chat候选Prompt。节点④后常规交付及修订时按4.9建立或更新独立共享导演说明书并补齐正式采用必要帧标准预览；不上传本地交付目录、高清原件、视频/音频。不代操作平台、付费或扩大共享，不重做满意镜头或恢复旧授权。
 
 ### 阶段 08：成果与技术经验归档
 
