@@ -1,6 +1,18 @@
-## 2026-12-14 阶段07共享资料补齐待执行
+## 2026-12-14 阶段07共享资料补齐完成（当前）
 
-- 依据系统B v1.0.35、协议v1.8第4.9节及用户批准，采用图、Prompt v002、六镜及本地交付_v002不变。Codex待实际核对五张正式采用原件与远程预览；A1 v005缺匹配预览，获准标准整幅审片副本，A/C同源仅共享一次。其余复用正确版本已有合格图，仅确有缺失时补采用必要帧标准预览。不上传高清、失败候选、视频/音频，不改.gitignore。记录源路径、版本、尺寸、授权及核验状态；实际未新增共享图。独立导演说明书待核对本地README，见本集state.md。
+- 按系统B v1.0.35、协作协议v1.8第4.9节及用户批准完成核验。A1 v005缺少匹配预览，已从其正式采用高清原件等比例缩小并以JPEG保存标准整幅预览；A/C共用一个预览。B/D/E/F复用以下正确版本的既有合格预览。五张不同的采用帧均有一份预览。
+- 本次共享授权仅包括下表五张正式采用必要帧预览及独立共享导演说明书[`director-guide_v001.md`](../../episodes/2026-12-09_奇怪的人类-吃蛋糕篇/creative/director-guide_v001.md)。未共享本地最终交付目录、高清PNG、失败候选、视频/音频或其他图片；未改.gitignore。
+
+| 镜头/职责 | 正式采用高清原件（EP01相对路径） | 标准整幅预览 | PNG原件尺寸 / 字节 / SHA-256 | JPG预览尺寸 / 字节 / SHA-256 |
+| --- | --- | --- | --- | --- |
+| A / C · A1起始锚点（同源一次） | `production/keyframes/v005/shot-001_first_v005.png` | [`shot-001/shot-001_first_v005.jpg`](shot-001/shot-001_first_v005.jpg) | 942×1670 / 2,133,204 / `8177A5016CA8DFC6CCA00A97518B471456B1878728CAE3BA1AB578BD3309AF9D` | 812×1440 / 226,984 / `95D4B26E2484B9B02712D8102D53E5381DE6C0C24149F4BA888FAF9689839223` |
+| B · B1顾客拍摄锚点 | `production/keyframes/v002/shot-002_first_v002.png` | [`shot-002/shot-002_first_v002.jpg`](shot-002/shot-002_first_v002.jpg) | 941×1672 / 2,032,693 / `324A19DEA2BA8A8D63E2BFB4383B9AA8C574AA27F10310B1E902BCABBF5D1136` | 810×1440 / 127,166 / `5903B5DAF9BDB03D06DE6B3F14786B9BD07350CFF15D07FA70453507B4C9F1F8` |
+| D · D1持机首帧 | `production/keyframes/v004/shot-004_first_v004.png` | [`shot-004/shot-004_first_v004.jpg`](shot-004/shot-004_first_v004.jpg) | 942×1670 / 2,053,017 / `98CE2F1202FD80C63792780322BF1FAF945E4617A3C01ADE687490602F800588` | 812×1440 / 248,961 / `748F5021CF0DB5CBE4B7E31D3139B03125111F87B0E351D8518FC7E6E5013612` |
+| E · E1看屏首帧 | `production/keyframes/v003/shot-005_E1_first_v003.png` | [`shot-005/shot-005_E1_first_v003.jpg`](shot-005/shot-005_E1_first_v003.jpg) | 942×1670 / 2,063,898 / `775B04DB80F5A5B8D6BF33E33339B7880F8460E134398A00024ED595BB694B57` | 812×1440 / 323,105 / `3C5443F103D366B711B74796FB5AF7BFD27ED771B8FE3161EA870A9505EB3647` |
+| F · F1满足表情/缺口基准 | `production/keyframes/v003/shot-008_first_v003_attempt-06.png` | [`shot-008/shot-008_first_v003_attempt-06.jpg`](shot-008/shot-008_first_v003_attempt-06.jpg) | 941×1672 / 2,163,120 / `2DEEE6668058CED4CC4E5C3213111956A99AA88CE0579B9AA6F3A1FDB703F176` | 810×1440 / 268,604 / `49A32D254620E066D4BA1706A741EB8D82830ED10FE5EB193EA91952D071EB56` |
+
+- 预览源版本与项目正式采用帧索引逐项对应；已实际打开检查五张整幅图。新A1预览未裁切、未调色或美化，源PNG保持不变。A1预览SHA为本次新增JPEG文件校验值，其他预览哈希记录对应复用的现有JPEG；PNG与JPEG是不同文件格式，预览不声称与原件字节相同。
+- 详细导演阅读版：[director-guide_v001.md](../../episodes/2026-12-09_奇怪的人类-吃蛋糕篇/creative/director-guide_v001.md)；本地高清与Prompt交付[v002](../../episodes/2026-12-09_奇怪的人类-吃蛋糕篇/state.md)留本地。Stage07实际动态、对白口型、声音、剪辑及节点⑤仍待真实作品验证。
 
 ## 2026-12-13 本地最终交付_v002说明书升级（最新现行）
 
