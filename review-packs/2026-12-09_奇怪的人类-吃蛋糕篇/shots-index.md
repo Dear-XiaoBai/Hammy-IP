@@ -1,4 +1,21 @@
-## 2026-12-14 阶段07共享资料补齐完成（当前）
+## 2026-12-20 EP01新版关键帧采用与审片预览同步（当前）
+
+- 用户明确确认采用本地最终交付_v002中的A/C/D/E/F新版PNG，B保持原正式图片不变；A与C各自使用独立文件，像素差异保留为独立映射。独立本地正式关键帧归档至production/keyframes/v007，旧版本保持不变。
+- 建立正式创作映射creative-package_v005及video-prompts_v003；沿用v004与video-prompts_v002的故事、对白、镜头顺序、15秒目标及六段Prompt正文，仅更新图片路径和采用映射。A/C/D/E/F为v007，B仍为v002，共六张独立图片。
+- 新建本地最终交付_v003，六份PNG副本逐一与正式本地原件字节一致，六份video-prompt.txt与v003对应正文逐字一致（换行格式差异除外）。完整交付包与高清PNG仅留本地。v001/v002历史目录和原关键帧均未覆盖。
+- GitHub共享范围仅为A/C/D/E/F五张新标准整幅JPEG审片预览及必要文字资料；B继续沿用其既有合格预览。全部预览保持原画幅、约1440px长边、无裁切/调色/美化。来源、尺寸、SHA-256及像素映射如下，完整核验见[technical-feedback_v018.md](../../episodes/2026-12-09_奇怪的人类-吃蛋糕篇/production/technical-feedback_v018.md)及[director-guide_v002.md](../../episodes/2026-12-09_奇怪的人类-吃蛋糕篇/creative/director-guide_v002.md)。
+
+| 镜头 | 本地v002实物来源 | 本地正式原图（高清留本地） | 共享审片预览 | 原图尺寸 / 字节 / SHA-256 | 预览尺寸 / 字节 / SHA-256 |
+| --- | --- | --- | --- | --- | --- |
+| A | `最终交付_v002/A_001/shot-001_first_v005.png` | `production/keyframes/v007/shot-001_first_v007.png` | [shot-001_first_v007.jpg](shot-001/shot-001_first_v007.jpg) | 942×1670 / 2,142,178 / `8B4A4D8A41FA31C36A978D167F91955F61CFA1D865B3A3A072CD1C4BD262A31B` | 812×1440 / 363,561 / `5EF1CF416098F8BC4C7AB2147EC581AF6D71DC582BF0F90C36F9FE72CEF73CDF` |
+| B | `production/keyframes/v002/shot-002_first_v002.png` | `production/keyframes/v002/shot-002_first_v002.png` | [shot-002_first_v002.jpg](shot-002/shot-002_first_v002.jpg) | 941×1672 / 2,032,693 / `324A19DEA2BA8A8D63E2BFB4383B9AA8C574AA27F10310B1E902BCABBF5D1136` | 810×1440 / 127,166 / `5903B5DAF9BDB03D06DE6B3F14786B9BD07350CFF15D07FA70453507B4C9F1F8` |
+| C | `最终交付_v002/C_003/shot-001_first_v005.png` | `production/keyframes/v007/shot-003_first_v007.png` | [shot-003_first_v007.jpg](shot-003/shot-003_first_v007.jpg) | 942×1670 / 2,144,029 / `E2AF866D006669CDB731DDF9BBC631A062D34E1EF977CBBCC718E7CC67FBA8BA` | 812×1440 / 362,247 / `75502C9EA5F83434D33AE2B65324164E7309D87945B7A98B9A57D09FA93BEDCD` |
+| D | `最终交付_v002/D_004/shot-004_first_v004.png` | `production/keyframes/v007/shot-004_first_v007.png` | [shot-004_first_v007.jpg](shot-004/shot-004_first_v007.jpg) | 942×1670 / 2,118,461 / `2E6969A62E0E9C66EEB996FD030711ADF0AFD5B6A54C3488C9B2AFDEBF9720F2` | 812×1440 / 352,140 / `88A252D395DBFB5EB05CAED30E607B0596475616B425068F58D46246EAD71846` |
+| E | `最终交付_v002/E_005/shot-005_E1_first_v003.png` | `production/keyframes/v007/shot-005_E1_first_v007.png` | [shot-005_E1_first_v007.jpg](shot-005/shot-005_E1_first_v007.jpg) | 942×1670 / 2,129,608 / `EA7110E8A17343C6528C5CDDD214E98EFE2A1FBACA83F4646A82E6CFAF56E52F` | 812×1440 / 353,582 / `CD90CDCC75287A5EE5765FB9EB927D6E2D142B9CEA612993ACE518DEFF57B3D0` |
+| F | `最终交付_v002/F_008/shot-008_first_v003_attempt-06.png` | `production/keyframes/v007/shot-008_first_v007.png` | [shot-008_first_v007.jpg](shot-008/shot-008_first_v007.jpg) | 941×1672 / 2,138,332 / `7636D343D6A93897C246DD02A4EC55C58C3F962307C205AD13C3C6CCC4ED7140` | 810×1440 / 374,294 / `002D4457C93F78E49F27AA2F87B58F0324B296D5E7448424139E6F67542E6852` |
+- v002中A/C PNG虽同名且画面近似，SHA-256分别为A `8B4A4D8A…`、C `E2AF866D…`，像素不同，按用户确认保留两个独立正式映射与预览。B原图及既有预览SHA保持不变。
+- 节点④内容保持已确认状态，节点⑤实际成片与用户最终采用仍未完成；G1维持25/26。没有生成图片或视频，没有上传高清原图、完整最终交付包、音视频或工程文件。
+## 2026-12-14 阶段07共享资料补齐完成（历史预览映射，旧图保留）
 
 - 按系统B v1.0.35、协作协议v1.8第4.9节及用户批准完成核验。A1 v005缺少匹配预览，已从其正式采用高清原件等比例缩小并以JPEG保存标准整幅预览；A/C共用一个预览。B/D/E/F复用以下正确版本的既有合格预览。五张不同的采用帧均有一份预览。
 - 本次共享授权仅包括下表五张正式采用必要帧预览及独立共享导演说明书[`director-guide_v001.md`](../../episodes/2026-12-09_奇怪的人类-吃蛋糕篇/creative/director-guide_v001.md)。未共享本地最终交付目录、高清PNG、失败候选、视频/音频或其他图片；未改.gitignore。

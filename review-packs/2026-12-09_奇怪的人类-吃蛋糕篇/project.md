@@ -1,6 +1,13 @@
 # 《奇怪的人类：吃蛋糕篇》· 专项审片入口
 
-## 2026-12-14 当前共享资料入口
+## 2026-12-20 当前共享资料入口
+
+- 正式采用映射：A/C/D/E/F为各自独立的本地v007 PNG，B保持原v002 PNG；高清原图均仅本地。完整信息及SHA-256见[shots-index.md](shots-index.md)。
+- 共享导演说明书：[director-guide_v002.md](../../episodes/2026-12-09_奇怪的人类-吃蛋糕篇/creative/director-guide_v002.md)，对应本地最终交付_v003及video-prompts_v003。
+- A/C/D/E/F新增各自v007整幅JPEG预览，B复用现有v002预览。仅分享必要审片预览及文字记录，不上传高清原图、最终交付_v003目录、Prompt TXT、视频或音频。
+- 故事、对白、六镜顺序与15秒目标不变。实际成片尚未通过节点⑤验收，G1仍25/26。
+
+## 2026-12-14 共享资料入口（历史快照）
 
 - 正式共享导演说明书：[director-guide_v001.md](../../episodes/2026-12-09_奇怪的人类-吃蛋糕篇/creative/director-guide_v001.md)，对应本地最终交付_v002与正式video-prompts_v002。
 - 已采用关键帧标准预览及逐图记录见[shots-index.md](shots-index.md)：A1 v005新补标准整幅预览；B1 v002、D1 v004、E1 v003、F1 v003 attempt-06复用已存在且版本匹配的预览；A/C同源只共享A1一次。
