@@ -70,8 +70,9 @@
 | E | `production/keyframes/v007/shot-005_E1_first_v007.png`；E1 v007 | [`shot-005_E1_first_v007.jpg`](../../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/shot-005/shot-005_E1_first_v007.jpg) | 942×1670 / 2,129,608 → 812×1440 / 353,582 | `EA7110E8A17343C6528C5CDDD214E98EFE2A1FBACA83F4646A82E6CFAF56E52F` | `CD90CDCC75287A5EE5765FB9EB927D6E2D142B9CEA612993ACE518DEFF57B3D0` |
 | F | `production/keyframes/v007/shot-008_first_v007.png`；F1 v007 | [`shot-008_first_v007.jpg`](../../../review-packs/2026-12-09_奇怪的人类-吃蛋糕篇/shot-008/shot-008_first_v007.jpg) | 941×1672 / 2,138,332 → 810×1440 / 374,294 | `7636D343D6A93897C246DD02A4EC55C58C3F962307C205AD13C3C6CCC4ED7140` | `002D4457C93F78E49F27AA2F87B58F0324B296D5E7448424139E6F67542E6852` |
 
-**注意：表中“原件SHA-256”只针对本地高清PNG原件；既有B/D/E/F审片预览是有损JPEG，不与原件哈希相等。A/C/D/E/F新版预览分别由对应原件等比例缩至长边1440并保存为JPEG，不裁切、不调色、不美化；各预览SHA-256均逐项列于表中。B预览沿用原v002文件。**
+**注意：表中“原件SHA-256”只针对本地高清PNG原件；B审片预览沿用v002有损JPEG，不与原件哈希相等。A/C/D/E/F均使用对应v007原件新制作的整幅有损JPEG预览，等比例缩至长边1440，不裁切、不调色、不美化；各预览SHA-256均逐项列于表中。**
 
 Prompt版本为正式采用[`creative/video-prompts_v003.md`](video-prompts_v003.md)。逐镜Prompt正文与v002一致；完整正文保存在该文件及本地最终交付_v003中。A/C来源与像素独立，分别保留整幅审片预览。
 
 本地最终交付_v003中的图片及Prompt副本、README仍留本地，没有上传。本说明书及以上六张正式采用关键帧的标准整幅审片预览是本次获准的共享资料范围。实际视频、音频、工程及失败候选未共享。C/E/F动态、声音、对白口型和最终剪辑尚待真实制作与成片验收。
+
