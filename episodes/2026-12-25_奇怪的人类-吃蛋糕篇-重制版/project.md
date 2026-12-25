@@ -4,7 +4,7 @@
 - 文件路径：episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md
 - 最近更新时间：2026-12-25（Asia/Shanghai；本轮确认，具体时刻未记录）
 - 更新方：Codex（阶段04技术交接）
-- 依据：规则基准 0698f59758d650331ef6b4ed33865caca527b2b9；创作包v002；阶段03技术反馈v001；阶段04技术反馈v002；state.md阶段04完成记录；系统B v1.0.52、协议v1.16及项目模板v1.0。
+- 依据：规则基准 0698f59758d650331ef6b4ed33865caca527b2b9；创作包v002；阶段03技术反馈v001；阶段04技术反馈v002；state.md阶段04完成记录；系统B v1.0.53、协议v1.17第4.12节及项目模板v1.0。
 
 ## 项目身份
 
@@ -23,9 +23,16 @@
 - 故事、分镜、艺术图片Prompt、声音及逐镜关键帧配置：[creative/creative-package_v002.md](creative/creative-package_v002.md)（现行已批准；[v001历史](creative/creative-package_v001.md)保留）
 - 技术反馈：[production/technical-feedback_v001.md](production/technical-feedback_v001.md)（阶段03）；[production/technical-feedback_v002.md](production/technical-feedback_v002.md)（阶段04关键帧技术检查完成）。
 - 艺术修改指令：未建立。
-- 专项审片入口：[review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md](../../review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md)；审片包：[review-package_v001.md](../../review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/review-package_v001.md)；镜头索引：[shots-index.md](../../review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/shots-index.md)。
-- 本地关键帧技术通过稿：production/keyframes/v001/；整幅审片预览及专项审片包已提交，等待Chat艺术验收和用户节点③采用。
+- 专项审片入口：[review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md](../../review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md)；审片包：[review-package_v002.md](../../review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/review-package_v001.md)；镜头索引：[shots-index.md](../../review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/shots-index.md)。
+- 本地关键帧技术通过稿：production/keyframes/v001/；整幅审片预览已按标准镜号子目录整理；本地导演审片目录v001含8镜中文目录、README及11份职责副本，等待Chat艺术验收和用户节点③采用。
 - 最终视频Prompt、平台专项适配、实际成片：未建立。
 - 归档：未建立。
 
 项目当前状态及批准指针以state.md及后续实际镜头索引为准。不因本入口或艺术方案确认而推定制图、生成、媒体上传或采用授权。
+
+
+## 2026-12-25 审片整理交接
+
+- 已建立本地导演审片版本：`production/关键帧审片_v001/`，含8个中文镜号目录、9张独立技术通过图及11张职责副本；逐镜README记录剧情、表演、时长、衔接和映射。
+- GitHub审片入口已更新为 review-package_v002.md；9张既有整幅JPEG预览按标准镜号子目录归档，复用帧只保留一个共享文件并由镜头索引交叉引用。
+- 原始高清关键帧及技术拒收稿均留在本地生产目录；此次未新增或重编码媒体。技术验收不代表艺术验收或用户最终采用，节点③仍待确认。
