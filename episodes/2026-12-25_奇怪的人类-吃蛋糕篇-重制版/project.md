@@ -23,8 +23,8 @@
 - 故事、分镜、艺术图片Prompt、声音及逐镜关键帧配置：[creative/creative-package_v002.md](creative/creative-package_v002.md)（现行已批准；[v001历史](creative/creative-package_v001.md)保留）
 - 技术反馈：[production/technical-feedback_v001.md](production/technical-feedback_v001.md)（阶段03）；[production/technical-feedback_v002.md](production/technical-feedback_v002.md)（阶段04关键帧技术检查完成）。
 - 艺术修改指令：未建立。
-- 专项审片入口、镜头索引：未建立。
-- 本地关键帧技术通过稿：production/keyframes/v001/；节点③艺术验收与用户采用待确认。
+- 专项审片入口：[review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md](../../review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md)；审片包：[review-package_v001.md](../../review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/review-package_v001.md)；镜头索引：[shots-index.md](../../review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/shots-index.md)。
+- 本地关键帧技术通过稿：production/keyframes/v001/；整幅审片预览及专项审片包已提交，等待Chat艺术验收和用户节点③采用。
 - 最终视频Prompt、平台专项适配、实际成片：未建立。
 - 归档：未建立。
 

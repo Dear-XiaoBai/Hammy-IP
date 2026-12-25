@@ -1,0 +1,98 @@
+# EP02《奇怪的人类：吃蛋糕篇》重制版 · 镜头与图片索引
+
+- 项目编号：2026-12-25_奇怪的人类-吃蛋糕篇-重制版
+- 文件路径：review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/shots-index.md
+- 最近更新时间：2026-12-25 14:20 Asia/Shanghai
+- 更新方：Codex记录制作与技术验收；Chat记录实际艺术验收和用户采用；顺序更新
+- 依据：project.md、state.md；creative-package_v002.md；technical-feedback_v002.md；review-package_v001.md；规则基准0698f59758d650331ef6b4ed33865caca527b2b9（系统B v1.0.52、协议v1.16）。
+
+## 范围和依据
+- 正式项目：../../episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md；状态：../../episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/state.md
+- 批准分镜与艺术Prompt：../../episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/creative/creative-package_v002.md
+- 审片包：review-package_v001.md；9张JPEG整幅预览仅在用户本轮授权范围内共享。
+- 更新范围：阶段04技术通过关键帧整幅预览及其索引；艺术验收/节点③尚未完成。
+
+### shot-001 · 甜品店空间基准
+- 分镜顺序/批准版本：创作包v002；01-A。
+- 镜头状态：关键帧技术通过；Chat艺术验收、用户采用待确认。
+- 依赖：Shot establishes the spatial baseline. Two independent tables; Hammy right foreground and girl left middle distance.
+- 3＋2累计：1次或无独立目标（shot-007复用）；通过即停止。
+- 已采用关键帧：无；技术通过不代表用户采用。
+- 新候选：技术反馈v002及本专项审片包v001。
+- 待处理/负责人：Chat实际查看整幅预览并记录艺术判断；用户确认节点③。
+
+### shot-002 · 认真拍照的女孩
+- 分镜顺序/批准版本：创作包v002；02-A。
+- 镜头状态：关键帧技术通过；Chat艺术验收、用户采用待确认。
+- 依赖：Girl checks the phone facing herself; cake intact.
+- 3＋2累计：2次；首轮拒收、定向修正通过。
+- 已采用关键帧：无；技术通过不代表用户采用。
+- 新候选：技术反馈v002及本专项审片包v001。
+- 待处理/负责人：Chat实际查看整幅预览并记录艺术判断；用户确认节点③。
+
+### shot-003 · 为什么要拍照呀？
+- 分镜顺序/批准版本：创作包v002；03-A。
+- 镜头状态：关键帧技术通过；Chat艺术验收、用户采用待确认。
+- 依赖：Hammy looks at own cake, mouth closed, phone on table; 04-A begins reaching.
+- 3＋2累计：2次；首轮拒收、定向修正通过。
+- 已采用关键帧：无；技术通过不代表用户采用。
+- 新候选：技术反馈v002及本专项审片包v001。
+- 待处理/负责人：Chat实际查看整幅预览并记录艺术判断；用户确认节点③。
+
+### shot-004 · 模仿拍照
+- 分镜顺序/批准版本：创作包v002；04-A, 04-B。
+- 镜头状态：关键帧技术通过；Chat艺术验收、用户采用待确认。
+- 依赖：04-B depends on 04-A; both define phone contact/hold state.
+- 3＋2累计：1次或无独立目标（shot-007复用）；通过即停止。
+- 已采用关键帧：无；技术通过不代表用户采用。
+- 新候选：技术反馈v002及本专项审片包v001。
+- 待处理/负责人：Chat实际查看整幅预览并记录艺术判断；用户确认节点③。
+
+### shot-005 · 照片与真正的蛋糕
+- 分镜顺序/批准版本：创作包v002；05-A。
+- 镜头状态：关键帧技术通过；Chat艺术验收、用户采用待确认。
+- 依赖：Depends on 04-B; phone and actual cake simultaneously visible.
+- 3＋2累计：1次或无独立目标（shot-007复用）；通过即停止。
+- 已采用关键帧：无；技术通过不代表用户采用。
+- 新候选：技术反馈v002及本专项审片包v001。
+- 待处理/负责人：Chat实际查看整幅预览并记录艺术判断；用户确认节点③。
+
+### shot-006 · 闻到蛋糕香气
+- 分镜顺序/批准版本：创作包v002；06-A, 06-B。
+- 镜头状态：关键帧技术通过；Chat艺术验收、用户采用待确认。
+- 依赖：06-A depends on 05-A and prechecked compatibility with 08-A; 06-B depends on 06-A. 06-B remains first anchor for 07.
+- 3＋2累计：1次或无独立目标（shot-007复用）；通过即停止。
+- 已采用关键帧：无；技术通过不代表用户采用。
+- 新候选：技术反馈v002及本专项审片包v001。
+- 待处理/负责人：Chat实际查看整幅预览并记录艺术判断；用户确认节点③。
+
+### shot-007 · 忍不住吃一口
+- 分镜顺序/批准版本：创作包v002；No independent frame; reuse 06-B first and 08-A tail。
+- 镜头状态：关键帧技术通过；Chat艺术验收、用户采用待确认。
+- 依赖：No added image. Dynamic sequence must bridge held low phone/intact cake to phone placed down/fork held/bite missing; actual video still untested.
+- 3＋2累计：1次或无独立目标（shot-007复用）；通过即停止。
+- 已采用关键帧：无；技术通过不代表用户采用。
+- 新候选：技术反馈v002及本专项审片包v001。
+- 待处理/负责人：Chat实际查看整幅预览并记录艺术判断；用户确认节点③。
+
+### shot-008 · 满足与疑惑
+- 分镜顺序/批准版本：创作包v002；08-A。
+- 镜头状态：关键帧技术通过；Chat艺术验收、用户采用待确认。
+- 依赖：Depends on 06-B camera/layout compatibility; also serves as 07 tail anchor.
+- 3＋2累计：1次或无独立目标（shot-007复用）；通过即停止。
+- 已采用关键帧：无；技术通过不代表用户采用。
+- 新候选：技术反馈v002及本专项审片包v001。
+- 待处理/负责人：Chat实际查看整幅预览并记录艺术判断；用户确认节点③。
+
+## 逐图记录
+- shot-001 first v001：源 episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/production/keyframes/v001/shot-001_first_v001.png（941×1672 PNG，SHA-256 80cea8720fb9b3498875255f99f93639d2b4769b96c4e89b20739e8b3810308f）；预览 shot-001_first_v001.jpg（810×1440 JPEG，306231 bytes）；技术通过，尝试1次；艺术验收/用户采用待确认。
+- shot-002 first v001：源 episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/production/keyframes/v001/shot-002_first_v001.png（941×1672 PNG，SHA-256 0700ce3c9688b5e5e7c87dc7a466e4c3c85d09e50c04ceaf5451c0049eb980cf）；预览 shot-002_first_v001.jpg（810×1440 JPEG，306315 bytes）；技术通过，尝试2次；艺术验收/用户采用待确认。
+- shot-003 first v001：源 episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/production/keyframes/v001/shot-003_first_v001.png（941×1672 PNG，SHA-256 c15696ae51741dfc82bf2addfe37fd7c3e8a739d7d7a67bbc022c8774828459d）；预览 shot-003_first_v001.jpg（810×1440 JPEG，309334 bytes）；技术通过，尝试2次；艺术验收/用户采用待确认。
+- shot-004 first v001：源 episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/production/keyframes/v001/shot-004_first_v001.png（941×1671 PNG，SHA-256 841905ee4877da5d94c007e9aff65c9be4afd90c7f9afa441c92bb9879bfdd8f）；预览 shot-004_first_v001.jpg（811×1440 JPEG，294693 bytes）；技术通过，尝试1次；艺术验收/用户采用待确认。
+- shot-004 last v001：源 episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/production/keyframes/v001/shot-004_tail_v001.png（941×1671 PNG，SHA-256 a3718c96c29a002fe3a8d145a8529f79a91b0915fd242d51e5f032942a1924ef）；预览 shot-004_tail_v001.jpg（811×1440 JPEG，275317 bytes）；技术通过，尝试1次；艺术验收/用户采用待确认。
+- shot-005 first v001：源 episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/production/keyframes/v001/shot-005_first_v001.png（941×1672 PNG，SHA-256 ef1532bc387185dc3194a89680b2cc255056b1d667ce70598ff6d172706d7b94）；预览 shot-005_first_v001.jpg（810×1440 JPEG，274129 bytes）；技术通过，尝试1次；艺术验收/用户采用待确认。
+- shot-006 first v001：源 episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/production/keyframes/v001/shot-006_first_v001.png（941×1672 PNG，SHA-256 adec2446b43a59bf58bc45dc52698c384c7eb93c07e8b11d5ab90a8217faa542）；预览 shot-006_first_v001.jpg（810×1440 JPEG，277034 bytes）；技术通过，尝试1次；艺术验收/用户采用待确认。
+- shot-006 last v001：源 episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/production/keyframes/v001/shot-006_tail_v001.png（941×1671 PNG，SHA-256 65923f31c049b5a3b02ac3e539447706783dff750bfa7f2b1493db98a2ff495b）；预览 shot-006_tail_v001.jpg（811×1440 JPEG，283355 bytes）；技术通过，尝试1次；艺术验收/用户采用待确认。
+- shot-008 first v001：源 episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/production/keyframes/v001/shot-008_first_v001.png（941×1670 PNG，SHA-256 f4960a7c3d3f1081031e2c508c9f04ba0be571b109fee1454a7b3e4dc0b7a5c0）；预览 shot-008_first_v001.jpg（811×1440 JPEG，294836 bytes）；技术通过，尝试1次；艺术验收/用户采用待确认。
+
+拒收初稿 shot-002_attempt01_rejected.png 与 shot-003_attempt01_rejected.png 保留本地，不进入审片包。完整逐图说明见 review-package_v001.md；技术证据及依赖见 episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/production/technical-feedback_v002.md。

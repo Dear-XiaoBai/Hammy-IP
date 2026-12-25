@@ -13,9 +13,9 @@
 - 工作状态：阶段04本地制作与技术验收已完成；待Chat艺术验收和用户节点③确认。
 - 当前负责人及接收方：Codex已完成阶段04技术制作并提交文字反馈；下一接收方为Chat进行艺术验收，用户确认节点③。
 - 已完成范围：阶段01–03及节点②确认完成；阶段04按v002完成九张计划关键帧的本地制作与技术验收。07复用06-B首帧和08-A尾帧，无独立07图。02-A、03-A各拒收一张初稿后修正通过；其余目标首轮通过。两张拒收稿已保留。
-- 当前批准资料：[创作包v002](creative/creative-package_v002.md)，[阶段03技术反馈v001](production/technical-feedback_v001.md)；[阶段04技术反馈v002](production/technical-feedback_v002.md)。九张本地技术通过稿位于production/keyframes/v001/。
+- 当前批准资料：[创作包v002](creative/creative-package_v002.md)，[阶段03技术反馈v001](production/technical-feedback_v001.md)；[阶段04技术反馈v002](production/technical-feedback_v002.md)。九张本地技术通过稿位于production/keyframes/v001/；用户本轮授权的9张整幅审片预览与专项审片包已提交review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/，高清原图和拒收稿未上传。
 - 待解决事项：节点③艺术验收及用户最终采用待确认。07实际视频动作、5秒节拍、模型物理接触能力、平台首尾帧输入和实际声画仍待后续验证。阶段04不包含视频生成或媒体上传。
-- 下一步：Chat对九张本地技术通过稿进行艺术验收；用户独立确认节点③采用。技术通过不视为正式采用。
+- 下一步：Chat通过专项审片包逐张查看9张整幅预览并记录艺术验收；用户独立确认节点③采用。技术通过和审片预览共享不视为正式采用。
 
 ## 批准版本指针
 
@@ -24,6 +24,7 @@
 | 故事/分镜/图片艺术Prompt与关键帧配置 | creative/creative-package_v002.md v002 | 本次交接同一提交；2026-12-25用户回复「确认」；v001 a3e1a8595e625e81d97702d3f04d8faf429a5bcc 为批准历史 | 无 |
 | 技术反馈/制作方案 | production/technical-feedback_v001.md v001；production/technical-feedback_v002.md 阶段04 | v001提交 c842cc7596ab77f91a6598e02275ce7148f6653b；阶段04反馈见当前main | Chat艺术验收待进行 |
 | 实际关键帧与采用版本 | production/keyframes/v001/ 下九张本地技术通过稿；逐图映射见 technical-feedback_v002.md | 阶段04技术通过；节点③尚未确认 | 用户/Chat艺术验收及采用待定 |
+| 专项审片预览、审片包及镜头索引 | review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/review-package_v001.md、project.md、shots-index.md；9张授权整幅预览 | 本轮用户明确授权；源图仍本地；节点③待确认 | Chat艺术验收与用户采用待定 |
 | 最终视频Prompt、平台适配、成片 | 无 | 尚未进入相关阶段 | 无 |
 
 逐镜技术通过图索引见 production/technical-feedback_v002.md；图片尚未经过艺术验收和用户最终采用。
