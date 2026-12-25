@@ -5,7 +5,7 @@
 - 本文件路径与版本：review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/review-package_v002.md（v002）
 - 维护方 / 接收方：Codex / Chat
 - 内容状态：已完成技术验收，待Chat艺术验收；不是用户最终采用确认
-- 上游依据：episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md；episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/state.md；episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/creative/creative-package_v002.md（节点②确认）；episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/production/technical-feedback_v002.md；模板 docs/templates/review-package.md v1.5、review-project.md v1.0、shots-index.md v1.2；规则基准 0698f59758d650331ef6b4ed33865caca527b2b9，system-b-decisions.md v1.0.53、协作协议v1.17第4.12节。
+- 上游依据：episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md；episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/state.md；episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/creative/creative-package_v002.md（节点②确认）；episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/production/technical-feedback_v002.md；模板 docs/templates/review-package.md v1.5、review-project.md v1.0、shots-index.md v1.2；规则基准 3f43be30f5ce3c83fb38bd1a69f78ee3eeca9c22，system-b-decisions.md v1.0.53、协作协议v1.17第4.12节。
 - 用户确认：节点②「确认」授权按创作包v002制作9张本地关键帧；本次用户明确授权将这9张技术通过图制成标准整幅审片预览并提交GitHub。原图及拒收稿不上传。
 - 执行授权：仅从既有九张本地技术通过关键帧制作完整画幅缩放预览，共享到本专项审片目录；只改尺寸和JPEG编码，不裁切、调色、修饰、重绘或生成图像。允许更新审片包、入口、镜头索引及正式项目状态。停止条件为源映射或预览不符；不上传高清原件、拒收稿或其他素材。
 - 上一版本及变更摘要：基于专项审片包v001，修正GitHub预览为标准镜号子目录，增加本地导演审片目录v001路径及9张独立图/11个职责副本哈希核验；不改变任何图片内容或扩大媒体共享。
