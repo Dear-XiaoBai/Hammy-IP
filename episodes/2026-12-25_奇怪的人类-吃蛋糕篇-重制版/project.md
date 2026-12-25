@@ -3,8 +3,8 @@
 - 项目编号：2026-12-25_奇怪的人类-吃蛋糕篇-重制版
 - 文件路径：episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md
 - 最近更新时间：2026-12-25（Asia/Shanghai；本轮确认，具体时刻未记录）
-- 更新方：Chat（创作中心）
-- 依据：0698f59758d650331ef6b4ed33865caca527b2b9；docs/system-b-decisions.md v1.0.52、docs/collaboration-protocol.md v1.16、docs/templates/project.md v1.0；本次提交SHA在读回核验后报告。
+- 更新方：Chat（节点②确认）
+- 依据：规则基准 0698f59758d650331ef6b4ed33865caca527b2b9；v001创作包提交 a3e1a8595e625e81d97702d3f04d8faf429a5bcc；技术反馈提交 c842cc7596ab77f91a6598e02275ce7148f6653b；本轮状态基准 c4a8a72ab46c3e6003cc9fd692c5593615814935；docs/system-b-decisions.md v1.0.52、docs/collaboration-protocol.md v1.16、docs/templates/project.md v1.0；本次提交SHA在读回核验后报告。
 
 ## 项目身份
 
@@ -20,8 +20,8 @@
 ## 正式资料入口
 
 - 共享状态：[state.md](state.md)
-- 故事、分镜、艺术图片Prompt、声音及逐镜关键帧配置：[creative/creative-package_v001.md](creative/creative-package_v001.md)
-- 技术方案、技术反馈：未建立；阶段03由Codex按现行模板建立。
+- 故事、分镜、艺术图片Prompt、声音及逐镜关键帧配置：[creative/creative-package_v002.md](creative/creative-package_v002.md)（现行已批准；[v001历史](creative/creative-package_v001.md)保留）
+- 技术反馈：[production/technical-feedback_v001.md](production/technical-feedback_v001.md)（阶段03已完成）；节点②制作方案及授权见现行创作包v002。
 - 艺术修改指令：未建立。
 - 专项审片入口、镜头索引：未建立。
 - 最终视频Prompt、实际采用关键帧、平台专项适配：未建立。
