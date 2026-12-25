@@ -42,7 +42,7 @@
 | shot-005_first_v001.png | ef1532bc387185dc3194a89680b2cc255056b1d667ce70598ff6d172706d7b94 |
 | shot-006_first_v001.png | adec2446b43a59bf58bc45dc52698c384c7eb93c07e8b11d5ab90a8217faa542 |
 | shot-006_tail_v001.png | 65923f31c049b5a3b02ac3e539447706783dff750bfa7f2b1493db98a2ff495b |
-| shot-008_first_v001.png | f4960a7c3d3f1081031e2c508c9f04ba0be571b109fee1454a7b3e4dc0c7a5c0 |
+| shot-008_first_v001.png | f4960a7c3d3f1081031e2c508c9f04ba0be571b109fee1454a7b3e4dc0b7a5c0 |
 
 两个已拒收但保留的首轮候选：shot-002_attempt01_rejected.png、shot-003_attempt01_rejected.png。它们不计入采用候选，不上传。
 
