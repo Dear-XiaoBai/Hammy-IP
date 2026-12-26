@@ -2,9 +2,9 @@
 
 - 项目编号：2026-12-25_奇怪的人类-吃蛋糕篇-重制版
 - 文件路径：episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md
-- 最近更新时间：2026-12-26（Asia/Shanghai；revision-001 技术复核v004完成）
+- 最近更新时间：2026-12-26（Asia/Shanghai；revision-001 v002修订制作授权确认）
 - 更新方：Chat（阶段05艺术修订交接；保留阶段04历史）
-- 依据：创作包v002、阶段03/04技术反馈、艺术修改指令001 v001；本轮依据系统B v1.0.59、协议v1.21、hammy-video-preproduction Skill及reference-selection-and-keyframes Reference。
+- 依据：创作包v002、阶段03/04技术反馈、艺术修改指令001 v002及技术反馈v004；本轮依据系统B v1.0.59、协议v1.21、hammy-video-preproduction Skill及reference-selection-and-keyframes Reference。
 
 ## 项目身份
 
@@ -21,8 +21,8 @@
 
 - 共享状态：[state.md](state.md)
 - 故事、分镜、艺术图片Prompt、声音及逐镜关键帧配置：[creative/creative-package_v002.md](creative/creative-package_v002.md)（现行已批准；[v001历史](creative/creative-package_v001.md)保留）
-- 技术反馈：[production/technical-feedback_v001.md](production/technical-feedback_v001.md)（阶段03）；[production/technical-feedback_v002.md](production/technical-feedback_v002.md)（阶段04）；[production/technical-feedback_v004.md](production/technical-feedback_v004.md)（revision-001本轮技术复核完成，Chat审阅待进行；v003历史保留）。
-- 艺术修改指令：[revisions/revision-001_v001.md](revisions/revision-001_v001.md)（艺术方向已获用户确认；待Codex技术复核；未授权实际制图/编辑）。
+- 技术反馈：[production/technical-feedback_v001.md](production/technical-feedback_v001.md)（阶段03）；[production/technical-feedback_v002.md](production/technical-feedback_v002.md)（阶段04）；[production/technical-feedback_v004.md](production/technical-feedback_v004.md)（revision-001本轮技术复核与Chat审阅已完成；v003历史保留）。
+- 艺术修改指令：[revisions/revision-001_v002.md](revisions/revision-001_v002.md)（已获用户正式修订制作与必要新审片预览共享授权，待Codex执行；[v001](revisions/revision-001_v001.md)保留历史）。
 - 专项审片入口：[review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md](../../review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md)；审片包：[review-package_v002.md](../../review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/review-package_v002.md)；镜头索引：[shots-index.md](../../review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/shots-index.md)。
 - 历史技术反馈记录的关键帧源路径为production/keyframes/v001/，但本轮本地检查确认该目录不存在；当前实际可读的是production/关键帧审片_v001/下9张审片副本，哈希与历史记录全部一致。审片目录含8镜中文目录及职责副本；修订及节点③采用仍待后续。
 - 最终视频Prompt、平台专项适配、实际成片：未建立。
@@ -55,3 +55,7 @@
 - 直接读取实际存在的 `production/关键帧审片_v001/` 九张PNG副本，逐张视觉核验并重算SHA-256；均与阶段04历史技术反馈记录匹配。历史源路径 `production/keyframes/v001/` 在当前本地目录不存在，v004记录了来源路径和字节证据边界。
 - 官方正面、左前3/4、坐姿参考已实际视觉查看；手脚大图通过临时预览和高清局部核验。使用新系统规则的直接文件读取/视觉优先级，没有为本次核验操作桌面；临时预览已清理。
 - v004记录逐帧差异、连续性、参考职责、依赖及剩余次数。06-B低位持机接触不够明确，是后续修订验收重点。生成/编辑/上传均未执行；历史重试次数和批准艺术方案未改变。
+
+## 2026-12-26 revision-001 v002正式修订交接
+
+- Chat审阅v004，实看共享001/002/06-B；002为披肩长发，保留合格发型及表演，修窗边座位/空间/手机；06-B修正双爪仍持机、尚未放桌的状态。用户明确回复「确认」，授权[revision-001_v002.md](revisions/revision-001_v002.md)限定八张修订以及必要新技术通过预览共享，001保留、007复用；未实际制图，节点③待确认。使用v004字节一致的实际审片副本，历史源路径保留为历史事实，不虚构存在。Codex按依赖和3＋2执行后提交新版技术反馈及审片结果。
