@@ -2,9 +2,9 @@
 
 - 项目编号：2026-12-25_奇怪的人类-吃蛋糕篇-重制版
 - 文件路径：episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md
-- 最近更新时间：2026-12-25（Asia/Shanghai；本轮确认，具体时刻未记录）
-- 更新方：Codex（阶段04技术交接）
-- 依据：规则基准 3f43be30f5ce3c83fb38bd1a69f78ee3eeca9c22；创作包v002；阶段03技术反馈v001；阶段04技术反馈v002；state.md阶段04完成记录；系统B v1.0.53、协议v1.17第4.12节及项目模板v1.0。
+- 最近更新时间：2026-12-26（Asia/Shanghai；阶段05艺术修订方向确认）
+- 更新方：Chat（阶段05艺术修订交接；保留阶段04历史）
+- 依据：规则基准 3f43be30f5ce3c83fb38bd1a69f78ee3eeca9c22；创作包v002；阶段03技术反馈v001；阶段04技术反馈v002；state.md阶段04完成记录；系统B v1.0.53、协议v1.17第4.12节及项目模板v1.0（历史阶段04）；本轮依据系统B v1.0.58、协议v1.21、艺术修改指令001 v001。
 
 ## 项目身份
 
@@ -22,7 +22,7 @@
 - 共享状态：[state.md](state.md)
 - 故事、分镜、艺术图片Prompt、声音及逐镜关键帧配置：[creative/creative-package_v002.md](creative/creative-package_v002.md)（现行已批准；[v001历史](creative/creative-package_v001.md)保留）
 - 技术反馈：[production/technical-feedback_v001.md](production/technical-feedback_v001.md)（阶段03）；[production/technical-feedback_v002.md](production/technical-feedback_v002.md)（阶段04关键帧技术检查完成）。
-- 艺术修改指令：未建立。
+- 艺术修改指令：[revisions/revision-001_v001.md](revisions/revision-001_v001.md)（艺术方向已获用户确认；待Codex技术复核；未授权实际制图/编辑）。
 - 专项审片入口：[review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md](../../review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md)；审片包：[review-package_v002.md](../../review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/review-package_v002.md)；镜头索引：[shots-index.md](../../review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/shots-index.md)。
 - 本地关键帧技术通过稿：production/keyframes/v001/；整幅审片预览已按标准镜号子目录整理；本地导演审片目录v001含8镜中文目录、README及11份职责副本，等待Chat艺术验收和用户节点③采用。
 - 最终视频Prompt、平台专项适配、实际成片：未建立。
@@ -36,3 +36,7 @@
 - 已建立本地导演审片版本：`production/关键帧审片_v001/`，含8个中文镜号目录、9张独立技术通过图及11张职责副本；逐镜README记录剧情、表演、时长、衔接和映射。
 - GitHub审片入口已更新为 review-package_v002.md；9张既有整幅JPEG预览按标准镜号子目录归档，复用帧只保留一个共享文件并由镜头索引交叉引用。
 - 原始高清关键帧及技术拒收稿均留在本地生产目录；此次未新增或重编码媒体。技术验收不代表艺术验收或用户最终采用，节点③仍待确认。
+
+## 2026-12-26 艺术修订交接
+
+- 用户确认保留001为单集基准候选、逐镜修正后续连续性及008天真满足表情、保持40.5秒/8镜/9独立帧/007双复用；正式技术复核输入见 revision-001_v001.md。当前阶段05，节点③未确认；下一步Codex只读技术复核，不开始制图。批准创作包、既有图片、历史和媒体边界不变。
