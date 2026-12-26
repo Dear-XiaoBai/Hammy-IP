@@ -2,9 +2,9 @@
 
 - 项目编号：2026-12-25_奇怪的人类-吃蛋糕篇-重制版
 - 文件路径：episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md
-- 最近更新时间：2026-12-26（Asia/Shanghai；revision-001 v002修订制作授权确认）
-- 更新方：Chat（阶段05艺术修订交接；保留阶段04历史）
-- 依据：创作包v002、阶段03/04技术反馈、艺术修改指令001 v002及技术反馈v004；本轮依据系统B v1.0.59、协议v1.21、hammy-video-preproduction Skill及reference-selection-and-keyframes Reference。
+- 最近更新时间：2026-12-26（Asia/Shanghai；revision-001 v002修订及技术验收完成）
+- 更新方：Codex（阶段05修订技术交付；保留阶段04及v001历史）
+- 依据：创作包v002、阶段03/04技术反馈、艺术修改指令001 v002、技术反馈v004/v005；专项审片包v003；本轮依据系统B v1.0.59、协议v1.21、hammy-video-preproduction Skill及reference-selection-and-keyframes Reference。
 
 ## 项目身份
 
@@ -21,10 +21,10 @@
 
 - 共享状态：[state.md](state.md)
 - 故事、分镜、艺术图片Prompt、声音及逐镜关键帧配置：[creative/creative-package_v002.md](creative/creative-package_v002.md)（现行已批准；[v001历史](creative/creative-package_v001.md)保留）
-- 技术反馈：[production/technical-feedback_v001.md](production/technical-feedback_v001.md)（阶段03）；[production/technical-feedback_v002.md](production/technical-feedback_v002.md)（阶段04）；[production/technical-feedback_v004.md](production/technical-feedback_v004.md)（revision-001本轮技术复核与Chat审阅已完成；v003历史保留）。
+- 技术反馈：[production/technical-feedback_v001.md](production/technical-feedback_v001.md)（阶段03）；[production/technical-feedback_v002.md](production/technical-feedback_v002.md)（阶段04）；[production/technical-feedback_v005.md](production/technical-feedback_v005.md)（revision-001修订执行技术验收）；[v004](production/technical-feedback_v004.md)及v003保留历史。
 - 艺术修改指令：[revisions/revision-001_v002.md](revisions/revision-001_v002.md)（已获用户正式修订制作与必要新审片预览共享授权，待Codex执行；[v001](revisions/revision-001_v001.md)保留历史）。
-- 专项审片入口：[review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md](../../review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md)；审片包：[review-package_v002.md](../../review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/review-package_v002.md)；镜头索引：[shots-index.md](../../review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/shots-index.md)。
-- 历史技术反馈记录的关键帧源路径为production/keyframes/v001/，但本轮本地检查确认该目录不存在；当前实际可读的是production/关键帧审片_v001/下9张审片副本，哈希与历史记录全部一致。审片目录含8镜中文目录及职责副本；修订及节点③采用仍待后续。
+- 专项审片入口：[review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md](../../review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md)；审片包：[review-package_v003.md](../../review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/review-package_v003.md)；镜头索引：[shots-index.md](../../review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/shots-index.md)。
+- 历史技术反馈记录的关键帧源路径production/keyframes/v001/当前本地不存在；实核输入为production/关键帧审片_v001/下9张字节匹配副本。新修订PNG在production/keyframes/v002/，新版本地审片目录production/关键帧审片_v002/含8镜11份职责副本；节点③采用仍待Chat及用户。
 - 最终视频Prompt、平台专项适配、实际成片：未建立。
 - 归档：未建立。
 
@@ -59,3 +59,14 @@
 ## 2026-12-26 revision-001 v002正式修订交接
 
 - Chat审阅v004，实看共享001/002/06-B；002为披肩长发，保留合格发型及表演，修窗边座位/空间/手机；06-B修正双爪仍持机、尚未放桌的状态。用户明确回复「确认」，授权[revision-001_v002.md](revisions/revision-001_v002.md)限定八张修订以及必要新技术通过预览共享，001保留、007复用；未实际制图，节点③待确认。使用v004字节一致的实际审片副本，历史源路径保留为历史事实，不虚构存在。Codex按依赖和3＋2执行后提交新版技术反馈及审片结果。
+
+
+## 2026-12-26 revision-001 v002修订交付
+
+- Codex已按revision-001_v002和技术反馈v004的依赖顺序完成获准修订。详情见[technical-feedback_v005.md](production/technical-feedback_v005.md)，Chat审片入口为[review-package_v003.md](../../review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/review-package_v003.md)及[shots-index.md](../../review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/shots-index.md)。
+- 新v002生产PNG：02-A、03-A、04-A/B、05-A、06-A/B、08-A八张；生产路径`production/keyframes/v002/`。所有图片均逐图视觉复验并记录SHA-256；v001历史保持。001原样保留，不创建007独立图。
+- 新导演审片目录`production/关键帧审片_v002/`有9张独立职责图对应11份镜头职责副本。所有副本哈希与对应生产源匹配；007首尾分别复用06-B和08-A。
+- 已向专项审片目录共享8张必要整幅JPEG预览，长边1440px/质量95；001继续引用v001已有预览。未共享高清PNG、拒收稿、裁切图、官方参考或本地目录。
+- 特别复核：02-A女孩披肩长发与原表演保持；06-B双爪明确握住低位手机，手机仍离桌未松手；蛋糕完整、叉未拿；08-A与06-B共同机位兼容，手机平放、持叉、仅一口缺口。
+- 累计次数未重置：01-A 1（本轮0）、02-A 3、03-A 4、04-A 2、04-B 2、05-A 2、06-A 3、06-B 2、08-A 2。03-A拒收候选和06-A被替换候选留本地。
+- 当前交接方Chat创作中心进行实际逐图/全组艺术验收。节点③用户最终采用、视频动态、声音和成片验证待后续；40.5秒/8镜/9独立帧未改。
