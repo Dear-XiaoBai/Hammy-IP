@@ -2,20 +2,27 @@
 
 - 项目编号：2026-12-25_奇怪的人类-吃蛋糕篇-重制版
 - 文件路径：review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md
-- 最近更新时间：2026-12-25 16:35 Asia/Shanghai
-- 更新方：Codex建立；后续由当前交接方按协议更新
-- 依据：EP02 project.md/state.md；creative-package_v002.md；technical-feedback_v002.md；协议v1.17第4.12节与模板 review-package.md v1.5、shots-index.md v1.2。
+- 最近更新时间：2026-12-26 Asia/Shanghai（revision-001 v002技术通过候选）
+- 更新方：Codex阶段05修订技术交接；后续由当前交接方按协议更新
+- 依据：EP02 project.md/state.md；creative-package_v002.md、revision-001_v002.md、technical-feedback_v005.md；system-b-decisions.md v1.0.59、协议v1.21第4.12/4.13节及review-package模板。
 
 ## 正式项目关联
 - 正式项目入口：../../episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md
 - 共享状态：../../episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/state.md
 - 批准创作、分镜及艺术Prompt：../../episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/creative/creative-package_v002.md
 - 表达目标与审片范围：9:16、八镜；01-A、02-A、03-A、04-A/B、05-A、06-A/B、08-A，共9张。
-- 审片共享授权：用户本轮明确授权；仅共享9张既有技术通过关键帧整幅JPEG预览与审片文字，目的为Chat艺术验收；目的地 GitHub Dear-XiaoBai/Hammy-IP main/review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/。高清原图、拒收稿、局部预览及拼图未获准上传。
-- 审片包：review-package_v002.md（保留v001历史）
+- 审片共享授权：用户明确授权revision-001 v002必要预览共享；共享001既有预览及8张新技术通过关键帧整幅JPEG预览与审片文字，目的为Chat艺术验收；目的地 GitHub Dear-XiaoBai/Hammy-IP main/review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/。高清原图、拒收稿、局部预览及拼图未获准上传。
+- 审片包：review-package_v003.md（v001/v002历史保留）
 - 镜头索引：shots-index.md
 - 拼图：无。
 - 读取方式：GitHub在线逐图整幅预览，按shot-NNN子目录组织；画幅保持9:16，长边1440px；Chat手机端实际查看仍待进行。
-- 当前交接：Codex已建立预览包并完成技术映射；下一步Chat逐图艺术验收并由用户确认节点③。技术通过、提交成功和预览可访问不等于艺术验收或用户采用。
+- 当前交接：Codex已完成v002修订图技术验收及新版预览映射；Chat逐图/全组艺术验收、用户节点③最终采用待确认。技术通过、提交成功和预览可访问不等于艺术验收或用户采用。
 
 - 本地导演审片目录（只记录路径，整目录/README不上传）：`C:\Code\Hammy IP\episodes\2026-12-25_奇怪的人类-吃蛋糕篇-重制版\production\关键帧审片_v001\`；8镜中文目录、9张独立图及11份职责副本已核验。
+
+## 2026-12-26 revision-001 v002执行交接
+
+- 最新正式审片包：[review-package_v003.md](review-package_v003.md)；逐镜最新状态见[shots-index.md](shots-index.md)；Codex实际复核证据见[technical-feedback_v005.md](../../episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/production/technical-feedback_v005.md)。
+- 本地新版目录：`production/关键帧审片_v002/`，8镜子目录、9张独立图对应11份职责副本及README；整目录不上传。
+- GitHub内001使用原预览；其余8张新整幅JPEG预览为v002版本，长边1440px、质量95；shot-007只引用06-B和08-A预览，不重复上传。
+- 用户/Chat最终采用仍待确认；未生成视频或上传高清PNG、拒收图、参考库。
