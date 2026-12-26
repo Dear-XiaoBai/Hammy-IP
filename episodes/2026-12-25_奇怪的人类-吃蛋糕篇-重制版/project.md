@@ -2,9 +2,9 @@
 
 - 项目编号：2026-12-25_奇怪的人类-吃蛋糕篇-重制版
 - 文件路径：episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md
-- 最近更新时间：2026-12-26（Asia/Shanghai；阶段05艺术修订方向确认）
+- 最近更新时间：2026-12-26（Asia/Shanghai；revision-001 技术复核v004完成）
 - 更新方：Chat（阶段05艺术修订交接；保留阶段04历史）
-- 依据：规则基准 3f43be30f5ce3c83fb38bd1a69f78ee3eeca9c22；创作包v002；阶段03技术反馈v001；阶段04技术反馈v002；state.md阶段04完成记录；系统B v1.0.53、协议v1.17第4.12节及项目模板v1.0（历史阶段04）；本轮依据系统B v1.0.58、协议v1.21、艺术修改指令001 v001。
+- 依据：创作包v002、阶段03/04技术反馈、艺术修改指令001 v001；本轮依据系统B v1.0.59、协议v1.21、hammy-video-preproduction Skill及reference-selection-and-keyframes Reference。
 
 ## 项目身份
 
@@ -21,10 +21,10 @@
 
 - 共享状态：[state.md](state.md)
 - 故事、分镜、艺术图片Prompt、声音及逐镜关键帧配置：[creative/creative-package_v002.md](creative/creative-package_v002.md)（现行已批准；[v001历史](creative/creative-package_v001.md)保留）
-- 技术反馈：[production/technical-feedback_v001.md](production/technical-feedback_v001.md)（阶段03）；[production/technical-feedback_v002.md](production/technical-feedback_v002.md)（阶段04关键帧技术检查完成）。
+- 技术反馈：[production/technical-feedback_v001.md](production/technical-feedback_v001.md)（阶段03）；[production/technical-feedback_v002.md](production/technical-feedback_v002.md)（阶段04）；[production/technical-feedback_v004.md](production/technical-feedback_v004.md)（revision-001本轮技术复核完成，Chat审阅待进行；v003历史保留）。
 - 艺术修改指令：[revisions/revision-001_v001.md](revisions/revision-001_v001.md)（艺术方向已获用户确认；待Codex技术复核；未授权实际制图/编辑）。
 - 专项审片入口：[review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md](../../review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md)；审片包：[review-package_v002.md](../../review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/review-package_v002.md)；镜头索引：[shots-index.md](../../review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/shots-index.md)。
-- 本地关键帧技术通过稿：production/keyframes/v001/；整幅审片预览已按标准镜号子目录整理；本地导演审片目录v001含8镜中文目录、README及11份职责副本，等待Chat艺术验收和用户节点③采用。
+- 历史技术反馈记录的关键帧源路径为production/keyframes/v001/，但本轮本地检查确认该目录不存在；当前实际可读的是production/关键帧审片_v001/下9张审片副本，哈希与历史记录全部一致。审片目录含8镜中文目录及职责副本；修订及节点③采用仍待后续。
 - 最终视频Prompt、平台专项适配、实际成片：未建立。
 - 归档：未建立。
 
@@ -44,6 +44,14 @@
 
 ## 2026-12-26 revision-001 技术复核交接
 
-- Codex提交[阶段05技术反馈v003](production/technical-feedback_v003.md)（commit 71beb5317db0f5d05437c06946f713d10778674a）：文字连续性基准、逐图修订策略、参考职责、镜头依赖及历史计次复核完成。
-- 本轮本地制作目录处于不可交互状态，九张高清v001 PNG及本地官方参考未能实际打开/重新哈希；GitHub审片JPEG及历史阶段04反馈不代替本轮原图检查。反馈明确标注未完成项，没有确认新技术通过。
+- 历史：Codex提交[阶段05技术反馈v003](production/technical-feedback_v003.md)（commit 71beb5317db0f5d05437c06946f713d10778674a），当时因本地访问失败未完成原图视觉复核。
+- 上述v003受阻记录已由v004更新：本轮直接读取并视觉核验9张当前审片副本，重新计算哈希且全部匹配历史源值；实际缺少的是历史生产源目录本身，未冒称该路径存在。
 - 未生成、编辑或上传媒体；未重置任何次数或改变艺术方案、创作包v002、源图及历史。节点③仍待原图实核、后续艺术复验和用户最终采用。
+
+
+## 2026-12-26 revision-001 技术复核v004交接
+
+- Codex提交[production/technical-feedback_v004.md](production/technical-feedback_v004.md)，供Chat创作中心审阅。技术方案复核闭环，尚无修订图成品；节点③艺术验收及用户最终采用仍待后续。
+- 直接读取实际存在的 `production/关键帧审片_v001/` 九张PNG副本，逐张视觉核验并重算SHA-256；均与阶段04历史技术反馈记录匹配。历史源路径 `production/keyframes/v001/` 在当前本地目录不存在，v004记录了来源路径和字节证据边界。
+- 官方正面、左前3/4、坐姿参考已实际视觉查看；手脚大图通过临时预览和高清局部核验。使用新系统规则的直接文件读取/视觉优先级，没有为本次核验操作桌面；临时预览已清理。
+- v004记录逐帧差异、连续性、参考职责、依赖及剩余次数。06-B低位持机接触不够明确，是后续修订验收重点。生成/编辑/上传均未执行；历史重试次数和批准艺术方案未改变。
