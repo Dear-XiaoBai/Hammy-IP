@@ -131,3 +131,11 @@
 阶段06节点④交付入口：[video-prompts_v002.md](creative/video-prompts_v002.md)、[director-guide_v001.md](creative/director-guide_v001.md)；本地最终交付v001部分受阻（04-A源哈希冲突），详见state.md。
 
 阶段06 04-A哈希核验证据见[technical-feedback_v010.md](production/technical-feedback_v010.md)。历史SHA漏写一位已查明，仍待Chat核准后更新正式元数据与本地交付。
+
+## 2026-12-27 阶段06最终交付完成（基于video-prompts_v003）
+
+- 本轮正式依据为[creative/video-prompts_v003.md](creative/video-prompts_v003.md)，GitHub main基准 e013eaa840f7ece4c495893ed944520d4b99067b。v003只修正04-A历史SHA-256漏写第24位字符3，八条执行正文与v002逐字一致；节点③、④确认继续有效。未修改Prompt正文、已采用图或艺术方案。
+- Codex已在本地建立独立递增目录`最终交付_v002/`，保留部分受阻的`最终交付_v001/`。8个镜头子目录共含9张独立原图的11份职责副本，以及8份完整执行正文TXT；007首帧复用06-B、尾帧复用08-A，不设独立帧。
+- 九张生产原图SHA-256已重新计算并与v003记录一致；11份职责副本逐字节对应其来源。04-A正确值为`34d07536468c0e77bf963cd37f61e4ab92fab42192a92585f53dd0eca39a09e6`，其历史记录纠错已由Chat核准，原图未变化。八份TXT均逐字节符合v003执行正文，并与v002正文一致。
+- `**/最终交付_v*/`忽略规则已覆盖v002中的README、PNG和TXT并实测通过。高清PNG、TXT、README及本地完整目录未上传GitHub；未操作外部视频平台。
+- 独立共享文字说明：[director-guide_v002.md](creative/director-guide_v002.md)。阶段06最终Prompt交付整理完成，供Chat创作中心审阅；实际视频生成、声音、剪辑及成片效果仍未制作或验证，由用户后续决定。
