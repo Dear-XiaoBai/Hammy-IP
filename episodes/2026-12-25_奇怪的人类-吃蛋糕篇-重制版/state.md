@@ -203,3 +203,12 @@
 
 ## 04-A来源哈希补充核验 v010
 Codex重新计算了production/keyframes/v002/shot-004_first_v002.png及production/关键帧审片_v002、v003中的同职责副本。三文件均为2,215,660 bytes、SHA-256 `34d07536468c0e77bf963cd37f61e4ab92fab42192a92585f53dd0eca39a09e6`，逐字节一致；实际视觉内容为黑色手机、完整草莓奶油蛋糕、无花瓶窗台。GitHub正式04-A预览`shot-004/shot-004_first_v002.jpg`的远端blob与本地同名JPEG Git blob一致，且实际预览视觉对应。证据表明技术反馈v005起遗漏第24位字符3，是历史SHA记录笔误，不是采用帧改变。详见[technical-feedback_v010.md](production/technical-feedback_v010.md)。未改Prompt、正式元数据、图片或最终交付副本；等待Chat核准来源记录后再更新元数据并完成04-A交付。
+
+
+## 2026-12-27 阶段06最终交付完成（基于video-prompts_v003）
+
+- 本轮正式依据为[creative/video-prompts_v003.md](creative/video-prompts_v003.md)，GitHub main基准 e013eaa840f7ece4c495893ed944520d4b99067b。v003只修正04-A历史SHA-256漏写第24位字符3，八条执行正文与v002逐字一致；节点③、④确认继续有效。未修改Prompt正文、已采用图或艺术方案。
+- Codex已在本地建立独立递增目录`最终交付_v002/`，保留部分受阻的`最终交付_v001/`。8个镜头子目录共含9张独立原图的11份职责副本，以及8份完整执行正文TXT；007首帧复用06-B、尾帧复用08-A，不设独立帧。
+- 九张生产原图SHA-256已重新计算并与v003记录一致；11份职责副本逐字节对应其来源。04-A正确值为`34d07536468c0e77bf963cd37f61e4ab92fab42192a92585f53dd0eca39a09e6`，其历史记录纠错已由Chat核准，原图未变化。八份TXT均逐字节符合v003执行正文，并与v002正文一致。
+- `**/最终交付_v*/`忽略规则已覆盖v002中的README、PNG和TXT并实测通过。高清PNG、TXT、README及本地完整目录未上传GitHub；未操作外部视频平台。
+- 独立共享文字说明：[director-guide_v002.md](creative/director-guide_v002.md)。阶段06最终Prompt交付整理完成，供Chat创作中心审阅；实际视频生成、声音、剪辑及成片效果仍未制作或验证，由用户后续决定。
