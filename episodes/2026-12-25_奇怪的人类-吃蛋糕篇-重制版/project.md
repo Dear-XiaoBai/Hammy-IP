@@ -2,8 +2,8 @@
 
 - 项目编号：2026-12-25_奇怪的人类-吃蛋糕篇-重制版
 - 文件路径：episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md
-- 最近更新时间：2026-12-27（Asia/Shanghai；revision-002 v001艺术方向交接）
-- 更新方：Chat（阶段05第二轮艺术修订交接；历史保留）
+- 最近更新时间：2026-12-27（Asia/Shanghai；revision-002 v002制作授权确认）
+- 更新方：Chat（阶段05第二轮制作方案及授权确认；保留历史）
 - 依据：创作包v002、阶段03/04技术反馈、艺术修改指令001 v002、技术反馈v004/v005；专项审片包v003；本轮依据系统B v1.0.59、协议v1.21、hammy-video-preproduction Skill及reference-selection-and-keyframes Reference。
 
 ## 项目身份
@@ -21,9 +21,9 @@
 
 - 共享状态：[state.md](state.md)
 - 故事、分镜、艺术图片Prompt、声音及逐镜关键帧配置：[creative/creative-package_v002.md](creative/creative-package_v002.md)（现行已批准；[v001历史](creative/creative-package_v001.md)保留）
-- 技术反馈：[production/technical-feedback_v001.md](production/technical-feedback_v001.md)（阶段03）；[production/technical-feedback_v002.md](production/technical-feedback_v002.md)（阶段04）；[production/technical-feedback_v005.md](production/technical-feedback_v005.md)（revision-001修订执行技术验收）；[v004](production/technical-feedback_v004.md)及v003保留历史。
+- 技术反馈：[production/technical-feedback_v001.md](production/technical-feedback_v001.md)（阶段03）；[production/technical-feedback_v002.md](production/technical-feedback_v002.md)（阶段04）；[production/technical-feedback_v005.md](production/technical-feedback_v005.md)（revision-001修订执行技术验收）；[production/technical-feedback_v006.md](production/technical-feedback_v006.md)（第二轮技术复核）；[v004](production/technical-feedback_v004.md)及v003保留历史。
 - 艺术修改指令：[revisions/revision-001_v002.md](revisions/revision-001_v002.md)（已执行并完成技术验收；[v001](revisions/revision-001_v001.md)保留历史）。
-- 当前第二轮艺术修订：[revisions/revision-002_v001.md](revisions/revision-002_v001.md)（待独立技术复核及具体制作授权）。
+- 当前第二轮艺术修订：[revision-002_v002.md](revisions/revision-002_v002.md)（正式制作授权已确认；v001保留历史）。
 - 专项审片入口：[review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md](../../review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md)；审片包：[review-package_v003.md](../../review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/review-package_v003.md)；镜头索引：[shots-index.md](../../review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/shots-index.md)。
 - 历史技术反馈记录的关键帧源路径production/keyframes/v001/当前本地不存在；实核输入为production/关键帧审片_v001/下9张字节匹配副本。新修订PNG在production/keyframes/v002/，新版本地审片目录production/关键帧审片_v002/含8镜11份职责副本；节点③采用仍待Chat及用户。
 - 最终视频Prompt、平台专项适配、实际成片：未建立。
@@ -85,3 +85,9 @@
 - 本地v002生产PNG路径、哈希和视觉复核记录见v006；02-A本地PNG存在，main缺少对应JPEG预览。01-A证据来自实际存在的v001导演审片副本，未冒称缺失的v001生产源路径。
 - 04-A与04-B实际同机位原图都包含窗台花瓶与粉花，与仅修04-B并恢复空木面的指令矛盾；04-B暂停待Chat澄清。其余五目标的技术路径、参考职责、保护区、依赖及计次建议已记录。
 - 本轮只做技术复核及文字状态更新，未生成/编辑图片或上传媒体；等待Chat审阅和用户确认具体制作方案与授权。
+
+
+## 2026-12-27 revision-002 v002制作方案及授权确认
+
+- Chat审阅[technical-feedback_v006.md](production/technical-feedback_v006.md)，远端04-A无花瓶、04-B有、05-A无，与v006本地04-A有花瓶的视觉记录存在差异。最终艺术基准为三张对应窗台无花瓶；核实本地真实源、映射及具体证据后，仅当04-A确有花瓶才局部移除，04-B按无花瓶基准修订；05-A不改，映射或源不明时暂停该分支。02-A严格Hammy坐姿眼点POV全画面重构，历史3次保留、最多再2次；其它女孩道具及状态锁保持。
+- 用户明确回复「确认」，批准[revision-002_v002.md](revisions/revision-002_v002.md)中6个必要目标及04-A条件性目标、Codex内置Image 2实际制作和必要技术通过新整幅预览共享、历史3＋2、不修改无关画面及历史、高清留本地、不生成视频、不强制对齐本地分支。未制图、未上传媒体，节点③待确认。06-A计次须核查实质策略切换。按独立分支依赖锁完成后交新版技术反馈与审片资料，Chat实际验收、用户最终采用。
