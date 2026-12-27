@@ -2,11 +2,18 @@
 
 - 项目编号：2026-12-25_奇怪的人类-吃蛋糕篇-重制版
 - 文件路径：episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md
-- 最近更新时间：2026-12-27（节点③已确认、阶段06艺术初稿获确认）
-- 更新方：Chat（节点③采用及阶段06初稿交接；历史记录保留）
+- 最近更新时间：2026-12-27（节点④已确认；本地最终交付待整理）
+- 更新方：Chat（阶段06正式Prompt修订及节点④确认，历史保留）
 - 依据：创作包v002、阶段03/04技术反馈、艺术修改指令001 v002、技术反馈v004/v005；专项审片包v003；本轮依据系统B v1.0.59、协议v1.21、hammy-video-preproduction Skill及reference-selection-and-keyframes Reference。
 
 ## 当前正式入口（以此节和state.md现行状态为准）
+
+- 节点③、④均已确认；阶段06独立复核见[technical-feedback_v009.md](production/technical-feedback_v009.md)，节点④正式采用[video-prompts_v002.md](creative/video-prompts_v002.md)。仅细化004实际触屏动作，其他七镜执行正文不改；v001历史保留。
+- [state.md](state.md)记录用户确认④、9张采用帧（源及SHA）、8镜11职责及具体本地最终交付授权。
+- 40.5秒、9:16、8镜/9独立帧、007双复用不变。Codex按4.8/4.9核验原图重算哈希、8镜PNG/TXT及六部分README、独立共享导演说明书；本地最终包待完成，高清和完整目录保持本地，不生成媒体。真实视频与节点⑤尚未发生。
+- 当前批准创作、修订：[creative-package_v002.md](creative/creative-package_v002.md)、[revision-002_v002.md](revisions/revision-002_v002.md)。采用预览及镜头映射以最新专项审片包v005和shots-index为准。
+
+## 历史正式入口（阶段06初稿交接，供追溯）
 
 - 阶段06 · 视频Prompt设计：节点③用户2026-12-27明确确认采用九张关键帧；Chat完成艺术验收，Codex完成原图技术复核与001审片映射纠正。
 - 最新视频Prompt艺术稿：[video-prompts_v001.md](creative/video-prompts_v001.md)（用户确认初稿，待Codex独立技术复核及节点④，不是最终采用）。
