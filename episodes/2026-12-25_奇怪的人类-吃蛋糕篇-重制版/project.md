@@ -123,3 +123,5 @@
 
 
 阶段06节点④交付入口：[video-prompts_v002.md](creative/video-prompts_v002.md)、[director-guide_v001.md](creative/director-guide_v001.md)；本地最终交付v001部分受阻（04-A源哈希冲突），详见state.md。
+
+阶段06 04-A哈希核验证据见[technical-feedback_v010.md](production/technical-feedback_v010.md)。历史SHA漏写一位已查明，仍待Chat核准后更新正式元数据与本地交付。
