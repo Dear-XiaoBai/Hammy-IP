@@ -122,3 +122,14 @@ Chat已实际逐张复看9张整幅JPEG预览；用户确认艺术修订方向�
 - 新累计次数：01-A 1（本轮0）；02-A 3；03-A 4；04-A 2；04-B 2；05-A 2；06-A 3；06-B 2；08-A 2。03-A拒收稿及06-A被替换候选仍留本地，未上传。
 - 新共享JPEG路径：shot-002/shot-002_first_v002.jpg、shot-003/shot-003_first_v002.jpg、shot-004/shot-004_first_v002.jpg、shot-004/shot-004_tail_v002.jpg、shot-005/shot-005_first_v002.jpg、shot-006/shot-006_first_v002.jpg、shot-006/shot-006_tail_v002.jpg、shot-008/shot-008_first_v002.jpg。001继续使用既有v001预览。全幅长边1440px、JPEG质量95；无裁切或修饰。
 - 九个职责均技术通过；Chat艺术验收、用户节点③采用及视频动作/声画验证待后续。没有改变40.5秒、8镜、9独立图和007双复用。
+
+
+
+## 2026-12-27 revision-002 v002 执行版本
+
+- 最新依据：EP02 revision-002_v002.md、technical-feedback_v007.md；System B v1.0.60/协议v1.22第4.15节。局部范围与艺术方向不变。
+- 当前候选版本：01-A、02-A、04-B、06-A/B、08-A为新v003；04-A条件未触发保留v002；03-A/05-A保留v002；001继续v001。007首帧复用06-B v003，尾帧复用08-A v003，无独立图。
+- 新共享预览：shot-001/shot-001_first_v003.jpg；shot-002/shot-002_first_v003.jpg；shot-004/shot-004_tail_v003.jpg；shot-006/shot-006_first_v003.jpg；shot-006/shot-006_tail_v003.jpg；shot-008/shot-008_first_v003.jpg。001既有v001、003/04-A/05-A既有v002预览复用，不重传。全幅、长边1440、质量95。
+- 花瓶证据：本地04-A PNG和远端共享04-A JPG均无花瓶；04-B两端均有，05-A两端均无；仅04-B本轮移除。v006的04-A本地视觉描述已在v007纠正。
+- 次数：01-A2、02-A4、04-A2（本轮条件0）、04-B3、06-A4、06-B4（本轮超时失败1+通过1）、08-A3；03-A4、05-A2未动；007独立图0。所有历史累计保留。
+- 状态：Codex技术复验完成，Chat艺术验收和用户节点③待确认；未生成视频或验证动态/声音。细节见review-package_v004.md和technical-feedback_v007.md。
