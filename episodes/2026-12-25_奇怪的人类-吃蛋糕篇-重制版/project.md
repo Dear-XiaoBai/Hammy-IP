@@ -120,3 +120,6 @@
 
 ## 阶段06技术复核记录
 当前视频艺术稿为creative/video-prompts_v001.md，技术复核见production/technical-feedback_v009.md。节点③已确认采用，节点④待确认；无视频生成或最终交付打包。
+
+
+阶段06节点④交付入口：[video-prompts_v002.md](creative/video-prompts_v002.md)、[director-guide_v001.md](creative/director-guide_v001.md)；本地最终交付v001部分受阻（04-A源哈希冲突），详见state.md。
