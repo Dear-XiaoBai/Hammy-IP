@@ -2,11 +2,40 @@
 
 - 项目编号：2026-12-25_奇怪的人类-吃蛋糕篇-重制版
 - 文件路径：review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/shots-index.md
-- 最近更新时间：2026-12-26（revision-001 v002修订技术通过，待Chat艺术验收）
-- 更新方：Codex阶段05技术执行与审片交接；保留Chat与历史记录
+- 最近更新时间：2026-12-27（节点③已确认、阶段06艺术初稿获确认）
+- 更新方：Chat（节点③采用及阶段06初稿交接；历史记录保留）
 - 依据：project.md、state.md、creative-package_v002.md、revision-001_v002.md、technical-feedback_v005.md、review-package_v003.md；系统B v1.0.59、协作协议v1.21第4.12/4.13节。
 
-## 范围和依据
+## 现行正式采用索引（2026-12-27节点③已确认）
+
+用户明确确认九张图最终采用，Chat艺术验收通过，Codex技术验收及001映射纠正完成。以下路径和哈希为v005/v007/v008已有技术记录，阶段06由Codex核对实际本地原件。本地高清不上传，现有整幅预览不重传。下面历史索引的「未采用」「待确认」「001沿用v001」等旧状态不再有效。
+
+| 独立帧 | 正式采用的本地生产PNG（相对单集根目录） | SHA-256（Codex记录，待本地复核） | 共享整幅预览（相对专项审片包） | 历史累计 |
+|---|---|---|---|---:|
+| 01-A | `production/keyframes/v003/shot-001_first_v003.png` | `f21d09ec2ba02c80e5b4a97576066da856319ec7616ab504f3bbd416ab834d4a` | `shot-001/shot-001_first_v003.jpg` | 2 |
+| 02-A | `production/keyframes/v003/shot-002_first_v003.png` | `eb7a5cbb102ac4e2cd61b8ceb62de6aa7e57390454082a2fee258c4219bd789e` | `shot-002/shot-002_first_v003.jpg` | 4 |
+| 03-A | `production/keyframes/v002/shot-003_first_v002.png` | `7a198520a223a59e4e6be1b55ba082bd57cce9b1ca60f83a0f2bf867c042f101` | `shot-003/shot-003_first_v002.jpg` | 4 |
+| 04-A | `production/keyframes/v002/shot-004_first_v002.png` | `34d07536468c0e77bf963cd7f61e4ab92fab42192a92585f53dd0eca39a09e6` | `shot-004/shot-004_first_v002.jpg` | 2 |
+| 04-B | `production/keyframes/v003/shot-004_tail_v003.png` | `ef1952716aa12c49fd0bdcc334aa917e20dba830e14f5d8b28119542b094a165` | `shot-004/shot-004_tail_v003.jpg` | 3 |
+| 05-A | `production/keyframes/v002/shot-005_first_v002.png` | `d2a8319566ab1a6728a37fe1a5af7017caf49d5087409e011c80222c40657abb` | `shot-005/shot-005_first_v002.jpg` | 2 |
+| 06-A | `production/keyframes/v003/shot-006_first_v003.png` | `e51d2be846900217c10a7b3a3603830a2e23c897c9c7a8bbe7325602bdeb5b38` | `shot-006/shot-006_first_v003.jpg` | 4 |
+| 06-B | `production/keyframes/v003/shot-006_tail_v003.png` | `bbb7ab240e957b6df39282602e51aff19cc15744f210efb190b5961b3289ce32` | `shot-006/shot-006_tail_v003.jpg` | 4 |
+| 08-A | `production/keyframes/v003/shot-008_first_v003.png` | `e00657324b18b1339d4014b8518f28c86d537b6dd913cc64d01ff9c61ab6dadd` | `shot-008/shot-008_first_v003.jpg` | 3 |
+
+| 镜头 | 首帧 | 尾帧 |
+|---|---|---|
+| 001 | 01-A v003 | 无 |
+| 002 | 02-A v003 | 无 |
+| 003 | 03-A v002 | 无 |
+| 004 | 04-A v002 | 04-B v003 |
+| 005 | 05-A v002 | 无 |
+| 006 | 06-A v003 | 06-B v003 |
+| 007 | 06-B v003（同源复用） | 08-A v003（同源复用） |
+| 008 | 08-A v003 | 无 |
+
+现行审片包[review-package_v005.md](review-package_v005.md)，视频艺术稿[video-prompts_v001.md](../../episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/creative/video-prompts_v001.md)；40.5秒/8镜/9独立图/11职责，节点④待技术复核及用户确认，历史计次未重置。
+
+## 历史范围和依据（阶段05旧索引）
 - 正式项目：../../episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md；状态：../../episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/state.md
 - 批准分镜与艺术Prompt：../../episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/creative/creative-package_v002.md
 - 审片包：review-package_v003.md；9个关键帧职责（含007双复用）；8张新JPEG整幅预览仅在用户授权范围内共享。

@@ -2,11 +2,17 @@
 
 - 项目编号：2026-12-25_奇怪的人类-吃蛋糕篇-重制版
 - 文件路径：review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md
-- 最近更新时间：2026-12-26 Asia/Shanghai（revision-001 v002技术通过候选）
-- 更新方：Codex阶段05修订技术交接；后续由当前交接方按协议更新
+- 最近更新时间：2026-12-27（节点③已确认、阶段06艺术初稿获确认）
+- 更新方：Chat（节点③采用及阶段06初稿交接；历史记录保留）
 - 依据：EP02 project.md/state.md；creative-package_v002.md、revision-001_v002.md、technical-feedback_v005.md；system-b-decisions.md v1.0.59、协议v1.21第4.12/4.13节及review-package模板。
 
-## 正式项目关联
+## 当前正式采用（节点③）
+
+- 2026-12-27用户确认采用九张实际关键帧。现行审片包：[review-package_v005.md](review-package_v005.md)；现行逐镜采用：[shots-index.md](shots-index.md)；001必须使用v003原图对应的v003预览，旧v001只保留历史。
+- 阶段06 [视频Prompt艺术稿v001](../../episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/creative/video-prompts_v001.md)待Codex技术复核。节点④未确认，未生成视频、未新增共享媒体。本地导演审片目录production/关键帧审片_v003/经v008纠正，无需新制图。
+- 下方历史映射与授权记录仅供追溯，以本节及现行索引为准。
+
+## 历史正式项目关联（阶段05）
 - 正式项目入口：../../episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md
 - 共享状态：../../episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/state.md
 - 批准创作、分镜及艺术Prompt：../../episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/creative/creative-package_v002.md

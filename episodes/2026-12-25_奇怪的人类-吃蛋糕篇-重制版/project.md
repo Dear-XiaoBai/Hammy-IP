@@ -2,11 +2,19 @@
 
 - 项目编号：2026-12-25_奇怪的人类-吃蛋糕篇-重制版
 - 文件路径：episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md
-- 最近更新时间：2026-12-27（Asia/Shanghai；revision-002 v002制作授权确认）
-- 更新方：Chat（阶段05第二轮制作方案及授权确认；保留历史）
+- 最近更新时间：2026-12-27（节点③已确认、阶段06艺术初稿获确认）
+- 更新方：Chat（节点③采用及阶段06初稿交接；历史记录保留）
 - 依据：创作包v002、阶段03/04技术反馈、艺术修改指令001 v002、技术反馈v004/v005；专项审片包v003；本轮依据系统B v1.0.59、协议v1.21、hammy-video-preproduction Skill及reference-selection-and-keyframes Reference。
 
-## 项目身份
+## 当前正式入口（以此节和state.md现行状态为准）
+
+- 阶段06 · 视频Prompt设计：节点③用户2026-12-27明确确认采用九张关键帧；Chat完成艺术验收，Codex完成原图技术复核与001审片映射纠正。
+- 最新视频Prompt艺术稿：[video-prompts_v001.md](creative/video-prompts_v001.md)（用户确认初稿，待Codex独立技术复核及节点④，不是最终采用）。
+- 当前批准故事/修订：[creative-package_v002.md](creative/creative-package_v002.md)、[revision-002_v002.md](revisions/revision-002_v002.md)。
+- 最新审片：[review-package_v005.md](../../review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/review-package_v005.md)、[shots-index.md](../../review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/shots-index.md)；技术依据[v005](production/technical-feedback_v005.md)、[v007](production/technical-feedback_v007.md)、[v008](production/technical-feedback_v008.md)。
+- 8镜、9独立图、11职责、40.5秒，007复用06-B及08-A，女孩同框动作纳入独立正文。最新实际源路径与SHA见视频艺术稿及镜头索引。后续由Codex只读技术复核，不生成或上传媒体；节点④/⑤待确认。
+
+## 项目身份（下方历史入口保留）
 
 - 项目名称：EP02《奇怪的人类：吃蛋糕篇》重制版
 - 立项日期：2026-12-25。
@@ -17,7 +25,7 @@
 - 主题、表达目标：温柔、好奇地观察人类拍照习惯；Hammy在甜品店模仿女孩拍照，最终被蛋糕吸引并享用，产生天真疑惑。40.5秒、9:16、八镜九张独立关键帧方案获确认；不是实际关键帧采用。独立重制项目，原EP01不变。
 - 项目目录：episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/；关联审片目录：review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/。
 
-## 正式资料入口
+## 历史资料入口（阶段05，请以上方当前入口为准）
 
 - 共享状态：[state.md](state.md)
 - 故事、分镜、艺术图片Prompt、声音及逐镜关键帧配置：[creative/creative-package_v002.md](creative/creative-package_v002.md)（现行已批准；[v001历史](creative/creative-package_v001.md)保留）
