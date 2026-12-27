@@ -2,11 +2,17 @@
 
 - 项目编号：2026-12-25_奇怪的人类-吃蛋糕篇-重制版
 - 文件路径：episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md
-- 最近更新时间：2026-12-27（节点④已确认；本地最终交付待整理）
-- 更新方：Chat（阶段06正式Prompt修订及节点④确认，历史保留）
+- 最近更新时间：2026-12-27（04-A来源元数据纠错，待完整交付）
+- 更新方：Chat（依据v010核准来源记录，历史保留）
 - 依据：创作包v002、阶段03/04技术反馈、艺术修改指令001 v002、技术反馈v004/v005；专项审片包v003；本轮依据系统B v1.0.59、协议v1.21、hammy-video-preproduction Skill及reference-selection-and-keyframes Reference。
 
 ## 当前正式入口（以此节和state.md现行状态为准）
+
+- 节点③/④继续有效，正式艺术内容保持v002，当前打包依据为[video-prompts_v003.md](creative/video-prompts_v003.md)（仅纠正04-A SHA-256，无执行正文变更）。
+- 依据[technical-feedback_v010.md](production/technical-feedback_v010.md)确认生产原图与v002/v003审片副本三者逐字节一致；历史哈希漏第24位`3`，采用图不变。Chat核准纠错；现行[状态](state.md)与[镜头索引](../../review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/shots-index.md)已同步。
+- 旧本地最终交付v001仍不完整，旧[director-guide_v001.md](creative/director-guide_v001.md)保留。Codex在既有节点④授权内补全新独立递增本地目录，核验后更新独立共享导演说明书及状态。不改Prompt、图片、声音、40.5秒/8镜/9独立图/11职责、007双复用；不扩大共享、不生成视频。实际完整交付待确认，节点⑤未确认。
+
+## 历史正式入口（节点④原始交付记录）
 
 - 节点③、④均已确认；阶段06独立复核见[technical-feedback_v009.md](production/technical-feedback_v009.md)，节点④正式采用[video-prompts_v002.md](creative/video-prompts_v002.md)。仅细化004实际触屏动作，其他七镜执行正文不改；v001历史保留。
 - [state.md](state.md)记录用户确认④、9张采用帧（源及SHA）、8镜11职责及具体本地最终交付授权。
