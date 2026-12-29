@@ -1,5 +1,33 @@
 # EP02《奇怪的人类：吃蛋糕篇》重制版 · 镜头与图片索引
 
+## 新版阶段04技术交付（2026-12-29，v004方案）
+
+新版镜头009–017按[创作包v004](../../episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/creative/creative-package_v004.md)制作；交付入口为[审片包v007](review-package_v007.md)，技术记录为[反馈v012](../../episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/production/technical-feedback_v012.md)。本节是新版候选技术状态，不改变下方旧版001–008已采用记录。
+
+| 新版独立帧 | 目标 | 生产PNG（单集根目录相对路径） | SHA-256 | 当前共享预览 | 状态/尝试 |
+|---|---|---|---|---|---|
+| N-A | 009尾帧 | `production/keyframes/v004/shot-009_tail_v001.png` | `561eef1bc3120a99f81819da0f4c74132e29f06f6a0d6c6fae8b1b0d5237d8ff` | `shot-009/shot-009_tail_v001.jpg` | 技术通过，1次 |
+| N-B | 010尾帧 | `production/keyframes/v004/shot-010_tail_v001.png` | `2ece58da9eac9f54bec312954b2ff1f859763bdb6ed19780f3fef3350a051054` | `shot-010/shot-010_tail_v001.jpg` | 技术通过，1次 |
+| N-C1 | 011尾帧/012首帧 | `production/keyframes/v004/shot-011_tail_v001.png` | `fcb6d819ee300c227ef2d505de4d8c1f225ce060a95f6c4490d07a1f02b96ac9` | `shot-011/shot-011_tail_v001.jpg` | 技术通过，第2次；第1次拒收仅本地 |
+| N-C2 | 012尾帧/013首帧 | `production/keyframes/v004/shot-012_tail_v001.png` | `b80e1a823d2cf24e59e6ede2913d55d9b5d3c3fad800838cf8b57f98879985fa` | `shot-012/shot-012_tail_v001.jpg` | 技术通过，1次 |
+| N-C3 | 013尾帧 | `production/keyframes/v004/shot-013_tail_v001.png` | `811c5ad83145571f20a1f5fbe46ccff45a57c57ee4de96b96d3a6d619bb843c2` | `shot-013/shot-013_tail_v001.jpg` | 技术通过，1次 |
+| N-D2 | 015尾帧/016首帧 | — | — | — | 0次；06-B/08-A装饰连续性冲突，停止 |
+| N-D4 | 017尾帧 | `production/keyframes/v004/shot-017_tail_v001.png` | `2485e742bfd5a892db94f6f1c25fc1e65b8e65f2089d069bba187bb95f34a219` | `shot-017/shot-017_tail_v001.jpg` | 技术通过，1次 |
+
+| 新版镜头 | 首帧 | 尾帧 |
+|---|---|---|
+| 009 | 01-A旧图复用 | N-A |
+| 010 | 02-A旧图复用 | N-B |
+| 011 | 03-A旧图复用 | N-C1 |
+| 012 | N-C1同源复用 | N-C2 |
+| 013 | N-C2同源复用 | N-C3 |
+| 014 | 06-A旧图复用 | 06-B旧图复用 |
+| 015 | 06-B旧图复用 | N-D2暂停/缺项 |
+| 016 | N-D2暂停/缺项 | 08-A旧图复用 |
+| 017 | 08-A旧图复用 | N-D4 |
+
+新版静帧技术通过不代表Chat艺术验收、用户节点③采用或动态验证。下方旧版采用记录和历史计次保持原样。
+
 - 项目编号：2026-12-25_奇怪的人类-吃蛋糕篇-重制版
 - 文件路径：review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/shots-index.md
 - 最近更新时间：2026-12-29（正式采用预览完整性修复）

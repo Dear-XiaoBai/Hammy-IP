@@ -1,9 +1,15 @@
 # EP02《奇怪的人类：吃蛋糕篇》重制版 · 专项审片入口
 
+## 当前审片入口（2026-12-29 · 新版阶段04部分通过）
+
+- 新版审片包：[review-package_v007.md](review-package_v007.md)；逐镜映射：[shots-index.md](shots-index.md)；独立技术依据：[technical-feedback_v012.md](../../episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/production/technical-feedback_v012.md)。
+- 六张新版关键帧静态技术通过，必要整幅JPEG已按授权共享。N-D2因06-B/08-A蛋糕装饰连续性冲突而停止，N-D3依赖链暂停；缺项在审片包内明确标记。新版艺术验收/节点③采用待Chat及用户后续处理。
+- 旧版已采用帧、旧预览和历史记录保持原样。高清PNG、拒收候选及本地导演审片目录不在共享范围。
+
 - 项目编号：2026-12-25_奇怪的人类-吃蛋糕篇-重制版
 - 文件路径：review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md
-- 最近更新时间：2026-12-27（节点③已确认、阶段06艺术初稿获确认）
-- 更新方：Chat（节点③采用及阶段06初稿交接；历史记录保留）
+- 最近更新时间：2026-12-29（新版阶段04部分通过；旧版采用状态保持）
+- 更新方：Codex（新版审片交接；旧版记录保留）
 - 依据：EP02 project.md/state.md；creative-package_v002.md、revision-001_v002.md、technical-feedback_v005.md；system-b-decisions.md v1.0.59、协议v1.21第4.12/4.13节及review-package模板。
 
 ## 当前正式采用（节点③）
