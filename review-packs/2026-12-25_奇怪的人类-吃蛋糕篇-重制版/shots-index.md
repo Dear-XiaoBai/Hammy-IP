@@ -2,25 +2,25 @@
 
 - 项目编号：2026-12-25_奇怪的人类-吃蛋糕篇-重制版
 - 文件路径：review-packs/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/shots-index.md
-- 最近更新时间：2026-12-27（04-A来源元数据纠错，待完整交付）
+- 最近更新时间：2026-12-29（正式采用预览完整性修复）
 - 更新方：Chat（依据v010核准来源记录，历史保留）
 - 依据：project.md、state.md、creative-package_v002.md、revision-001_v002.md、technical-feedback_v005.md、review-package_v003.md；系统B v1.0.59、协作协议v1.21第4.12/4.13节。
 
 ## 现行正式采用索引（2026-12-27节点③已确认）
 
-用户明确确认九张图最终采用，Chat艺术验收通过，Codex技术验收及001映射纠正完成。以下路径和哈希依据v005/v007/v008/v010技术核验，04-A按v010修正历史63位漏字（第24位`3`）。原图、v002及v003审片副本逐字节一致，采用图及预览不变；旧哈希保留于历史反馈及Prompt v002。本地高清不上传，现有整幅预览不重传。下面历史索引的「未采用」「待确认」「001沿用v001」等旧状态不再有效。
+用户明确确认九张图最终采用，Chat艺术验收通过，Codex技术验收及001映射纠正完成。以下路径和哈希依据v005/v007/v008/v010技术核验，04-A按v010修正历史63位漏字（第24位`3`）。原图与采用PNG哈希不变；6张损坏JPEG以递增v004标准预览替代当前索引指向，旧预览保留；3张可解码预览不变。本地高清不上传；替换预览仅为整幅标准JPEG且保留旧文件。下面历史索引的「未采用」「待确认」「001沿用v001」等旧状态不再有效。
 
 | 独立帧 | 正式采用的本地生产PNG（相对单集根目录） | SHA-256（Codex实测记录，最终副本待核） | 共享整幅预览（相对专项审片包） | 历史累计 |
 |---|---|---|---|---:|
-| 01-A | `production/keyframes/v003/shot-001_first_v003.png` | `f21d09ec2ba02c80e5b4a97576066da856319ec7616ab504f3bbd416ab834d4a` | `shot-001/shot-001_first_v003.jpg` | 2 |
-| 02-A | `production/keyframes/v003/shot-002_first_v003.png` | `eb7a5cbb102ac4e2cd61b8ceb62de6aa7e57390454082a2fee258c4219bd789e` | `shot-002/shot-002_first_v003.jpg` | 4 |
+| 01-A | `production/keyframes/v003/shot-001_first_v003.png` | `f21d09ec2ba02c80e5b4a97576066da856319ec7616ab504f3bbd416ab834d4a` | `shot-001/shot-001_first_v004.jpg` | 2 |
+| 02-A | `production/keyframes/v003/shot-002_first_v003.png` | `eb7a5cbb102ac4e2cd61b8ceb62de6aa7e57390454082a2fee258c4219bd789e` | `shot-002/shot-002_first_v004.jpg` | 4 |
 | 03-A | `production/keyframes/v002/shot-003_first_v002.png` | `7a198520a223a59e4e6be1b55ba082bd57cce9b1ca60f83a0f2bf867c042f101` | `shot-003/shot-003_first_v002.jpg` | 4 |
 | 04-A | `production/keyframes/v002/shot-004_first_v002.png` | `34d07536468c0e77bf963cd37f61e4ab92fab42192a92585f53dd0eca39a09e6` | `shot-004/shot-004_first_v002.jpg` | 2 |
-| 04-B | `production/keyframes/v003/shot-004_tail_v003.png` | `ef1952716aa12c49fd0bdcc334aa917e20dba830e14f5d8b28119542b094a165` | `shot-004/shot-004_tail_v003.jpg` | 3 |
+| 04-B | `production/keyframes/v003/shot-004_tail_v003.png` | `ef1952716aa12c49fd0bdcc334aa917e20dba830e14f5d8b28119542b094a165` | `shot-004/shot-004_tail_v004.jpg` | 3 |
 | 05-A | `production/keyframes/v002/shot-005_first_v002.png` | `d2a8319566ab1a6728a37fe1a5af7017caf49d5087409e011c80222c40657abb` | `shot-005/shot-005_first_v002.jpg` | 2 |
-| 06-A | `production/keyframes/v003/shot-006_first_v003.png` | `e51d2be846900217c10a7b3a3603830a2e23c897c9c7a8bbe7325602bdeb5b38` | `shot-006/shot-006_first_v003.jpg` | 4 |
-| 06-B | `production/keyframes/v003/shot-006_tail_v003.png` | `bbb7ab240e957b6df39282602e51aff19cc15744f210efb190b5961b3289ce32` | `shot-006/shot-006_tail_v003.jpg` | 4 |
-| 08-A | `production/keyframes/v003/shot-008_first_v003.png` | `e00657324b18b1339d4014b8518f28c86d537b6dd913cc64d01ff9c61ab6dadd` | `shot-008/shot-008_first_v003.jpg` | 3 |
+| 06-A | `production/keyframes/v003/shot-006_first_v003.png` | `e51d2be846900217c10a7b3a3603830a2e23c897c9c7a8bbe7325602bdeb5b38` | `shot-006/shot-006_first_v004.jpg` | 4 |
+| 06-B | `production/keyframes/v003/shot-006_tail_v003.png` | `bbb7ab240e957b6df39282602e51aff19cc15744f210efb190b5961b3289ce32` | `shot-006/shot-006_tail_v004.jpg` | 4 |
+| 08-A | `production/keyframes/v003/shot-008_first_v003.png` | `e00657324b18b1339d4014b8518f28c86d537b6dd913cc64d01ff9c61ab6dadd` | `shot-008/shot-008_first_v004.jpg` | 3 |
 
 | 镜头 | 首帧 | 尾帧 |
 |---|---|---|
@@ -33,7 +33,7 @@
 | 007 | 06-B v003（同源复用） | 08-A v003（同源复用） |
 | 008 | 08-A v003 | 无 |
 
-现行审片包[review-package_v005.md](review-package_v005.md)，正式交付依据[video-prompts_v003.md](../../episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/creative/video-prompts_v003.md)（仅04-A哈希元数据纠错，v002确认的八条执行正文原样继承）；40.5秒/8镜/9独立图/11职责，节点④已确认，最终交付待Codex全包核验，历史计次未重置。
+现行审片包[review-package_v006.md](review-package_v006.md)，正式交付依据[video-prompts_v003.md](../../episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/creative/video-prompts_v003.md)（仅04-A哈希元数据纠错，v002确认的八条执行正文原样继承）；40.5秒/8镜/9独立图/11职责，节点④已确认，最终交付待Codex全包核验，历史计次未重置。
 
 ## 历史范围和依据（阶段05旧索引）
 - 正式项目：../../episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/project.md；状态：../../episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/state.md
