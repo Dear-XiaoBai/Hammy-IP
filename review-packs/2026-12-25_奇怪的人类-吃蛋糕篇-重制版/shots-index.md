@@ -1,6 +1,18 @@
 # EP02《奇怪的人类：吃蛋糕篇》重制版 · 镜头与图片索引
 
-## v006 · 2026-12-30 修订003 v002已确认（待制作/未采用）
+## 当前状态（2026-12-30 · v009技术通过候选）
+
+依据[审片包v009](review-package_v009.md)、[v017技术反馈](../../episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/production/technical-feedback_v017.md)、[修订003 v002](../../episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/revisions/revision-003_v002.md)及[状态](../../episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/state.md)。A0/A1连续性修订通过；C2第4次通过、C3依赖解锁后第2次通过。静态候选待Chat审阅/用户节点③采用。C0/C1/B0/B1不改，C1同源供020尾/021首，C2同源供021尾/022首。
+
+| 新帧职责 | v006高清PNG | SHA-256 | 共享预览 |
+|---|---|---|---|
+| A0 / 018首 | production/keyframes/v006/shot-018_first_v002.png | 7CC895DCD20FD44C7A431BE3BB1076406F6944AE0999BD1690D6DFDBE6511DF2 | shot-018/shot-018_first_v002.jpg |
+| A1 / 018尾 | production/keyframes/v006/shot-018_tail_v002.png | DDCA4D097F120850F269FB5652BAACACA0BEC3BECC707E46087021405248E851 | shot-018/shot-018_tail_v002.jpg |
+| C2 / 021尾=022首 | production/keyframes/v006/shot-021_tail_v001.png | 329C9AA2EDA0F8C17D6088D94BA380500E3E4A4117697277E8E0981FB383EC49 | shot-021/shot-021_tail_v001.jpg |
+| C3 / 022尾 | production/keyframes/v006/shot-022_tail_v001.png | 230C0CDE5C608C0F7C27639C9F52D1A7AC7CBFDA1BC281979D7439E824E81C97 | shot-022/shot-022_tail_v001.jpg |
+
+四张新预览均810×1440、JPEG质量95；C1及其他既有通过预览按v008沿用，不重复上传。
+## 历史授权记录（2026-12-30 · 修订003 v002制作前）
 
 [修订003 v002](../../episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/revisions/revision-003_v002.md)、[状态](../../episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/state.md)。A0/A1（018首尾）在现有v005源上局部修餐叉真实位置、朝向、形态，C0/C1固定基准不编辑，B0/B1不编辑。A0累计3、A1累计2，依3＋2原限制；原v008源/哈希及预览保留。A/C连续性通过再按v001新举叉策略进行C2第4/5次，C3依赖；C1仍020尾=021首、C2仍021尾=022首。未产生新图、新SHA或采用；旧记录如下。
 
