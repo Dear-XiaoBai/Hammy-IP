@@ -24,7 +24,7 @@
 ## 四、逐镜剧情设计
 
 <table>
-<colgroup><col width="10%"><col width="9%"><col width="8%"><col width="42%"><col width="12%"><col width="10%"><col width="9%"></colgroup>
+<colgroup><col width="100"><col width="110"><col width="85"><col width="510"><col width="160"><col width="120"><col width="120"></colgroup>
 <thead><tr><th>镜头（片段／叙事镜头）</th><th>成片时间轴</th><th>单镜时长</th><th>剧情与表演</th><th>人物声音（后期）</th><th>环境音（后期）</th><th>剧情音效（后期）</th></tr></thead>
 <tbody>
 <tr>
