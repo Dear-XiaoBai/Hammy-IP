@@ -1,5 +1,36 @@
 # EP02《奇怪的人类：吃蛋糕篇》重制版 · 镜头与图片索引
 
+## 当前正式采用（2026-12-31 · 修订004 v002节点③）
+
+用户在Chat整组艺术审阅后明确回复「我看过了，都可以，通过」。本地导演审片v009按01–07排列，原八张与新增N-Ca/N-Cb正式采用；依据[状态](../../episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/state.md)、[审片包v010](review-package_v010.md)、[技术反馈v022](../../episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/production/technical-feedback_v022.md)。本节为当前唯一生效的七段职责映射，旧五段及下方候选状态仅为历史，所有原PNG/哈希、计次及预览不变。
+
+| 剧情顺序 | 内部片段 | 首帧 | 尾帧 | 成片时间 |
+|---|---|---|---|---|
+| 01 发现 | 018 | A0 | A1 | 0–5 |
+| 02 观察女孩 | 019 | B0 | B1 | 5–11 |
+| 03 疑惑并举起手机 | 023 | C0 | N-Ca | 11–20 |
+| 04 拍照并回望蛋糕 | 024 | N-Ca | C1 | 20–25 |
+| 05 闻香放手机与拿叉 | 025 | C1 | C2 | 25–35 |
+| 06 取食咀嚼满足 | 026 | C2 | N-Cb | 35–41 |
+| 07 转望女孩再次疑惑 | 027 | N-Cb | C3 | 41–48 |
+
+以下生产源与唯一整幅预览均沿用既有记录，哈希以v022及原记录为准（不重复共享）：
+
+| 帧 | 本地生产 PNG（单集目录相对路径） | 整幅预览 |
+|---|---|---|
+| A0 | production/keyframes/v006/shot-018_first_v002.png | [预览](shot-018/shot-018_first_v002.jpg) |
+| A1 | production/keyframes/v006/shot-018_tail_v002.png | [预览](shot-018/shot-018_tail_v002.jpg) |
+| B0 | production/keyframes/v005/shot-019_first_v001.png | [预览](shot-019/shot-019_first_v001.jpg) |
+| B1 | production/keyframes/v005/shot-019_tail_v001.png | [预览](shot-019/shot-019_tail_v001.jpg) |
+| C0 | production/keyframes/v005/shot-020_first_v001.png | [预览](shot-020/shot-020_first_v001.jpg) |
+| N-Ca | production/keyframes/v007/shot-023_tail_v001.png | [预览](shot-023/shot-023_tail_v001.jpg) |
+| C1 | production/keyframes/v005/shot-020_tail_v001.png | [预览](shot-020/shot-020_tail_v001.jpg) |
+| C2 | production/keyframes/v006/shot-021_tail_v001.png | [预览](shot-021/shot-021_tail_v001.jpg) |
+| N-Cb | production/keyframes/v007/shot-026_tail_v001.png | [预览](shot-026/shot-026_tail_v001.jpg) |
+| C3 | production/keyframes/v006/shot-022_tail_v001.png | [预览](shot-022/shot-022_tail_v001.jpg) |
+
+共48秒、3叙事镜头、7生成段、10独立源、14首尾职责、4同源连接。当前采用仅静态，实际动作与接缝、口型、声画待后续验证；新版节点④待确认。
+
 ## 当前技术通过候选（2026-12-31 · revision-004 v002阶段04，待节点③）
 
 [授权与状态](../../episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/state.md)、[独立技术反馈v022](../../episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/production/technical-feedback_v022.md)、[审片包v010](review-package_v010.md)。本轮新增两张技术通过候选；旧八张正式采用关系沿用下方既有记录且未改。
