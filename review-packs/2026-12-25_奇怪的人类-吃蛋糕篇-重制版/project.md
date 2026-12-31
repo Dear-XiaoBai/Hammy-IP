@@ -1,5 +1,11 @@
 # EP02《奇怪的人类：吃蛋糕篇》重制版 · 专项审片入口
 
+## 当前审片交接（2026-12-31 · 阶段04 v010）
+
+- [审片包v010](review-package_v010.md)：仅新增 N-Ca 与 N-Cb 两张阶段04技术通过候选及标准整幅预览；原八张采用帧与旧版审片记录不变。
+- [镜头索引](shots-index.md)记录新增端点职责及候选状态；独立证据见[EP02 technical-feedback_v022.md](../../episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/production/technical-feedback_v022.md)，授权和整体状态见[EP02 state.md](../../episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/state.md)。
+- Chat 整组审片及用户节点③采用待处理。高清图、拒收候选和本地审片目录未共享；本轮无视频生成或最终打包。
+
 ## 当前审片状态（2026-12-30 · v009阶段04静态技术验收完成）
 
 - 最新资料：[审片包v009](review-package_v009.md)、[镜头索引](shots-index.md)、[v017技术反馈](../../episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/production/technical-feedback_v017.md)、[修订003 v002](../../episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/revisions/revision-003_v002.md)及[状态](../../episodes/2026-12-25_奇怪的人类-吃蛋糕篇-重制版/state.md)。
