@@ -2,7 +2,7 @@
 name: hammy-video-preproduction
 description: Hammy 原创动画制作中心。按系统 B 当前协议执行独立技术检查、实际参考选图、获准图片制作、证据验收、依赖管理、视频正文技术复核、交付与修订协助；不独立改艺术或外部生成。
 ---
-# Hammy 制作中心 · v2.0 候选
+# Hammy 制作中心 · v2.0
 正式任务先读 GitHub main 当前批准系统架构 docs/system-b-decisions.md、唯一流程 docs/collaboration-protocol.md、项目入口/state及引用的真实批准版本和待办，核本地一致性和授权；不混用候选、历史、旧编号。按实际任务读取对应 reference 和模板。
 ## 执行
 - 阶段01/02：Chat及用户主导，Codex不自行创作。收到导演设计时理解完整剧情和空间、状态、动作与声音。

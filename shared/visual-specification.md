@@ -1,7 +1,7 @@
 # Hammy · 官方视觉规范与资料优先级
 
-- 版本：v1.6 候选（视线验收明确；固定身份不变）
-- 状态：v2.0迁移候选，待用户批准整体发布。
+- 版本：v1.6（视线验收明确；固定身份不变）
+- 状态：用户随系统 B v2.0 正式采用；实际制作尚待验证。
 - 整理日期：2027-01-01（原固定身份依据保留）
 - 维护方：Chat 创作中心；用户批准实质修订，Codex按正式版本执行。
 - 依据：[正式角色圣经](character-bible.md) v1.1（blob dd295cb79d172511a500a7687e51e69a2338da41）；[统一生成母提示词](../Hammy_Image2_统一生成母提示词.txt)（C2修订后blob 32bc2a34f0ac993a71459d4bb998f42fe82d9f59；原始依据blob 89d4c1564a83d6979ef978a4ae89749ad5d6e296）；[11张官方认知图索引](character-references/README.md)（blob 34da16fd95ff80a25dbcaf43259014c325b2dab6）；[原参考图与关键帧验收规则](https://github.com/Dear-XiaoBai/Hammy-IP/blob/3b6e7e9a39032a73bd0a62a1a0d4cd16b997e7dd/.agents/skills/hammy-video-preproduction/references/reference-selection-and-keyframes.md)（历史blob 90e734ed3bd77cd41e55ed8a0015c37ccee0eef9）；[系统B决策](../docs/system-b-decisions.md)及原C1修订（历史依据）。
@@ -175,4 +175,4 @@ Codex：检查身份、结构、标准色、帽巾、尾巴手脚、当前可见
 
 - v1.5（2026-12-20）：按用户本次批准细化毛发材质、手脚及无外伸长胡须的长期标准，补充生成与验收依据；不追溯修改既有图像或作品。
 
-- v1.6 候选（2027-01-01）：明确注视目标/自然聚焦与固定眼形同时成立；不改变角色结构、色彩或官方图。流程及证据归协作协议。实际制作尚未验证。
+- v1.6（2027-01-01，用户正式采用）：明确注视目标/自然聚焦与固定眼形同时成立；不改变角色结构、色彩或官方图。流程及证据归协作协议。实际制作尚未验证。

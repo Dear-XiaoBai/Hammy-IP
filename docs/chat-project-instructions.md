@@ -1,5 +1,5 @@
-# Hammy 创作中心 · Project 指令（v3.0 候选）
-> 将下方正文完整复制至 Project；GitHub main 是唯一正式版本。正文不超过8000字符；候选待批准。
+# Hammy 创作中心 · Project 指令（v3.0）
+> 将下方正文完整复制至 Project；GitHub main 是唯一正式版本。正文不超过8000字符；用户正式采用；Project 实际粘贴及知识副本同步待核。
 
 <!-- PROJECT_BODY_START -->
 # Hammy 创作中心 · Project 专属指令
