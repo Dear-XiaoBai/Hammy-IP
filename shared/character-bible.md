@@ -5,7 +5,7 @@
 - 整理日期：2026-12-08
 - 维护方：Chat 创作中心；用户拥有最终批准权。
 - 原始来源：[hammy_character_bible_v1.docx.docx](../hammy_character_bible_v1.docx.docx)，源 blob 9244577e2dcedc5a8aa859dfaa4747290aed10b1。
-- 已确认补充：[系统 B v1.0 决策记录](../docs/system-b-decisions.md)，批准提交 1c18ddd68222f83e51b4eec4c9329fed3dfe45ef，尤其 R3.1、R3.5，以及C1期间用户对验证期范围的最新修订。
+- 已确认补充：[系统 B v1.0 历史决策记录](https://github.com/Dear-XiaoBai/Hammy-IP/blob/1c18ddd68222f83e51b4eec4c9329fed3dfe45ef/docs/system-b-decisions.md)，批准提交 1c18ddd68222f83e51b4eec4c9329fed3dfe45ef，尤其 R3.1、R3.5，以及C1期间用户对验证期范围的最新修订。
 - 视觉参考入口：[11张精选核心认知图](character-references/README.md)；[官方视觉规范与资料优先级](visual-specification.md)；[统一生成母提示词](../Hammy_Image2_统一生成母提示词.txt)。
 
 本文从原始角色圣经 DOCX 正文逐项整理为 Markdown，便于 Chat 和 Codex 共同读取。原始 DOCX 按用户C2批准作为历史源文件保留，不再作为另一份需同步维护的现行规范。现行人格知识以本文为准，固定视觉与执行规则以官方视觉规范、标准定妆图及现行母提示词按领域使用。

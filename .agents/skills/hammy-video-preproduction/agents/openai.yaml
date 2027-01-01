@@ -1,7 +1,7 @@
 interface:
   display_name: "Hammy 制作中心 · 视频技术制作"
-  short_description: "从已确认创作方案开展技术评估、关键帧制作与 Flow 输入整合"
-  default_prompt: "使用 $hammy-video-preproduction 处理已由用户确认并授权的 Hammy 制作交付包，从技术可行性检查或当前获准阶段开始。"
+  short_description: "已批准导演设计的技术评估、风险验证、素材迭代与交付"
+  default_prompt: "使用 $hammy-video-preproduction 处理已由用户确认并授权的 Hammy 制作交付包，先核正式协议、当前批准状态及依赖，从当前获准阶段开始。"
 
 policy:
   allow_implicit_invocation: true
