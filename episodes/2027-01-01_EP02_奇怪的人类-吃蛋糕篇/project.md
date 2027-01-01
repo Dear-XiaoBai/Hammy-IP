@@ -5,4 +5,4 @@
 - [唯一实时状态](state.md)
 - [导演设计 creative-package_v001（已采用）](creative-package_v001.md)
 - [阶段03制作设计 production-design_v001（候选，待独立技术复核）](production-design_v001.md)
-技术反馈、审片索引、视频艺术执行及最终交付尚未制作；当前唯一导演资料入口以 state.md 为准。主题：从Hammy天真好奇的视角观察人类拍照后才吃蛋糕的习惯，认真模仿却仍困惑，回归自己的快乐。
+阶段03 Codex独立技术复核：[technical-feedback_v001.md](technical-feedback_v001.md) 已提交；审片索引、视频艺术执行及最终交付尚未制作；当前唯一导演资料入口以 state.md 为准。主题：从Hammy天真好奇的视角观察人类拍照后才吃蛋糕的习惯，认真模仿却仍困惑，回归自己的快乐。
