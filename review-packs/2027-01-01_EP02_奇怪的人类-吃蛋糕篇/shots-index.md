@@ -1,4 +1,4 @@
-# EP02 阶段04镜头索引 · v028
+# EP02 阶段04镜头索引 · v029
 
 依据：节点②授权提交 `ffbdc03b8e10da25744bcd06ebaa21a7a256f6c3`；艺术帧职责见 `production-design_v002.md`，镜头01独立正文复核见 `episodes/2027-01-01_EP02_奇怪的人类-吃蛋糕篇/technical-feedback_video-art_v001.md`。高清PNG及失败候选均保留在本地 `episodes/2027-01-01_EP02_奇怪的人类-吃蛋糕篇/production/`；仅共享技术通过的标准JPEG预览。
 
