@@ -1,6 +1,6 @@
 # EP02 阶段04 · 唯一导演审片入口
 
-版本：v022｜2027-01-02｜C3静态艺术复验通过；04正文及C3待采用
+版本：v023｜2027-01-02｜C3静态艺术复验通过；04正文及C3待采用
 
 ## 请审阅
 
@@ -19,6 +19,15 @@
 - [镜头02/03视频正文独立技术复核](../../episodes/2027-01-01_EP02_奇怪的人类-吃蛋糕篇/technical-feedback_video-art_v002.md)：02静态通过；03拾机节拍风险高，建议Chat调整时间分配。
 - [镜头03视频正文针对性复核](../../episodes/2027-01-01_EP02_奇怪的人类-吃蛋糕篇/technical-feedback_video-art_v003.md)：本版节拍/双爪支撑/圆爪触屏/后摄方向文案静态通过，动态待验证。
 - [必要源映射、哈希、迭代和依赖索引](shots-index.md)。
+
+## 视频提示词（01–04）
+
+- [01 意外发现 · 5秒正文](https://github.com/Dear-XiaoBai/Hammy-IP/blob/22bedba5a985e7b5ed749d99ea476ba20f57292c/episodes/2027-01-01_EP02_%E5%A5%87%E6%80%AA%E7%9A%84%E4%BA%BA%E7%B1%BB-%E5%90%83%E8%9B%8B%E7%B3%95%E7%AF%87/video-art-package_v004.md#L10-L18)：已采用。
+- [02 观察人类 · 8秒正文](https://github.com/Dear-XiaoBai/Hammy-IP/blob/22bedba5a985e7b5ed749d99ea476ba20f57292c/episodes/2027-01-01_EP02_%E5%A5%87%E6%80%AA%E7%9A%84%E4%BA%BA%E7%B1%BB-%E5%90%83%E8%9B%8B%E7%B3%95%E7%AF%87/video-art-package_v004.md#L24-L34)：已采用。
+- [03 第一次模仿 · 9秒正文](https://github.com/Dear-XiaoBai/Hammy-IP/blob/22bedba5a985e7b5ed749d99ea476ba20f57292c/episodes/2027-01-01_EP02_%E5%A5%87%E6%80%AA%E7%9A%84%E4%BA%BA%E7%B1%BB-%E5%90%83%E8%9B%8B%E7%B3%95%E7%AF%87/video-art-package_v004.md#L41-L53)：已采用。
+- [04 再次模仿与困惑 · 9秒正文](https://github.com/Dear-XiaoBai/Hammy-IP/blob/22bedba5a985e7b5ed749d99ea476ba20f57292c/episodes/2027-01-01_EP02_%E5%A5%87%E6%80%AA%E7%9A%84%E4%BA%BA%E7%B1%BB-%E5%90%83%E8%9B%8B%E7%B3%95%E7%AF%87/video-art-package_v004.md#L59-L71)：静态技术通过，待用户采用。
+
+本地审片目录使用同编号 `XX 视频提示词.txt` 作为正式正文原文派生副本，Codex同步并核验后可直接打开；不维护第二套正文，不在GitHub新增TXT副本。05/06尚无正文，不放占位。此项整理不改变采用状态。
 
 ## 当前状态
 
