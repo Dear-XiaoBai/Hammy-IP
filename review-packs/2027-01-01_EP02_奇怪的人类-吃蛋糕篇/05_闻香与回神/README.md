@@ -18,7 +18,7 @@ C3 v005已由用户采用并冻结。Hammy闻香后回神，头微俯、自然�
 
 ## 05七秒视频正文
 
-[视频艺术执行v005中的05独立正文](../../../episodes/2027-01-01_EP02_奇怪的人类-吃蛋糕篇/video-art-package_v005.md)已独立静态技术复核通过，见[technical-feedback_video-art_v005.md](../../../episodes/2027-01-01_EP02_奇怪的人类-吃蛋糕篇/technical-feedback_video-art_v005.md)；待用户采用，视频和音轨未验证。
+[视频艺术执行v005中的05独立正文](../../../episodes/2027-01-01_EP02_奇怪的人类-吃蛋糕篇/video-art-package_v005.md)已独立静态技术复核通过，见[technical-feedback_video-art_v005.md](../../../episodes/2027-01-01_EP02_奇怪的人类-吃蛋糕篇/technical-feedback_video-art_v005.md)；用户已采用，视频和音轨未验证。
 
 本地 `05 视频提示词.txt` 为从独立执行正文逐字复制的UTF-8无BOM副本，正文及TXT SHA-256均为 `DBCBBA8834B530D5A0F563F95CBFD51554182E4E1A46491A2EC6421FCEE0697E`，3,809字节。TXT不上传，不创建第二份正式正文。
 
